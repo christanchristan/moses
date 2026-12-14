@@ -1728,6 +1728,7 @@ message of Christ’s life, death, resurrection, and ongoing guidance for the Ch
               
 
 
+ <h2> Hebrew Chapter 1</h2>
 
     <h2>የእብራውያን መልክት የእያንዳንዱ ምዕራፍ ማጠቃለያ</h2>
 
@@ -1897,6 +1898,763 @@ message of Christ’s life, death, resurrection, and ongoing guidance for the Ch
             የጥናት መመሪያ ለመሆን የተዘጋጀ ማጠቃለያ ነው።
         </p>
     </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+     <div >
+      Leviticus 
+     
+ሙስሊሞች የሙሴን መጽሃፍ የመተቸት ሞራል ኣላቸው?
+<br></br>
+በመጠራጠር ዉስጥ ብትሆኑ የመጽሃፉ ሰዎችን ጠይቁ
+
+
+        <Image 
+               src="/images/about/fffe.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+ <Image 
+               src="/images/about/bingossddd.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/binksssp.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+             <Image 
+                     src="/images/about/gindo.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   /> 
+             <Image 
+                     src="/images/about/nohio.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+
+
+                   ቶራህ እንደ እስልምና ነቢያት ይዳኙበት የነበሩት መጽሃፍ ነው
+             
+             <Image 
+                     src="/images/about/nnins.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+
+ኣይሁዶች በዘመናቸው  እንዲፋረዱበት የተነገረ ህግ ነው 
+ <Image 
+                     src="/images/about/nnins.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+
+                   ሙሃመድ ከሌዋውያን እየጠቀሰ ይናገር ነበረ
+ <Image 
+                     src="/images/about/kilosding.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+                    <Image 
+                     src="/images/about/filoo.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+                   
+                   
+                   ሙሃመድ ተውራትን በእጁ ይዞ ባንቺና ባንቺላይ በወረደው ኣምኛለሁ ብሉዋል
+
+ <Image 
+                     src="/images/about/fingos.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+ኣይሁዶች ወደ ሙሃመድ ሊዳኙ ሲመጢ እንዴት ተውራት በእጃቹ  እያለ ወደኔ ትመጣላቹ ኣላቸው
+ <Image 
+                     src="/images/about/cinosas.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+
+
+So ይህን መጽሃፍ ሙሃመድ እንድትነኩበት እንድት ተቹበት ይፈቅድ ይሆን ? የመጽሃፉን ሰዎች ቶራህ ኣታስተባብሉ(ሃሰት ኣታድርጉ ይላል)
+
+ <Image 
+                     src="/images/about/violos.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+                    <Image 
+                     src="/images/about/gido.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+                    <Image 
+                     src="/images/about/bingobingo.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+               <Image 
+                     src="/images/about/finosss.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />     
+                   https://www.islamweb.net/ar/library/content/61/275/%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%88%D9%8A%D8%B3%D8%A3%D9%84%D9%88%D9%86%D9%83-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B6-%D9%82%D9%84-%D9%87%D9%88-%D8%A3%D8%B0%D9%89 
+ <Image 
+                     src="/images/about/biloking.png"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />  
+
+        <Image 
+               src="/images/about/lev1.jpg"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+               <Image 
+               src="/images/about/lev1.jpg"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev2.jpg"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+       
+        <Image 
+               src="/images/about/lev3.jpg"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev4.jpg"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev5.jpg"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev6.jpg"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             <Image 
+               src="/images/about/lev7.jpg"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+Genesis 
+   <Image 
+               src="/images/about/gen.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+       
+  <Image 
+               src="/images/about/gen1.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             
+
+             Exodus (Shemot – ዘፀአት)
+               <Image 
+               src="/images/about/exod.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/exo1.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+
+Levaticus
+              <Image 
+               src="/images/about/lev.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             
+             
+
+
+the book of exodos stops after the building of Temple (Dwelling place of God)
+<Image 
+               src="/images/about/lev11.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             <br></br>
+God's holiness is so intense and absolute that sinful human beings cannot approach His presence casually. When God came to dwell among His people, His presence was not something ordinary or harmless that anyone could approach without restriction. Even Moses, the man who spoke with God, was unable to enter the Tabernacle because God's glory filled it.
+<br></br>
+Think of it like handling a nuclear bomb: you cannot simply approach it, touch it, or handle it without following strict safety protocols. The danger is not necessarily in the person approaching but in the extraordinary power of what they are approaching.
+<br></br>
+In a similar way, God's holiness is absolutely pure, and sinful humanity cannot approach Him on its own terms. That is why God established specific protocols for approaching His presence, including priesthood, sacrifices, purification, and the regulations governing the Tabernacle.
+<br></br><br></br>
+        <br></br>
+             since esrael came from slavery background they dont know how to worship God ,Ethics and so on.so God has to teach them the way they become holy but in his way
+The central argument is this:
+<br></br>
+God desired to dwell among His people, but His holiness required that sinful humanity approach Him according to the means He established, not according to its own preferences.
+<br></br>levaticus shows us how seriusly God takes the contamination of sin. he gave us the blue print to  show us the problem and
+ he step into the blue print  it self to become the solution 
+<br></br>
+Key biblical reference: Exodus 40:34–35; Leviticus 10:1–3; Leviticus 16:1–2.
+             <Image 
+               src="/images/about/lev10.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+ <Image 
+               src="/images/about/lev12.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+             When God declares, "I am holy," He is declaring that He belongs to a category entirely His own—unique and incomparable to everything in creation. This understanding of holiness extends to everything associated with Him: the space where His presence dwells is holy, the people He chooses are called to be holy, and the objects dedicated to His service are considered holy. Why? Because they are set apart from what is common or ordinary and dedicated to a unique divine purpose. In this sense, holiness means being separated from the ordinary and consecrated for God's sacred purpose
+     
+
+             <br></br>
+
+
+ <Image 
+               src="/images/about/lev13.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+
+             <br></br>
+
+             There are biblical passages that support your contextual argument: a ritually unclean person was restricted from entering sacred space or approaching holy things.
+<br></br>
+The distinction is that the woman was not necessarily morally guilty or personally unworthy; rather, her ritual condition made her temporarily ineligible to participate in certain sacred activities.
+<br></br>
+Here are some strong passages.
+1. Numbers 5:2–3 — The strongest supporting passage
+God commands that ritually unclean people be sent outside the camp:
+"Put them outside the camp, that they may not defile their camps, in the midst of which I dwell." (ESV)
+<br></br>
+Notice the reason: God dwells among them, therefore the camp must not be defiled by ritual impurity. 
+Bible Gateway+1
+<br></br>
+2. Leviticus 15:31 — Why the restriction existed
+"Thus shall ye separate the children of Israel from their uncleanness; that they die not in their uncleanness, when they defile my tabernacle that is among them." (KJV)
+<br></br>
+This directly connects ritual uncleanness with the protection of God's holy dwelling. 
+USCCB+1
+<br></br>
+3. Leviticus 22:3 — Restriction from holy things
+"Any of your descendants who approaches these holy things ... while he is unclean ... shall be cut off from my presence." (NET)
+   <Image 
+               src="/images/about/lev14.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+ሁሌ መርሳት የሌለብክ እርኩስ ነው ማለት
+ ወደ እግዚአብሄር  ቤተመቅደስ መቅረብ ኣይችልም ማለት ነው
+  እንጂ በራሱ ሃጥያት ነው ማለት ኣይደለም፤ በሙሴ ሕግ መሠረት አሳማ ርኩስ የተባለው ለምግብነት የተከለከለ እንስሳ ስለሆነ ነው። ይህ ማለት ግን እንስሳው በሥነ ምግባር ክፉ ወይም ኃጢአተኛ ነው ማለት አይደለም።
+ 
+ meaning they are incopatable with the sacrete 
+  space of the taburnacle
+
+ <Image 
+               src="/images/about/lev15.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev16.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+ <Image 
+               src="/images/about/lev17.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             
+
+  <br></br>  <br></br>
+The sacrificial system was not something humanity invented to appease God or earn His favour. Rather, it was God's gracious provision and gift to humanity. God established a way for sin to be dealt with through the giving of life, because sin carries the consequence of death. Through sacrifice, God provided a means of atonement 
+so that the broken relationship between humanity and Himself could be restored. The initiative came from God, not humanity; the sacrifice was God's provision, not man's invention.
+levaticus 17:11 
+  <br></br>
+  Leviticus 17:11 — God Himself provided the means of atonement
+"For the life of the flesh is in the blood: and I have given it to you upon the altar to make an atonement for your souls." (KJV)
+   
+   <br></br>
+   <h3> The Day oF ATonement Yom Kippur levaticus 16  </h3>
+   <br></br>
+   The Preest make it onece a year 
+ <Image 
+               src="/images/about/lev19.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+two Goat is Chosen
+              <Image 
+               src="/images/about/lev20.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+   One Goat is for the lord as sacrifice for a sin offering the hign preast take it blood and sprinkle it on the mercy seat
+    <Image 
+               src="/images/about/lev21.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+the second Goat  is the Scape Goatthe high preast lay his hand and confess all the sin of esraelite.
+   
+  all thier sin is transfered to this Goat 
+      <Image 
+               src="/images/about/lev23.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+    
+     <Image 
+               src="/images/about/lev24.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+            this take place yearly and  this was pointing Shadow to what is come 
+            <br></br>
+            1. Colossians 2:16–17 — Paul's teaching about shadows
+KJV:
+Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:
+
+Which are a shadow of things to come; but the body is of Christ.
+
+        
+                    <br></br>
+
+                    . Hebrews 10:1–3 — Sacrifices repeated every year
+Hebrews 10:1 (KJV):
+For the law having a shadow of good things to come, and not the very image of the things, can never with those sacrifices which they offered year by year continually make the comers thereunto perfect.
+
+<br></br>
+Hebrews 10:12 — Christ's sacrifice
+But this man, after he had offered one sacrifice for sins for ever, sat down on the right hand of God.
+               <Image 
+               src="/images/about/lev25.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+       <Image 
+               src="/images/about/lev26.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             
+Starting From Lev 17 to 27 focus on living life Ethically and Practically
+ <Image 
+               src="/images/about/lev27.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             
+
+             The Famous command is The Holiness Code 
+              <Image 
+               src="/images/about/lev28.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             The Holiness Code (Leviticus 17–26) is not concerned only with ritual purity, sacrifices, and ceremonial regulations. It also governs how God's people should treat one another and live in society.
+              <Image 
+               src="/images/about/lev29.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+
+             <br></br><br></br>
+<h3> Jesus is the Fullfullment</h3>
+
+            We do not become holy in order to make ourselves acceptable to God. God provides holiness through Jesus Christ, and having been made holy through Him, we are called to live holy lives.
+
+
+         <br></br> He is the Great Hign Preast 
+              <br></br> he is the ultimate qurban(sacrifice) Hebrews 9:12 (KJV)
+Neither by the blood of goats and calves, but by his own blood he entered in once into the holy place, having obtained eternal redemption for us.
+             <Image 
+               src="/images/about/lev31.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+               <br></br> on Cross he fullfill the day of atonment perfectly he is the Goat of Sactifice 
+              whose blood was brought into true heavenly sanctuary(that  moses is commanded to see heavenly temple  to see tubernacle)
+   <Image 
+               src="/images/about/lev30.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+he is  the scape Goat Hebrews 13:11–12 (KJV)
+11 For the bodies of those beasts, whose blood is brought into the sanctuary by the high priest for sin, are burned without the camp.
+
+12 Wherefore Jesus also, that he might sanctify the people with his own blood, suffered without the gate.
+              <Image 
+               src="/images/about/lev32.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+ 
+  <Image 
+               src="/images/about/lev33.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev34.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev35.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev36.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              <Image 
+               src="/images/about/lev37.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev38.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev39.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev40.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev41.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev42.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/lev43.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+                <Image 
+               src="/images/about/lev44.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+   <Image 
+               src="/images/about/lev45.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+Numbers (Bamidbar – ዘኍልቍ)
+   <Image 
+               src="/images/about/num.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+               <Image 
+               src="/images/about/num1.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+             Deuteronomy (Devarim – ዘዳግም)
+
+ <Image 
+               src="/images/about/deut.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+ <Image 
+               src="/images/about/deuti.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+            
+
+
+እግዚኣብሄር  መሃሪ ከሆነ ለምን ኣባቱና እናቱን ስለሰደበ ይገደላል
+
+<br></br>
+
+እዚጋር የእግዚአብሄር ጥበቡ ፤ ልጆች ኣባታቸው ላይ እንዳያምጹ ነው  ለዚህም እዚው ላይ እስራኤልም ሁሉ ሰምተው ይፈራሉ።ይላል
+<br></br>
+
+ዘሌዋውያን 20:9 (Amharic Standard / 1954 E.C. version):
+ማናቸውም ሰው አባቱን ወይም እናቱን ቢሰድብ ፈጽሞ ይገደል፥ አባቱንና እናቱን ሰድቦአልና፤ ደሙ በራሱ ላይ ነው።
+
+
+<br></br>ዘዳግም ሙሴ ፬ቱን ህጎች  ለቀጣዩ ትውልድ  ያብራራበትና የተረጎመበት  ነው
+<br></br> <br></br> ዘዳግም 21
+<br></br>
+18 ፤ ማንም ሰው ለአባቱ ቃልና ለእናቱ ቃል የማይታዘዝ ቢቀጡትም የማይሰማቸው እልከኛና ዓመፀኛ ልጅ ቢኖረው፥
+19 ፤ አባቱና እናቱ ይዘው ወደ ከተማው ሽማግሌዎች ወደሚኖሩበትም ስፍራ በር ያምጡት፤
+20 ፤ የከተማውንም ሽማግሌዎች። ይህ ልጃችን እልከኛና ዓመፀኛ ነው፥ ለቃላችንም አይታዘዝም ስስታምና ሰካራም ነው ይበሉአቸው።
+21 ፤ የከተማውም ሰዎች ሁሉ እስኪሞት ድረስ በድንጋይ ይውገሩት፤ እንዲህም ክፉውን ነገር ከመካከልህ ታርቃለህ፥ እስራኤልም ሁሉ ሰምተው ይፈራሉ።
+<br></br> <br></br> 
+በመጀመርያ የሙሴ ህግ የመጣው ለደጋግ ሰዎች ሳይሆን ለክፉዎች እንደሆነ
+
+<Image 
+               src="/images/about/bingokk.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+             <br></br>
+
+
+ Judges (Shoftim – መሳፍንት)
+
+<Image 
+               src="/images/about/ginosss.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             <Image 
+               src="/images/about/josh.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+               <Image 
+               src="/images/about/joshua.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+              <Image 
+               src="/images/about/bingoos.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+               <Image 
+               src="/images/about/filosssss.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+ <Image 
+               src="/images/about/jus.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+             
+
+
+  
+    </div>
+
 
 
 

@@ -408,6 +408,14 @@ https://quran-tafsir.net/seoty/sura22-aya52.html
 
    
 ሲቀጥል ሙሃመድ ፤የቁረሽ ህዝቦች በርሱ ሃሳብ ተስማምተው  እሺ ቢሉት ፤አረብ ካልሆኑት የጂዝያ ገንዘብ ጥቅም እንደሚያገኙ ይነግራቸው ነበረ፡፡
+
+<Image 
+        src="/images/about/ccccvssa.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
 <Image 
         src="/images/about/bingosss.JPG"
         alt="My Photo" 
@@ -1442,6 +1450,8 @@ https://sunnah.com/urn/7494345
         width={500} 
         height={300} 
       />
+
+
       ይህን ማድረገ የቻለው 73 ጦርነትን በማድረግ ነው
 
 
@@ -2759,7 +2769,7 @@ so how you chose the one sacrifice for you than the one who said to you sacrific
         height={300} 
       /> 
        <Image 
-        src="/images/about/writes.JPG"
+        src="/images/about/writes.jpg"
         alt="My Photo" 
         width={500} 
         height={300} 

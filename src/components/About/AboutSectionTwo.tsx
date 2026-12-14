@@ -259,6 +259,13 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
          width={500} 
          height={300} 
        />
+
+       <Image 
+         src="/images/about/binssssss.JPG"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
        
        እንዲሁም፤ሴቶችን እናገኝ ዘንድ ሃገር እንውረር እያለ ያነሳሳ ነበረ፡፡
        https://www.islamweb.net/ar/library/content/203/1043/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%88%D9%85%D9%86%D9%87%D9%85-%D9%85%D9%86-%D9%8A%D9%82%D9%88%D9%84-%D8%A7%D8%A6%D8%B0%D9%86-%D9%84%D9%8A-%D9%88%D9%84%D8%A7-%D8%AA%D9%81%D8%AA%D9%86%D9%8A
@@ -268,12 +275,7 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
          width={500} 
          height={300} 
        />
-<Image 
-         src="/images/about/binssssss.JPG"
-         alt="My Photo" 
-         width={500} 
-         height={300} 
-       />
+
 
 <br></br>
        https://www.youtube.com/shorts/OIQ4N5Q5CDk
@@ -283,6 +285,9 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
          width={500} 
          height={300} 
        />
+
+
+       
         <Image 
          src="/images/about/df.JPG"
          alt="My Photo" 
@@ -297,22 +302,36 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
          width={500} 
          height={300} 
        />
+         <Image 
+         src="/images/about/minokilo.JPG"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
 
-       
+
+
+       Book Title: Shaqāʾiq al-Utrunj fī Raqāʾiq al-Ghunj (شقائق الأترنج في رقائق الغنج)
+
+Author: Jalāl al-Dīn al-Suyūṭī page 69
        
                 </h3>
                 
         
           
+<Image src="/images/about/binko.JPG" alt="My Photo" width={500} height={300} /> https://archive.org/details/20200910_20200910_1320/page/n67/mode/2up <Image src="/images/about/binkoo.JPG" alt="My Photo" width={500} height={300} />
 
 
-
-<Image 
-        src="/images/about/bbkkkkk.JPG"
+  ሙሃመድ በገነት እነዚህ አሉ እያለ ለጂሃድ ያነሳሳቸው ነበረ፡፡
+       <Image 
+        src="/images/about/bingobilos.JPG"
         alt="My Photo" 
         width={500} 
         height={300} 
       /> 
+      
+ሙሃመድ ጂሃድን የፈለገበት ምክንያት እነዚህን ጥቅሞች ሊያስጠብቅ ነው 
+
        <Image 
         src="/images/about/bilosskkking.JPG"
         alt="My Photo" 
@@ -321,12 +340,15 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
       /> 
       https://quran-tafsir.net/qortoby/sura33-aya50.html
 
+
  <Image 
         src="/images/about/bilosskkinf.JPG"
         alt="My Photo" 
         width={500} 
         height={300} 
       /> 
+
+    
 
       
 
@@ -397,6 +419,20 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
 ከቁራን ዉጪ ወደሌላ ብትሄድ የማስቆምክ እኔ ሳልሆን ኡመር ነው፤ ሃሰቡ ኪታበላህ) ብዙ ቦታ ተጠይቁዋል ፤ ሃል ኩንቱ ኢላ በሸረን ረስለን ነበረ መልሱ፡፡
 
  እስልምና የቆመው ሙሃመድ በነቢያት ተሰብኪያለሁ ብሎ ለማሳመን ባደረገው ጥረት አይደለም (ማንም በዚህ ጉዳይ የሚያምንክ የለም ብለውታል)፡፡
+
+<Image 
+        src="/images/about/gindo.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
+<Image 
+        src="/images/about/nohio.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
  <Image 
         src="/images/about/mu1.JPG"
         alt="My Photo" 
@@ -450,8 +486,14 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
  <h1></h1> <Image src="/images/about/ki1.jpg" alt="My Photo" width={500} height={300} />  
   <Image src="/images/about/mifiloss.JPG" alt="My Photo" width={500} height={300} /> https://ablibrary.net/book_content/b/2110/3 <Image src="/images/about/nigoss.JPG" alt="My Photo" width={500} height={300} />
   
-  ለዚህ ነው መለኮታዊ የሸርያ ህኝ ማቁዋቁዋም 
+  ለዚህ ነው ሙስሊሞች ሙስሊሞች ከሌላው ህዝብ በተለየ ምርጥ ህዝቦች የሆኑበትን ምክ ንያት  ከሌሎች ነቢያት በተለየ  ከሃዲዎችን ተዋግተው ና በሰንሰለት እያሰሩ ወደ ሃይማኖታቸው ስለሚያስገቡዋቸው ነው   የሚለን እንዲሁም
+   
+   
+   መለኮታዊ የሸርያ ህኝ ማቁዋቁዋም 
   ሰው ሰራሽ ህጎችን ማጥፋት በሰበካ ብቻ ውጤታማ ሊሆን አይችልም የሚለን፡፡
+
+
+
 
 
  <Image 
@@ -466,6 +508,21 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
         width={500} 
         height={300} 
       />
+ <Image 
+        src="/images/about/sasfe.PNG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+       <Image 
+        src="/images/about/mnSSn.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+      
+
 
 
 
@@ -696,11 +753,21 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
 
       
        <Image 
-        src="/images/about/writes.JPG"
+        src="/images/about/writes.jpg"
         alt="My Photo" 
         width={500} 
         height={300} 
       /> 
+
+
+      ሙሃመድ ያንን ጸሃፊ እንደፈለክ አድርገክ ጻፍ ይለው ነበረ
+       <Image 
+        src="/images/about/sssssss.jpg"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
+    
 
 
 
