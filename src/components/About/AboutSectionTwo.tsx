@@ -384,6 +384,13 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
  20 ክፉ የሚያደርግ ሁሉ ብርሃንን ይጠላልና፥ ሥራውም እንዳይገለጥ ወደ ብርሃን አይመጣም፤
  21 እውነትን የሚያደርግ ግን ሥራው በእግዚአብሔር ተደርጎ እንደ ሆነ ይገለጥ ዘንድ ወደ ብርሃን ይመጣል።
 
+
+ <Image 
+        src="/images/about/fingosssss.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
  <Image 
         src="/images/about/fin.JPG"
         alt="My Photo" 
@@ -486,6 +493,14 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
  <h1></h1> <Image src="/images/about/ki1.jpg" alt="My Photo" width={500} height={300} />  
   <Image src="/images/about/mifiloss.JPG" alt="My Photo" width={500} height={300} /> https://ablibrary.net/book_content/b/2110/3 <Image src="/images/about/nigoss.JPG" alt="My Photo" width={500} height={300} />
   
+- Collection: Sahih Muslim<br></br>
+- Book 33: The Book on Government (كتاب الإمارة)<br></br>
+- Chapter 47<br></br>
+- Hadith 1910<br></br>
+- Narrator: Abu Hurairah<br></br>
+   <Image src="/images/about/nm1.png" alt="My Photo" width={500} height={300} />
+   <Image src="/images/about/kingossssing.png" alt="My Photo" width={500} height={300} />
+
   ለዚህ ነው ሙስሊሞች ሙስሊሞች ከሌላው ህዝብ በተለየ ምርጥ ህዝቦች የሆኑበትን ምክ ንያት  ከሌሎች ነቢያት በተለየ  ከሃዲዎችን ተዋግተው ና በሰንሰለት እያሰሩ ወደ ሃይማኖታቸው ስለሚያስገቡዋቸው ነው   የሚለን እንዲሁም
    
    

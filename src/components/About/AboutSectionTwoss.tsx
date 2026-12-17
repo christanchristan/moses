@@ -393,6 +393,20 @@ const AboutSectionTwos = () => {
                   width={500} 
                   height={300} 
                 />
+                 <Image 
+                             src="/images/about/kinsos.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+                           <Image 
+                             src="/images/about/filoooos.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+
+                           
            
            ታሪካዊ ማስረጃ  :- 1 tacites (Tacitus (c. AD 56 – c. 120) was a Roman senator and is widely considered one of the greatest historians of ancient Rome. )
         He wrote foundational texts on the early Roman Empire, including the Annals and the Histories

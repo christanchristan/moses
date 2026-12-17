@@ -2012,6 +2012,13 @@ message of Christ’s life, death, resurrection, and ongoing guidance for the Ch
                      width={500} 
                      height={300} 
                    />
+ <Image 
+                     src="/images/about/bingok.JPG"
+                     alt="My Photo" 
+                     width={500} 
+                     height={300} 
+                   />
+
 
 
                    ቶራህ እንደ እስልምና ነቢያት ይዳኙበት የነበሩት መጽሃፍ ነው
@@ -2352,7 +2359,7 @@ the second Goat  is the Scape Goatthe high preast lay his hand and confess all t
              />
 
             this take place yearly and  this was pointing Shadow to what is come 
-            <br></br>
+            <br></br>this is cointuneud untill christ untill the megareja of Temple split into two from up to down ,not by human but God because of Christ has come as a lamp of God.
             1. Colossians 2:16–17 — Paul's teaching about shadows
 KJV:
 Let no man therefore judge you in meat, or in drink, or in respect of an holyday, or of the new moon, or of the sabbath days:

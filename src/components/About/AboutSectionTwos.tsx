@@ -1902,6 +1902,12 @@ https://www.islamweb.net/ar/library/content/58/1313/%D8%A8%D9%82%D9%8A%D8%A9-%D8
  20 ክፉ የሚያደርግ ሁሉ ብርሃንን ይጠላልና፥ ሥራውም እንዳይገለጥ ወደ ብርሃን አይመጣም፤
  21 እውነትን የሚያደርግ ግን ሥራው በእግዚአብሔር ተደርጎ እንደ ሆነ ይገለጥ ዘንድ ወደ ብርሃን ይመጣል።
 
+ <Image 
+        src="/images/about/fingosssss.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
 
  <Image 
         src="/images/about/fin.JPG"
@@ -3152,6 +3158,13 @@ https://sunnah.com/bukhari:3617
      
       <Image 
              src="/images/about/ssiso.JPG"
+             alt="My Photo" 
+             width={500} 
+             height={300} 
+           />
+
+             <Image 
+             src="/images/about/kinsos.png"
              alt="My Photo" 
              width={500} 
              height={300} 
