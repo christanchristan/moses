@@ -254,6 +254,54 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
                መተዳደርያየ በሰይፍ ነው ብሎ ቆርጦ የተነሳ ይህ ግለሰብ፤   ፤ሰዎችን እያገተ እስከ 4000 ዲናር ይቀበል ነበረ፡፡
                 
                   <Image 
+         src="/images/about/finokkking.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+
+            <Image 
+         src="/images/about/finokkking.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+
+            <Image 
+         src="/images/about/fingosssing.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+
+        <Image 
+         src="/images/about/fingosssing.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+         <Image 
+         src="/images/about/beza.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+       <Image 
+         src="/images/about/beza1.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+       <Image 
+         src="/images/about/beza2.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+       
+              
+                 
+                  <Image 
          src="/images/about/ked45.jpg"
          alt="My Photo" 
          width={500} 
@@ -716,8 +764,38 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
          width={500} 
          height={300} 
        />
+<br></br>
+
+<Image src="/images/about/fikringo.JPG" alt="My Photo" width={500} height={300} />
+
+       <Image src="/images/about/bingosssskkkkk.JPG" alt="My Photo" width={500} height={300} />
 <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
                
+
+Muhammed Dont care about Quran,even people like Ziad was arguing as quran is Bida(forbidden)
+  <Image 
+        src="/images/about/writekkk.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
+      Muhammed don't care About Tewhid , when people try to ask him worship for idol , he used to worship for idols.
+  <Image 
+        src="/images/about/bilos.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
+      
+ Muhammed don't care About Salat, when he go to mosque and saw his wife, he leaves prayer and have sex with his wife, muhammed used to forget salat and he used to make salat baring a little child on his back.
+  <Image 
+        src="/images/about/bilos.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
+      
+
               ጌታችን ስለ ሃሰተኛ ነቢያት  </h3>
 በዚህ አለም አንድ በሆነችበት ዘመን ማንኛውም
  ክርስትያን ስለ 

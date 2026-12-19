@@ -2738,6 +2738,11 @@ so how you chose the one sacrifice for you than the one who said to you sacrific
 ጠላትክንም እራስክንም የማታዉቅ ከሆነ ግን ፤ ሁል ጊዜ በጦርነትና በዝረራ 
 ትሸነፋለክ ይለናል፡፡<br></br><br></br>
 
+
+
+<Image src="/images/about/fikringo.JPG" alt="My Photo" width={500} height={300} />
+
+<Image src="/images/about/bingosssskkkkk.JPG" alt="My Photo" width={500} height={300} />
 <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
                
               ጌታችን ስለ ሃሰተኛ ነቢያት  </h3>
