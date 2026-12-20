@@ -199,7 +199,9 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
                
                   🔹 ። ይህ ግለሰብ መጨረሻው ጥፋት የሆነ ዱርየ እንደሆነ  የኑሮ ገንዘቤን የማገኘው በጦርነት ነው  ይለናል(ሰይፍን የሚታጠቀው እዚጋር ነው)
                   
-                     <Image 
+                   አኛ ከትኛዉም ነቢያት ችግር  የለብነም አናከብራቸዋለን ሙሃመድ አራሱ ፣  አናንተ ስለነቢያት ከኛ በላይ ታውቃላችሁ ብሉዋል።።አንዲሁም የመጻፉ ባለበቶችን ኣትቃወሙዋቸው በማለት ሙስሊሞች አነዚን ነቢያት መቃወም አንደለለባቸው ተናግሩዋል።።አኛ ችግራችን  ነቢይ ነኝ ብሎ ከተነሳ ከ ኣንድ ግለሰብ ጋር ብቻ ነው ፣ ይህ ግለሰበ ከለሎችሁ ነቢያት በተለየ ፣መተዳደርያየ በሰይፍ ነው የለናል ፣ኣንድ መተዳደርያው ግብርና  የሆነ ሰው  በጋ በልግና ክረምትን ማወቅ ኣለበት፣ ኣንድ መተዳደርያው ኢማም የሆነ ሰው ትንሽም ቢሆን የቁራንን መያዝ  ይተበቀበታል።ኣንድ መተዳደርያው በሰይፍ ከሆነ ሰው ደግሞ ፣ ወረራ ፣ዘረፋ፣ ስብርና ፣አገታና ፣ገደያ፣ ከርሱ የተበቃል ፣ሙሃመድ 
+                   ወደመዲና ከመጣ ቡሃላ የምናየብት ሁሉ አነዚን ነው። ኣሁን ምርጫው የናንተ ነው ከ ዘራፊ   ኣባሪ፣ ኣጋችና ገዳይ ጋር መቆም ወይስ ከኛ ጋር መቆም።
+                  <Image 
                   src="/images/about/Capturesx.JPG"
                   alt="My Photo" 
                   width={500} 
@@ -314,7 +316,7 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
          width={500} 
          height={300} 
        />
-       
+       2. ወረራ<br></br>
        እንዲሁም፤ሴቶችን እናገኝ ዘንድ ሃገር እንውረር እያለ ያነሳሳ ነበረ፡፡
        https://www.islamweb.net/ar/library/content/203/1043/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%88%D9%85%D9%86%D9%87%D9%85-%D9%85%D9%86-%D9%8A%D9%82%D9%88%D9%84-%D8%A7%D8%A6%D8%B0%D9%86-%D9%84%D9%8A-%D9%88%D9%84%D8%A7-%D8%AA%D9%81%D8%AA%D9%86%D9%8A
  <Image 
@@ -377,6 +379,14 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         width={500} 
         height={300} 
       /> 
+      shብር 
+ <Image 
+        src="/images/about/ji.jpg"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
+
       
 ሙሃመድ ጂሃድን የፈለገበት ምክንያት እነዚህን ጥቅሞች ሊያስጠብቅ ነው 
 
@@ -423,10 +433,17 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
       /> 
 
 
+
+
      
       ሲቀጥል ሙሃመድ አደረኩ የሚለው ጨረቃን የመግመስ ታምር፤ አይደለም፡፡ ቁረሾች በራቸውን ከዘጉ ቡሃላ የተደረገ ታምር ነው፡፤
 <br></br>
-
+<Image 
+        src="/images/about/moon.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
 የዮሐንስ ወንጌል ምዕራፍ 3 ቁጥር 19 እስከ 22 በአማርኛ:
 • 19 ብርሃንም ወደ ዓለም ስለ መጣ ሰዎችም ሥራቸው ክፉ ነበርና ከብርሃን ይልቅ ጨለማን ስለ ወደዱ ፍርዱ ይህ ነው።
  20 ክፉ የሚያደርግ ሁሉ ብርሃንን ይጠላልና፥ ሥራውም እንዳይገለጥ ወደ ብርሃን አይመጣም፤
@@ -531,6 +548,14 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         width={500} 
         height={300} 
       />
+
+እስልምና የቆመው በቁራን ኣይደለም
+ Muhammed Dont care about Quran,even people like Ziad was arguing as quran is Bida(forbidden)
+  <Image src="/images/about/writekkk.JPG" alt="My Photo" width={500} height={300} /> 
+   
+   እስልምና የቆመው በቁራን ኣይደለም
+   Muhammed don't care About Tewhid , when people try to ask him worship for idol , he used to worship for idols. <Image src="/images/about/bilos.JPG" alt="My Photo" width={500} height={300} /> Muhammed don't care About Salat, when he go to mosque and saw his wife, he leaves prayer and have sex with his wife, muhammed used to forget salat and he used to make salat baring a little child on his back.this salat was alrady known by perisian. <Image src="/images/about/bilos.JPG" alt="My Photo" width={500} height={300} />
+
 
   እስልምና የቆመው በሰዋዊ የሆነ ነገር እርሱም በከዲጃ ሃብትና በአሊ
   ሰይፍ ነው(በሃብትና በጂሃድ ነው)፡፡የሙሃመድ ምናባባዊው አምላክ ፤ 
@@ -772,29 +797,6 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
 <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
                
 
-Muhammed Dont care about Quran,even people like Ziad was arguing as quran is Bida(forbidden)
-  <Image 
-        src="/images/about/writekkk.JPG"
-        alt="My Photo" 
-        width={500} 
-        height={300} 
-      /> 
-      Muhammed don't care About Tewhid , when people try to ask him worship for idol , he used to worship for idols.
-  <Image 
-        src="/images/about/bilos.JPG"
-        alt="My Photo" 
-        width={500} 
-        height={300} 
-      /> 
-      
- Muhammed don't care About Salat, when he go to mosque and saw his wife, he leaves prayer and have sex with his wife, muhammed used to forget salat and he used to make salat baring a little child on his back.
-  <Image 
-        src="/images/about/bilos.JPG"
-        alt="My Photo" 
-        width={500} 
-        height={300} 
-      /> 
-      
 
               ጌታችን ስለ ሃሰተኛ ነቢያት  </h3>
 በዚህ አለም አንድ በሆነችበት ዘመን ማንኛውም
