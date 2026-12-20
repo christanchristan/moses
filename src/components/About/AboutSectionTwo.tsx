@@ -230,10 +230,7 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
 
 
 
-
-አኛ ችግራችን  ነቢይ ነኝ ብሎ ከተነሳ ከ ኣንድ ግለሰብ ጋር ብቻ ነው ፣ ይህ ግለሰበ ከለሎችሁ ነቢያት በተለየ ፣መተዳደርያየ በሰይፍ ነው የለናል ፣ኣንድ መተዳደርያው ግብርና  የሆነ ሰው  በጋ በልግና ክረምትን ማወቅ ኣለበት፣ ኣንድ መተዳደርያው ኢማም የሆነ ሰው ትንሽም ቢሆን የቁራንን መያዝ  ይተበቀበታል።ኣንድ መተዳደርያው በሰይፍ ከሆነ ሰው ደግሞ ፣ ወረራ ፣ዘረፋ፣ ስብርና ፣አገታና ፣ገደያ፣ ከርሱ የተበቃል ፣ሙሃመድ 
-                   ወደመዲና ከመጣ ቡሃላ የምናየብት ሁሉ አነዚን ነው። ኣሁን ምርጫው የናንተ ነው ከ ዘራፊ   ኣባሪ፣ ኣጋችና ገዳይ ጋር መቆም ወይስ ከኛ ጋር መቆም።
-                  <Image 
+እኛ ችግራችን ነቢይ ነኝ ብሎ ከተነሳ አንድ ግለሰብ ጋር ብቻ ነው። ይህ ግለሰብ ከሌሎች ነቢያት በተለየ "መተዳደሪያዬ በሰይፍ ነው" ይለናል። አንድ መተዳደሪያው ግብርና የሆነ ሰው በጋ፣ በልግና ክረምትን ማወቅ አለበት። አንድ መተዳደሪያው ኢማም የሆነ ሰው ትንሽም ቢሆን ቁርዓንን መያዝ ይጠበቅበታል። አንድ መተዳደሪያው በሰይፍ ከሆነ ሰው ደግሞ ወረራ፣ ዘረፋ፣ ስርቆት፣ እገታና ግድያ ከእርሱ ይጠበቃል። ሙሐመድ ወደ መዲና ከመጣ በኋላ የምናይበት ሁሉ እነዚህን ነው። አሁን ምርጫው የእናንተ ነው፤ ከዘራፊ፣ አባሪ፣ አጋችና ገዳይ ጋር መቆም ወይስ ከእኛ ጋር መቆም።                  <Image 
                   src="/images/about/Capturesx.JPG"
                   alt="My Photo" 
                   width={500} 
@@ -279,13 +276,13 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
                         height={300} 
                       />
                         <Image 
-             src="/images/about/filos.JPG"
+             src="/images/about/filos.png"
              alt="My Photo" 
              width={500} 
              height={300} 
            />
                 
-               መተዳደርያየ በሰይፍ ነው ብሎ ቆርጦ የተነሳ ይህ ግለሰብ፤   ፤ሰዎችን እያገተ እስከ 4000 ዲናር ይቀበል ነበረ፡፡
+              1.እገታ:+መተዳደርያየ በሰይፍ ነው ብሎ ቆርጦ የተነሳ ይህ ግለሰብ፤   ፤ሰዎችን እያገተ እስከ 4000 ዲናር ይቀበል ነበረ፡፡
                 
                   <Image 
          src="/images/about/finokkking.png"
@@ -411,6 +408,9 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         width={500} 
         height={300} 
       /> 
+
+
+      
       ሽብር
  <Image 
         src="/images/about/ji.jpg"
@@ -419,13 +419,13 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         height={300} 
       /> 
        <Image 
-        src="/images/about/fino.jpg"
+        src="/images/about/fino.png"
         alt="My Photo" 
         width={500} 
         height={300} 
       /> 
        <Image 
-        src="/images/about/bilossss.jpg"
+        src="/images/about/bilossss.png"
         alt="My Photo" 
         width={500} 
         height={300} 
@@ -452,11 +452,15 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         height={300} 
       /> 
 
-    
+
+    <Image 
+        src="/images/about/mis.jpg"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
 
       
-
-
 
 
 
