@@ -229,8 +229,31 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
 
 
 
+እንዲሁም የቀደሙት ነቢያት ሰዎች ሃይማኖትን ይቀበሉ ዘንድ ሰዎችን በጉልበት እንደማያስገድዱ ና የወረራ ገንዘብ ለነሱ እንዳልተፈቀደ
+  <Image 
+         src="/images/about/begk.jpg"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+        <Image 
+         src="/images/about/ked20.JPG"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+<br></br>
 
-እኛ ችግራችን ነቢይ ነኝ ብሎ ከተነሳ አንድ ግለሰብ ጋር ብቻ ነው። ይህ ግለሰብ ከሌሎች ነቢያት በተለየ "መተዳደሪያዬ በሰይፍ ነው" ይለናል። አንድ መተዳደሪያው ግብርና የሆነ ሰው በጋ፣ በልግና ክረምትን ማወቅ አለበት። አንድ መተዳደሪያው ኢማም የሆነ ሰው ትንሽም ቢሆን ቁርዓንን መያዝ ይጠበቅበታል። አንድ መተዳደሪያው በሰይፍ ከሆነ ሰው ደግሞ ወረራ፣ ዘረፋ፣ ስርቆት፣ እገታና ግድያ ከእርሱ ይጠበቃል። ሙሐመድ ወደ መዲና ከመጣ በኋላ የምናይበት ሁሉ እነዚህን ነው። አሁን ምርጫው የእናንተ ነው፤ ከዘራፊ፣ አባሪ፣ አጋችና ገዳይ ጋር መቆም ወይስ ከእኛ ጋር መቆም።                  <Image 
+<Image src="/images/about/fikringo.JPG" alt="My Photo" width={500} height={300} />
+
+       <Image src="/images/about/bingosssskkkkk.JPG" alt="My Photo" width={500} height={300} />
+
+
+
+
+
+
+እኛ ችግራችን ነቢይ ነኝ ብሎ ከተነሳ አንድ ግለሰብ ጋር ብቻ ነው። ይህ ግለሰብ ከሌሎች ነቢያት በተለየ "መተዳደሪያዬ በሰይፍ ነው" ይለናል። አንድ መተዳደሪያው ግብርና የሆነ ሰው በጋ፣ በልግና ክረምትን ማወቅ አለበት። አንድ መተዳደሪያው ኢማም የሆነ ሰው ትንሽም ቢሆን ቁርዓንን መያዝ ይጠበቅበታል። አንድ መተዳደሪያው በሰይፍ ከሆነ ሰው ደግሞ ወረራ፣ ዘረፋ፣ እገታና ግድያ ከእርሱ ይጠበቃል። ሙሐመድ ወደ መዲና ከመጣ በኋላ የምናይበት ሁሉ እነዚህን ነው። አሁን ምርጫው የእናንተ ነው፤ ከዘራፊ፣ አጋችና ገዳይ ጋር መቆም ወይስ ከእኛ ጋር መቆም።                  <Image 
                   src="/images/about/Capturesx.JPG"
                   alt="My Photo" 
                   width={500} 
@@ -276,7 +299,7 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
                         height={300} 
                       />
                         <Image 
-             src="/images/about/filos.png"
+             src="/images/about/filos.JPG"
              alt="My Photo" 
              width={500} 
              height={300} 
@@ -409,6 +432,15 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         height={300} 
       /> 
 
+ሙሃመድ በጦርነት ያመጣቸው ሃገራት (የራሱን ሃገር ሳይቀር ፈጣሪ ኣቃጥላት ዘንድ ኣዞኛል ያለ ነው)
+
+      <Image 
+        src="/images/about/sasfe.PNG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
 
       
       ሽብር
@@ -444,6 +476,10 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
       /> 
       https://quran-tafsir.net/qortoby/sura33-aya50.html
 
+<br></br>
+
+ሰፊያ ሙሃመድ በወረራ ካመጣትና ካገባት ሴት መካከል ኣንዱዋ ስትሆን ሙሃመድ ኣባቱዋን ባሉዋንና ወድንድሙዋን ገድሎ  ያገባት ሴት ናት ፤ ይችም እህታችም፣ምስክርነቱዋን ስትሰጥ 
+በህይወቴ እንደሙሃመድ የምጠላው ሰው የለም እያለች ትናገር ነበረ
 
  <Image 
         src="/images/about/bilosskkinf.JPG"
@@ -1012,12 +1048,7 @@ https://sunnah.com/bukhari:3617
 
 
 
-             <h3> 🔹 5ኛ የዮናስ ምስክርነት </h3>
-               <p className="text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed">
-             
-              ጌታችን ሞቼ እነሳለሁ (ይሄን ቤተ መቅደስ አፍርሱት እኔም አነሰዋለሁ) ብሎ እንደተናገረዉ፤ሞቶ ከተነሳ፤ 
-              ቤተክርስትያኔንም እሰራለዉ፤ የሲኦል ደጆች አይችሉዋትምም ካለ ፤ አለ ነዉ፡፡ 
-    </p>
+        
 
 
 

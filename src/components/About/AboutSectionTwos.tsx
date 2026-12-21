@@ -2744,7 +2744,8 @@ so how you chose the one sacrifice for you than the one who said to you sacrific
 
 <Image src="/images/about/bingosssskkkkk.JPG" alt="My Photo" width={500} height={300} />
 <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
-               
+          
+           
               ጌታችን ስለ ሃሰተኛ ነቢያት  </h3>
 በዚህ አለም አንድ በሆነችበት ዘመን ማንኛውም
  ክርስትያን ስለ 
@@ -2900,9 +2901,519 @@ https://sunnah.com/bukhari:3617
   እኛ የነቢያት ልጆችና ፤እግዚአብሄር ለአብርሃም በዘርክ የምድር ወገኖች ይባረካሉ የተባለላቹ የቃል ኪዳን ልጆች ናቹ
    የሚለን፡፡ ታድያ መሲው ክርስቶስ እንደንከተለው የሚከተለኝ የህይወት ብርሃን ይሆንለታል እንጂ በጨለማ አይመላለስም በማለት ይጠራናል፡፡እኛም በክርስቶስ ደም የተደመደመውን አዲሱን ቃል ኪዳን  እያሰብን አዲሱን 
    መና የጌታችንን ስጋ እየበላን አዲሱን ዘጽት የምድር ህይወት እንሽገረዋለን፡፡ለዚህ ነው በሞት ውስጥ ያሉ ድምጹን ሰምተውታል የሚለን
+
+   <br></br>
+
+  FROM EDEN TO THE CROSS: THE UNFOLDING PLAN OF GOD’S REDEMPTION
+ <br></br>
+1. Adam: Humanity’s fall and God’s first promise
+ <br></br>
+God created Adam and placed him in the Garden of Eden. But through disobedience, sin entered humanity, and Adam and Eve were driven out of the garden.
+ <br></br>
+
+Humanity lost its fellowship with God. Death and separation entered the human story.
+ <br></br>
+
+Yet, even in the middle of judgment, God gave a promise.
+ <br></br>
+
+In Genesis 3:15, God promised that the offspring of the woman would crush the serpent’s head.
+ <br></br>
+
+The story of redemption began with a promise.
+ <br></br>
+
+2. Abraham: God provides a substitute sacrifice
+ <br></br>
+Generations passed, and God called Abraham. He established a covenant with him, promising that through his offspring all nations of the earth would be blessed (Genesis 12:1–3; 22:18).
+ <br></br>
+
+But something remarkable happened when God tested Abraham.
+ <br></br>
+
+In Genesis 22, God commanded Abraham to offer his beloved son Isaac as a sacrifice.
+ <br></br>
+
+Abraham obeyed and prepared to offer his son. But at the decisive moment, God stopped him.
+ <br></br>
+
+What happened next is important: Abraham saw a ram caught in a thicket and offered it instead of his son.
+ <br></br>
+
+God provided a substitute.
+ <br></br>
+
+Abraham named that place, “The LORD Will Provide” (Genesis 22:14).
+ <br></br>
+
+Consider the significance: Isaac was not sacrificed; God provided a substitute in his place.
+ <br></br>
+
+This becomes an important picture in the biblical story of redemption: the innocent substitute offered in place of another.
+ <br></br>
+
+Abraham became the father of Isaac, Isaac became the father of Jacob, and Jacob’s descendants became the twelve tribes of Israel.
+ <br></br>
+
+3. Egypt: The Passover lamb and Israel’s deliverance
+ <br></br>
+Generations later, Abraham’s descendants found themselves enslaved in Egypt.
+ <br></br>
+
+God raised up Moses to deliver them.
+ <br></br>
+
+But before Israel could leave Egypt, God announced judgment upon the firstborn of Egypt.
+ <br></br>
+
+He gave Israel specific instructions.
+ <br></br>
+
+Each household was to take a lamb without blemish, slaughter it, and put its blood on the doorposts and lintel of its house (Exodus 12:1–13).
+ <br></br>
+
+When God passed through Egypt in judgment, the houses marked with the blood were spared.
+ <br></br>
+
+Notice the pattern:
+ <br></br>
+
+ <br></br>
+• A lamb without blemish was selected.
+ <br></br>
+• The lamb was slaughtered.
+ <br></br>
+• Its blood was placed on the entrance of the house.
+ <br></br>
+• Those under the blood were spared from judgment.
+ <br></br>
+
+Israel was delivered from slavery through the blood of the Passover lamb.
+ <br></br>
+
+They did not save themselves by their own strength. God provided the means of deliverance.
+ <br></br>
+
+This event became the foundation of Israel’s annual Passover celebration.
+ <br></br>
+
+And when we reach the New Testament, Paul writes:
+ <br></br>
+
+“Christ our passover is sacrificed for us” (1 Corinthians 5:7).
+ <br></br>
+
+John the Baptist also identifies Jesus as the Lamb of God who takes away the sin of the world (John 1:29).
+ <br></br>
+
+The Passover lamb therefore becomes a powerful picture of Christ’s sacrificial death.
+ <br></br>
+
+4. Mount Sinai: The covenant God established through Moses
+ <br></br>
+After delivering Israel from Egypt, God brought His people to Mount Sinai.
+ <br></br>
+
+There, He established a covenant with Israel through Moses.
+ <br></br>
+
+God gave them His commandments, instructions concerning worship, the priesthood, sacrifices, and the Tabernacle.
+ <br></br>
+
+In Exodus 24:7–8, Moses read the Book of the Covenant to the people. After they agreed to obey, Moses took blood and sprinkled it upon the people, saying:
+ <br></br>
+
+“Behold the blood of the covenant, which the LORD hath made with you concerning all these words.”
+ <br></br>
+
+Notice something important: the covenant was formally established with blood.
+ <br></br>
+
+God also instructed Moses to build the Tabernacle so that He could dwell among His people (Exodus 25:8).
+ <br></br>
+
+But there was a problem.
+ <br></br>
+
+Although Israel had received God’s commandments, the people continued to sin. They needed sacrifices, purification, and atonement.
+ <br></br>
+
+The Mosaic covenant established a system through which Israel could approach God, but the sacrifices had to be repeated.
+ <br></br>
+
+The question remained: How would God establish a covenant in which sins would be forgiven and His people would receive transformed hearts?
+ <br></br>
+
+5. The two goats: The Day of Atonement
+ <br></br>
+One of the most remarkable pictures of redemption appears in Leviticus 16.
+ <br></br>
+
+On the Day of Atonement, God commanded the high priest to take two male goats.
+ <br></br>
+
+These two goats had different purposes.
+ <br></br>
+
+The first goat: The goat sacrificed for sin
+ <br></br>
+
+The first goat was slaughtered as a sin offering. Its blood was taken into the sanctuary and used for atonement and purification.
+ <br></br>
+
+The second goat: The scapegoat
+ <br></br>
+
+The second goat remained alive.
+ <br></br>
+
+Aaron placed both hands upon its head and confessed over it the sins and transgressions of Israel.
+ <br></br>
+
+The goat was then sent away into the wilderness, symbolically carrying the people’s sins away from the community.
+ <br></br>
+
+Look carefully at these two goats:
+ <br></br>
+
+• One died, and its blood was presented for atonement.
+ <br></br>
+• The other carried the confessed sins away into the wilderness.
+ <br></br>
+
+Both goats were involved in the same Day of Atonement, but they represented two different aspects of the ritual.
+ <br></br>
+
+The first emphasized atonement through blood.
+ <br></br>
+
+The second emphasized the removal of sin from the people.
+ <br></br>
+
+This is a powerful part of the Old Testament sacrificial system.
+ <br></br>
+
+When Christians look at the sacrifice of Jesus, they see the fulfillment of the ultimate need for atonement and the removal of sin.
+ <br></br>
+
+Hebrews 9:12 says that Christ entered once into the holy place, obtaining eternal redemption.
+ <br></br>
+
+Unlike the repeated sacrifices of the old system, Christ offered Himself once for all.
+ <br></br>
+
+6. The bronze serpent: Salvation through the one lifted up
+ <br></br>
+Another remarkable event happened during Israel’s journey through the wilderness.
+ <br></br>
+
+In Numbers 21:4–9, the Israelites complained against God and Moses.
+ <br></br>
+
+As judgment, poisonous serpents came among the people, and many were bitten.
+ <br></br>
+
+The people recognized their sin and asked Moses to intercede for them.
+ <br></br>
+
+God instructed Moses to make a bronze serpent and put it upon a pole.
+ <br></br>
+
+Then God gave a remarkable promise: whoever had been bitten and looked at the bronze serpent would live.
+ <br></br>
+
+Think about this carefully.
+ <br></br>
+
+The Israelites were dying from the serpent’s bites. They could not save themselves from the deadly consequence of their condition.
+ <br></br>
+
+God provided a way of life, and they had to look at the serpent lifted up on the pole.
+ <br></br>
+
+Centuries later, Jesus Himself explained the significance of this event.
+ <br></br>
+
+In John 3:14–15, Jesus said:
+ <br></br>
+
+“And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: That whosoever believeth in him should not perish, but have eternal life.”
+ <br></br>
+
+Jesus directly connected the bronze serpent with His own being lifted up.
+ <br></br>
+
+The bronze serpent was a historical event that Jesus used to explain His coming crucifixion.
+ <br></br>
+
+Those who looked at the serpent lived; those who believe in the Son receive eternal life.
+ <br></br>
+
+7. Israel’s repeated failure and God’s promise of a New Covenant
+ <br></br>
+God brought Israel into the Promised Land, the land He had promised to Abraham.
+ <br></br>
+
+But Israel repeatedly disobeyed God.
+
+ <br></br>
+They broke the covenant, worshipped other gods, and turned away from His commandments.
+ <br></br>
+
+God sent prophets to warn them and call them back.
+ <br></br>
+
+Yet God also revealed something greater was coming.
+ <br></br>
+
+Through Jeremiah 31:31–34, God announced that He would establish a New Covenant with the house of Israel and the house of Judah.
+ <br></br>
+
+This covenant would not be like the covenant He made with their fathers when He brought them out of Egypt.
+ <br></br>
+
+God promised:
+ <br></br>
+
+• To put His law within His people.
+ <br></br>
+• To write it upon their hearts.
+ <br></br>
+• To be their God, and they would be His people.
+ <br></br>
+• To forgive their iniquity.
+ <br></br>
+• To remember their sins no more.
+ <br></br>
+
+Notice the difference.
+ <br></br>
+
+At Sinai, the covenant was established through the blood of sacrificed animals, and Israel repeatedly broke it.
+ <br></br>
+
+Through Jeremiah, God promised a New Covenant characterized by forgiveness, an inward transformation, and a new relationship with Him.
+ <br></br>
+
+Ezekiel 36:25–27 also speaks of God cleansing His people, giving them a new heart, and putting His Spirit within them.
+ <br></br>
+
+The Old Testament was pointing toward something greater than the repeated sacrifices and outward observance of commandments.
+ <br></br>
+
+8.The prophets: The coming suffering Redeemer
+ <br></br>
+As Israel’s history continued, God revealed more about the coming Redeemer.
+ <br></br>
+
+Isaiah 53:4–6 describes a servant who would bear the sins of others.
+ <br></br>
+
+He would be wounded for transgressions and bruised for iniquities.
+ <br></br>
+
+Isaiah 53:7 compares him to a lamb led to slaughter.
+ <br></br>
+
+Psalm 22 describes the suffering of the righteous one.
+ <br></br>
+
+Daniel 9:26 speaks about an anointed one who would be cut off.
+ <br></br>
+
+The expectation of the coming Redeemer continued to grow.
+ <br></br>
+
+Remember the entire picture:
+ <br></br>
+
+• Abraham saw God provide a substitute ram.
+ <br></br>
+• Israel was delivered through the blood of the Passover lamb.
+ <br></br>
+• Moses established a covenant through blood.
+ <br></br>
+• The Day of Atonement involved a sacrificed goat and a scapegoat.
+ <br></br>
+• Moses lifted up the bronze serpent so that dying people could live.
+ <br></br>
+• Jeremiah announced the coming New Covenant.
+ <br></br>
+• Isaiah described the suffering servant who would bear the sins of many.
+ <br></br>
+
+All these events belong to the unfolding biblical story.
+ <br></br>
+
+9. Jesus Christ: The fulfillment of the promises and sacrifices
+ <br></br>
+And then came Jesus Christ.
+ <br></br>
+
+The one anticipated through the promises, covenants, sacrifices, and prophecies entered human history.
+ <br></br>
+
+John the Baptist declared:
+ <br></br>
+
+“Behold the Lamb of God, which taketh away the sin of the world” (John 1:29).
+ <br></br>
+
+Jesus identified His blood with the promised New Covenant.
+ <br></br>
+
+At the Last Supper, He said:
+ <br></br>
+
+“This cup is the new testament in my blood, which is shed for you” (Luke 22:20).
+ <br></br>
+
+Notice the connection!
+ <br></br>
+
+Centuries earlier, Moses had declared, “the blood of the covenant” (Exodus 24:8).
+ <br></br>
+
+Now Jesus announces the New Covenant in His own blood.
+ <br></br>
+
+The blood of animals had been part of the old sacrificial system, but Jesus offered Himself.
+ <br></br>
+
+Hebrews 9:12 declares that He entered once into the holy place, obtaining eternal redemption.
+ <br></br>
+
+Hebrews 10:10 explains that we are sanctified through the offering of the body of Jesus Christ once for all.
+ <br></br>
+
+The repeated sacrifices pointed toward the need for a final and sufficient sacrifice.
+ <br></br>
+
+Jesus Christ is presented in the New Testament as that once-for-all sacrifice.
+ <br></br>
+
+And just as Jesus connected the bronze serpent with His crucifixion, He also fulfilled the Passover imagery as the Lamb who gives His life for the salvation of His people.
+ <br></br>
+
+10. From the cross back to Eden: The restoration of humanity
+Now remember where this entire story began.
+ <br></br>
+
+It began in Eden.
+ <br></br>
+
+Adam disobeyed God, and humanity was driven out of the garden.
+ <br></br>
+
+Sin brought separation, suffering, and death.
+ <br></br>
+
+But the story does not end there.
+ <br></br>
+
+Romans 5:18–19 explains the contrast between Adam and Christ.
+ <br></br>
+
+Through one man’s disobedience, many were made sinners.
+ <br></br>
+
+Through the obedience of one man, Jesus Christ, many are made righteous.
+ <br></br>
+
+And the story reaches its beautiful conclusion in Revelation 22:1–3.
+ <br></br>
+
+The tree of life appears again in the New Jerusalem, and God’s servants live in His presence.
+ <br></br>
+
+The story that began with humanity losing access to the tree of life ends with the restoration of God’s people in His presence.
+ <br></br>
+
+THE AMAZING FLOW OF GOD’S REDEMPTION
+ <br></br>
+Consider how the entire biblical story connects:
+ <br></br>
+
+1. Adam: Humanity falls into sin, but God promises a coming Redeemer.
+ <br></br>
+2. Abraham: God provides a ram as a substitute for Isaac.
+ <br></br>
+3. Egypt: The blood of the Passover lamb marks the houses of Israel, and they are delivered from judgment.
+ <br></br>
+4. Moses: God establishes His covenant with Israel through blood.
+ <br></br>
+5. The two goats: One is sacrificed for atonement, while the other symbolically carries Israel’s sins away.
+ <br></br>
+6. The bronze serpent: Dying Israelites look at the serpent lifted up and live.
+ <br></br>
+7. The New Covenant: Jeremiah announces God’s promise of forgiveness and transformed hearts.
+ <br></br>
+8. The prophets: Isaiah and others reveal the coming suffering Redeemer.
+ <br></br>
+9. Jesus Christ: The Lamb of God gives Himself, establishes the New Covenant in His blood, and obtains eternal redemption.
+ <br></br>
+10. Revelation: Humanity’s story of restoration reaches its conclusion in the presence of God.
+ <br></br>
+
+CONCLUSION: THE GOD WHO NEVER ABANDONED HUMANITY
+ <br></br>
+I am amazed by the wisdom and love of God.
+ <br></br>
+Think about it.
+ <br></br>
+
+Humanity fell in Eden, but God gave a promise.
+ <br></br>
+
+Abraham was asked to offer his son, but God provided a substitute.
+ <br></br>
+
+Israel was facing judgment in Egypt, but God provided the Passover lamb.
+ <br></br>
+
+Israel sinned, but God established a sacrificial system and provided a way of atonement.
+ <br></br>
+
+The people were dying from serpent bites, but God provided a way for them to live.
+ <br></br>
+
+Israel broke the covenant, but God promised a New Covenant.
+ <br></br>
+
+The prophets spoke about a suffering Redeemer.
+ <br></br>
+
+And finally, Jesus Christ came.
+ <br></br>
+
+He was not an afterthought in God’s plan. His coming was the great destination toward which the Christian understanding of the biblical story points.
+ <br></br>
+
+From the garden to the cross, from the first promise to the New Covenant, from the blood of the Passover lamb to the blood of Jesus Christ, we see one extraordinary story: God’s plan to redeem humanity and bring us back into fellowship with Him.
+ <br></br>
+
+What was lost through Adam is answered through Christ.
+ <br></br>
+
+What the sacrifices anticipated, Christ accomplished.
+ <br></br>
+
+What the prophets promised, Christ fulfilled.
+ <br></br>
+
+And what began in Eden finds its ultimate restoration in the presence of God.
+ <br></br>
+
+That is why I am amazed by how God worked
+ <br></br>
+
+
+
    ቁራኑ ከክርስትያኖች ቃልኪዳንን ያዝንባቸው እያለ ባይገባዉም፤ቃል ኪዳን ተሰቶን እንደነበረ ያምናል፡፡ 
+ <br></br>
 
 እኛ ክርስትያኖች  የሃይማኖት ትርጉም ላይ ከሙስሊም ወገኖች ጋር አንስማማም፡፡
+ <br></br>
  ሃይማኖት ማለት  ተስፋ ስለምናደርገዉ ነገር የሚያስረግጥ  የማናየዉንም 
  ነገር የሚያስረዳ ነዉ እብራዊያን 11
  <br></br><br></br>
@@ -3214,6 +3725,20 @@ https://sunnah.com/bukhari:3617
   
    
            
+                   
+                        2.Josiphes :-Josephus explicitly mentions Christians by name.
+           
+           In Antiquities of the Jews, Book 18, Chapter 3, Section 3 (§64), he writes  
+           
+                        <Image 
+                             src="/images/about/evid.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+                   
+               
+             
           
            
       

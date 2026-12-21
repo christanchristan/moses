@@ -91,7 +91,512 @@ const AboutSectionTwos = () => {
   ::ለዚህ ነው ቅዱስ ጼጥሮስ  በ የሃዋርያት ስራ 3፤25
   እኛ የነቢያት ልጆችና ፤እግዚአብሄር ለአብርሃም በዘርክ የምድር ወገኖች ይባረካሉ የተባለላቹ የቃል ኪዳን ልጆች ናቹ
    የሚለን፡፡ ታድያ መሲው ክርስቶስ እንደንከተለው የሚከተለኝ የህይወት ብርሃን ይሆንለታል እንጂ በጨለማ አይመላለስም በማለት ይጠራናል፡፡እኛም በክርስቶስ ደም የተደመደመውን አዲሱን ቃል ኪዳን  እያሰብን አዲሱን 
-   መና የጌታችንን ስጋ እየበላን አዲሱን ዘጽት የምድር ህይወት እንሽገረዋለን፡፡ለዚህ ነው በሞት ውስጥ ያሉ ድምጹን ሰምተውታል የሚለን
+   መና የጌታችንን ስጋ እየበላን አዲሱን ዘጽት የምድር ህይወት እንሽገረዋለን፡፡
+      <br></br>
+
+  FROM EDEN TO THE CROSS: THE UNFOLDING PLAN OF GOD’S REDEMPTION
+ <br></br>
+1. Adam: Humanity’s fall and God’s first promise
+ <br></br>
+God created Adam and placed him in the Garden of Eden. But through disobedience, sin entered humanity, and Adam and Eve were driven out of the garden.
+ <br></br>
+
+Humanity lost its fellowship with God. Death and separation entered the human story.
+ <br></br>
+
+Yet, even in the middle of judgment, God gave a promise.
+ <br></br>
+
+In Genesis 3:15, God promised that the offspring of the woman would crush the serpent’s head.
+ <br></br>
+
+The story of redemption began with a promise.
+ <br></br>
+
+2. Abraham: God provides a substitute sacrifice
+ <br></br>
+Generations passed, and God called Abraham. He established a covenant with him, promising that through his offspring all nations of the earth would be blessed (Genesis 12:1–3; 22:18).
+ <br></br>
+
+But something remarkable happened when God tested Abraham.
+ <br></br>
+
+In Genesis 22, God commanded Abraham to offer his beloved son Isaac as a sacrifice.
+ <br></br>
+
+Abraham obeyed and prepared to offer his son. But at the decisive moment, God stopped him.
+ <br></br>
+
+What happened next is important: Abraham saw a ram caught in a thicket and offered it instead of his son.
+ <br></br>
+
+God provided a substitute.
+ <br></br>
+
+Abraham named that place, “The LORD Will Provide” (Genesis 22:14).
+ <br></br>
+
+Consider the significance: Isaac was not sacrificed; God provided a substitute in his place.
+ <br></br>
+
+This becomes an important picture in the biblical story of redemption: the innocent substitute offered in place of another.
+ <br></br>
+
+Abraham became the father of Isaac, Isaac became the father of Jacob, and Jacob’s descendants became the twelve tribes of Israel.
+ <br></br>
+
+3. Egypt: The Passover lamb and Israel’s deliverance
+ <br></br>
+Generations later, Abraham’s descendants found themselves enslaved in Egypt.
+ <br></br>
+
+God raised up Moses to deliver them.
+ <br></br>
+
+But before Israel could leave Egypt, God announced judgment upon the firstborn of Egypt.
+ <br></br>
+
+He gave Israel specific instructions.
+ <br></br>
+
+Each household was to take a lamb without blemish, slaughter it, and put its blood on the doorposts and lintel of its house (Exodus 12:1–13).
+ <br></br>
+
+When God passed through Egypt in judgment, the houses marked with the blood were spared.
+ <br></br>
+
+Notice the pattern:
+ <br></br>
+
+ <br></br>
+• A lamb without blemish was selected.
+ <br></br>
+• The lamb was slaughtered.
+ <br></br>
+• Its blood was placed on the entrance of the house.
+ <br></br>
+• Those under the blood were spared from judgment.
+ <br></br>
+
+Israel was delivered from slavery through the blood of the Passover lamb.
+ <br></br>
+
+They did not save themselves by their own strength. God provided the means of deliverance.
+ <br></br>
+
+This event became the foundation of Israel’s annual Passover celebration.
+ <br></br>
+
+And when we reach the New Testament, Paul writes:
+ <br></br>
+
+“Christ our passover is sacrificed for us” (1 Corinthians 5:7).
+ <br></br>
+
+John the Baptist also identifies Jesus as the Lamb of God who takes away the sin of the world (John 1:29).
+ <br></br>
+
+The Passover lamb therefore becomes a powerful picture of Christ’s sacrificial death.
+ <br></br>
+
+4. Mount Sinai: The covenant God established through Moses
+ <br></br>
+After delivering Israel from Egypt, God brought His people to Mount Sinai.
+ <br></br>
+
+There, He established a covenant with Israel through Moses.
+ <br></br>
+
+God gave them His commandments, instructions concerning worship, the priesthood, sacrifices, and the Tabernacle.
+ <br></br>
+
+In Exodus 24:7–8, Moses read the Book of the Covenant to the people. After they agreed to obey, Moses took blood and sprinkled it upon the people, saying:
+ <br></br>
+
+“Behold the blood of the covenant, which the LORD hath made with you concerning all these words.”
+ <br></br>
+
+Notice something important: the covenant was formally established with blood.
+ <br></br>
+
+God also instructed Moses to build the Tabernacle so that He could dwell among His people (Exodus 25:8).
+ <br></br>
+
+But there was a problem.
+ <br></br>
+
+Although Israel had received God’s commandments, the people continued to sin. They needed sacrifices, purification, and atonement.
+ <br></br>
+
+The Mosaic covenant established a system through which Israel could approach God, but the sacrifices had to be repeated.
+ <br></br>
+
+The question remained: How would God establish a covenant in which sins would be forgiven and His people would receive transformed hearts?
+ <br></br>
+
+5. The two goats: The Day of Atonement
+ <br></br>
+One of the most remarkable pictures of redemption appears in Leviticus 16.
+ <br></br>
+
+On the Day of Atonement, God commanded the high priest to take two male goats.
+ <br></br>
+
+These two goats had different purposes.
+ <br></br>
+
+The first goat: The goat sacrificed for sin
+ <br></br>
+
+The first goat was slaughtered as a sin offering. Its blood was taken into the sanctuary and used for atonement and purification.
+ <br></br>
+
+The second goat: The scapegoat
+ <br></br>
+
+The second goat remained alive.
+ <br></br>
+
+Aaron placed both hands upon its head and confessed over it the sins and transgressions of Israel.
+ <br></br>
+
+The goat was then sent away into the wilderness, symbolically carrying the people’s sins away from the community.
+ <br></br>
+
+Look carefully at these two goats:
+ <br></br>
+
+• One died, and its blood was presented for atonement.
+ <br></br>
+• The other carried the confessed sins away into the wilderness.
+ <br></br>
+
+Both goats were involved in the same Day of Atonement, but they represented two different aspects of the ritual.
+ <br></br>
+
+The first emphasized atonement through blood.
+ <br></br>
+
+The second emphasized the removal of sin from the people.
+ <br></br>
+
+This is a powerful part of the Old Testament sacrificial system.
+ <br></br>
+
+When Christians look at the sacrifice of Jesus, they see the fulfillment of the ultimate need for atonement and the removal of sin.
+ <br></br>
+
+Hebrews 9:12 says that Christ entered once into the holy place, obtaining eternal redemption.
+ <br></br>
+
+Unlike the repeated sacrifices of the old system, Christ offered Himself once for all.
+ <br></br>
+
+6. The bronze serpent: Salvation through the one lifted up
+ <br></br>
+Another remarkable event happened during Israel’s journey through the wilderness.
+ <br></br>
+
+In Numbers 21:4–9, the Israelites complained against God and Moses.
+ <br></br>
+
+As judgment, poisonous serpents came among the people, and many were bitten.
+ <br></br>
+
+The people recognized their sin and asked Moses to intercede for them.
+ <br></br>
+
+God instructed Moses to make a bronze serpent and put it upon a pole.
+ <br></br>
+
+Then God gave a remarkable promise: whoever had been bitten and looked at the bronze serpent would live.
+ <br></br>
+
+Think about this carefully.
+ <br></br>
+
+The Israelites were dying from the serpent’s bites. They could not save themselves from the deadly consequence of their condition.
+ <br></br>
+
+God provided a way of life, and they had to look at the serpent lifted up on the pole.
+ <br></br>
+
+Centuries later, Jesus Himself explained the significance of this event.
+ <br></br>
+
+In John 3:14–15, Jesus said:
+ <br></br>
+
+“And as Moses lifted up the serpent in the wilderness, even so must the Son of man be lifted up: That whosoever believeth in him should not perish, but have eternal life.”
+ <br></br>
+
+Jesus directly connected the bronze serpent with His own being lifted up.
+ <br></br>
+
+The bronze serpent was a historical event that Jesus used to explain His coming crucifixion.
+ <br></br>
+
+Those who looked at the serpent lived; those who believe in the Son receive eternal life.
+ <br></br>
+
+7. Israel’s repeated failure and God’s promise of a New Covenant
+ <br></br>
+God brought Israel into the Promised Land, the land He had promised to Abraham.
+ <br></br>
+
+But Israel repeatedly disobeyed God.
+
+ <br></br>
+They broke the covenant, worshipped other gods, and turned away from His commandments.
+ <br></br>
+
+God sent prophets to warn them and call them back.
+ <br></br>
+
+Yet God also revealed something greater was coming.
+ <br></br>
+
+Through Jeremiah 31:31–34, God announced that He would establish a New Covenant with the house of Israel and the house of Judah.
+ <br></br>
+
+This covenant would not be like the covenant He made with their fathers when He brought them out of Egypt.
+ <br></br>
+
+God promised:
+ <br></br>
+
+• To put His law within His people.
+ <br></br>
+• To write it upon their hearts.
+ <br></br>
+• To be their God, and they would be His people.
+ <br></br>
+• To forgive their iniquity.
+ <br></br>
+• To remember their sins no more.
+ <br></br>
+
+Notice the difference.
+ <br></br>
+
+At Sinai, the covenant was established through the blood of sacrificed animals, and Israel repeatedly broke it.
+ <br></br>
+
+Through Jeremiah, God promised a New Covenant characterized by forgiveness, an inward transformation, and a new relationship with Him.
+ <br></br>
+
+Ezekiel 36:25–27 also speaks of God cleansing His people, giving them a new heart, and putting His Spirit within them.
+ <br></br>
+
+The Old Testament was pointing toward something greater than the repeated sacrifices and outward observance of commandments.
+ <br></br>
+
+8.The prophets: The coming suffering Redeemer
+ <br></br>
+As Israel’s history continued, God revealed more about the coming Redeemer.
+ <br></br>
+
+Isaiah 53:4–6 describes a servant who would bear the sins of others.
+ <br></br>
+
+He would be wounded for transgressions and bruised for iniquities.
+ <br></br>
+
+Isaiah 53:7 compares him to a lamb led to slaughter.
+ <br></br>
+
+Psalm 22 describes the suffering of the righteous one.
+ <br></br>
+
+Daniel 9:26 speaks about an anointed one who would be cut off.
+ <br></br>
+
+The expectation of the coming Redeemer continued to grow.
+ <br></br>
+
+Remember the entire picture:
+ <br></br>
+
+• Abraham saw God provide a substitute ram.
+ <br></br>
+• Israel was delivered through the blood of the Passover lamb.
+ <br></br>
+• Moses established a covenant through blood.
+ <br></br>
+• The Day of Atonement involved a sacrificed goat and a scapegoat.
+ <br></br>
+• Moses lifted up the bronze serpent so that dying people could live.
+ <br></br>
+• Jeremiah announced the coming New Covenant.
+ <br></br>
+• Isaiah described the suffering servant who would bear the sins of many.
+ <br></br>
+
+All these events belong to the unfolding biblical story.
+ <br></br>
+
+9. Jesus Christ: The fulfillment of the promises and sacrifices
+ <br></br>
+And then came Jesus Christ.
+ <br></br>
+
+The one anticipated through the promises, covenants, sacrifices, and prophecies entered human history.
+ <br></br>
+
+John the Baptist declared:
+ <br></br>
+
+“Behold the Lamb of God, which taketh away the sin of the world” (John 1:29).
+ <br></br>
+
+Jesus identified His blood with the promised New Covenant.
+ <br></br>
+
+At the Last Supper, He said:
+ <br></br>
+
+“This cup is the new testament in my blood, which is shed for you” (Luke 22:20).
+ <br></br>
+
+Notice the connection!
+ <br></br>
+
+Centuries earlier, Moses had declared, “the blood of the covenant” (Exodus 24:8).
+ <br></br>
+
+Now Jesus announces the New Covenant in His own blood.
+ <br></br>
+
+The blood of animals had been part of the old sacrificial system, but Jesus offered Himself.
+ <br></br>
+
+Hebrews 9:12 declares that He entered once into the holy place, obtaining eternal redemption.
+ <br></br>
+
+Hebrews 10:10 explains that we are sanctified through the offering of the body of Jesus Christ once for all.
+ <br></br>
+
+The repeated sacrifices pointed toward the need for a final and sufficient sacrifice.
+ <br></br>
+
+Jesus Christ is presented in the New Testament as that once-for-all sacrifice.
+ <br></br>
+
+And just as Jesus connected the bronze serpent with His crucifixion, He also fulfilled the Passover imagery as the Lamb who gives His life for the salvation of His people.
+ <br></br>
+
+10. From the cross back to Eden: The restoration of humanity
+Now remember where this entire story began.
+ <br></br>
+
+It began in Eden.
+ <br></br>
+
+Adam disobeyed God, and humanity was driven out of the garden.
+ <br></br>
+
+Sin brought separation, suffering, and death.
+ <br></br>
+
+But the story does not end there.
+ <br></br>
+
+Romans 5:18–19 explains the contrast between Adam and Christ.
+ <br></br>
+
+Through one man’s disobedience, many were made sinners.
+ <br></br>
+
+Through the obedience of one man, Jesus Christ, many are made righteous.
+ <br></br>
+
+And the story reaches its beautiful conclusion in Revelation 22:1–3.
+ <br></br>
+
+The tree of life appears again in the New Jerusalem, and God’s servants live in His presence.
+ <br></br>
+
+The story that began with humanity losing access to the tree of life ends with the restoration of God’s people in His presence.
+ <br></br>
+
+THE AMAZING FLOW OF GOD’S REDEMPTION
+ <br></br>
+Consider how the entire biblical story connects:
+ <br></br>
+
+1. Adam: Humanity falls into sin, but God promises a coming Redeemer.
+ <br></br>
+2. Abraham: God provides a ram as a substitute for Isaac.
+ <br></br>
+3. Egypt: The blood of the Passover lamb marks the houses of Israel, and they are delivered from judgment.
+ <br></br>
+4. Moses: God establishes His covenant with Israel through blood.
+ <br></br>
+5. The two goats: One is sacrificed for atonement, while the other symbolically carries Israel’s sins away.
+ <br></br>
+6. The bronze serpent: Dying Israelites look at the serpent lifted up and live.
+ <br></br>
+7. The New Covenant: Jeremiah announces God’s promise of forgiveness and transformed hearts.
+ <br></br>
+8. The prophets: Isaiah and others reveal the coming suffering Redeemer.
+ <br></br>
+9. Jesus Christ: The Lamb of God gives Himself, establishes the New Covenant in His blood, and obtains eternal redemption.
+ <br></br>
+10. Revelation: Humanity’s story of restoration reaches its conclusion in the presence of God.
+ <br></br>
+
+CONCLUSION: THE GOD WHO NEVER ABANDONED HUMANITY
+ <br></br>
+I am amazed by the wisdom and love of God.
+ <br></br>
+Think about it.
+ <br></br>
+
+Humanity fell in Eden, but God gave a promise.
+ <br></br>
+
+Abraham was asked to offer his son, but God provided a substitute.
+ <br></br>
+
+Israel was facing judgment in Egypt, but God provided the Passover lamb.
+ <br></br>
+
+Israel sinned, but God established a sacrificial system and provided a way of atonement.
+ <br></br>
+
+The people were dying from serpent bites, but God provided a way for them to live.
+ <br></br>
+
+Israel broke the covenant, but God promised a New Covenant.
+ <br></br>
+
+The prophets spoke about a suffering Redeemer.
+ <br></br>
+
+And finally, Jesus Christ came.
+ <br></br>
+
+He was not an afterthought in God’s plan. His coming was the great destination toward which the Christian understanding of the biblical story points.
+ <br></br>
+
+From the garden to the cross, from the first promise to the New Covenant, from the blood of the Passover lamb to the blood of Jesus Christ, we see one extraordinary story: God’s plan to redeem humanity and bring us back into fellowship with Him.
+ <br></br>
+
+What was lost through Adam is answered through Christ.
+ <br></br>
+
+What the sacrifices anticipated, Christ accomplished.
+ <br></br>
+
+What the prophets promised, Christ fulfilled.
+ <br></br>
+
+And what began in Eden finds its ultimate restoration in the presence of God.
+ <br></br>
+
+That is why I am amazed by how God worked
+ <br></br>
+
    ቁራኑ ከክርስትያኖች ቃልኪዳንን ያዝንባቸው እያለ ባይገባዉም፤ቃል ኪዳን ተሰቶን እንደነበረ ያምናል፡፡ 
 
 እኛ ክርስትያኖች  የሃይማኖት ትርጉም ላይ ከሙስሊም ወገኖች ጋር አንስማማም፡፡
@@ -213,6 +718,22 @@ const AboutSectionTwos = () => {
  ጌታችን መድሃኒታችን ኢየሱስ ክርስቶስ  ተከተሉት ሳይሆን ያለው ተከተሉኝ እያለ ጥሪ አቅርቡዋል ፤ታድያ ስንከተለው፤ ራኢ 1፤8 ላይ እንደሰፈረው ፤ ያለውና የነበረው
   የሚመጣዉም ሁሉንም የሚገዛ ጌታ፤አምላክ ፤ አልፋና ኢሜጋ እኔ ነኝ ባለን መሰረት ያለና የነበረ ፤ ሁሉን የሚገዛ ጌታ አምላክ ብለን ነው የምንከተለው፤ የምንከተለው ፈጣሪን ነው እንጂ ፍጡርን አይደለም፡፡ 
   ራሪ፤1፤ 17 ላይ አትፍራ ፊተኛውና መጨረሻው ህያውም እኔ ነኝ፤ ሞቼም ነበርሁ፤ እነሆም ፤ ከዘላለም እስከ ዘላለም ድረስ ህያው ነኝ ፤ የሞትና፤ የሲኦል መክፈቻ ቁልፍ አለኝ ይላል፡፡
+  
+    <Image 
+        src="/images/about/jg1.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+        <Image 
+        src="/images/about/jg2.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+      
+
+
 <br></br>
 
 የመሲሁ ተከታይ  መሆን ኢቭን እንደ እስልምና የተባረከ ነገር ነው ምክንያቱም አላህ ኢሳን ወጃኢሉ አለዚነ ኢተበኡከ ፈውከ አለዚነ ከፈሩ ኢላ የውሚል ቂያማ፤ እስከምጻት ቀን ድረስ የተከተሉክን የበላይ አደርገዋቸውዋለሁ ብሎታልና
@@ -307,7 +828,11 @@ const AboutSectionTwos = () => {
      
      ብዙ ሙስሊም ወገኖቻችን ፤ ክርስቶስን መከተል ክርስትና ከክርስቶስ ጋር ግኑኝነት
       የለሁም የሚል ደካማ ሙግት ያቀርባሉ ፤ ነገር ግን ለዚ ኢስላማዊ ታሪካዊና ክርስትያናዊ ማስረጃ አሉን፤
-   
+  
+  <br></br>
+   Islamic Evedence        
+        
+     
     <Image 
           src="/images/about/binssss.JPG"
           alt="My Photo" 
@@ -323,45 +848,7 @@ const AboutSectionTwos = () => {
           width={500} 
           height={300} 
         />
-   
-   ታሪካዊ ማስረጃ
-
-    <Image 
-          src="/images/about/sinos.JPG"
-          alt="My Photo" 
-          width={500} 
-          height={300} 
-        />
-    <Image 
-          src="/images/about/bilosssing.JPG"
-          alt="My Photo" 
-          width={500} 
-          height={300} 
-        />
-
-         <Image 
-          src="/images/about/ningo.JPG"
-          alt="My Photo" 
-          width={500} 
-          height={300} 
-        />
-
-  <Image 
-          src="/images/about/ningo.JPG"
-          alt="My Photo" 
-          width={500} 
-          height={300} 
-        />
-        <Image 
-          src="/images/about/miloss.JPG"
-          alt="My Photo" 
-          width={500} 
-          height={300} 
-        />
-
-        
-        
-   
+ 
      
      
      <br></br>
@@ -393,19 +880,22 @@ const AboutSectionTwos = () => {
                   width={500} 
                   height={300} 
                 />
+                <Image 
+                             src="/images/about/filoooos.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
                  <Image 
                              src="/images/about/kinsos.png"
                              alt="My Photo" 
                              width={500} 
                              height={300} 
                            />
-                           <Image 
-                             src="/images/about/filoooos.png"
-                             alt="My Photo" 
-                             width={500} 
-                             height={300} 
-                           />
-
+                           
+<Image src="/images/about/filoking.png" alt="My Photo" width={500} height={300} />
+                https://surahquran.com/tafsir-english-aya-55-sora-3.html   ibnu ketsir ይህ የቁራን ክፍል የኛ እንደሆነ ይነግረናል           
+           <Image src="/images/about/bingossk.png" alt="My Photo" width={500} height={300} /> 
                            
            
            ታሪካዊ ማስረጃ  :- 1 tacites (Tacitus (c. AD 56 – c. 120) was a Roman senator and is widely considered one of the greatest historians of ancient Rome. )
@@ -422,7 +912,17 @@ const AboutSectionTwos = () => {
                   width={500} 
                   height={300} 
                 />
+
+
+                Pliny the Younger
+               
         
+         <Image 
+                  src="/images/about/pliny.png"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
                  <Image 
                   src="/images/about/ningo.JPG"
                   alt="My Photo" 
@@ -443,11 +943,39 @@ const AboutSectionTwos = () => {
                   height={300} 
                 />
         
+        
      
        
         
+             2.Josiphes :-Josephus explicitly mentions Christians by name.
+
+In Antiquities of the Jews, Book 18, Chapter 3, Section 3 (§64), he writes  
+
+             <Image 
+                  src="/images/about/evid.png"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+        
+    <Image 
+                  src="/images/about/evid1.png"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+
+
+    <Image 
+                  src="/images/about/josif.png"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+               
+
                 
-    
+                
   
   ሰዉ ክርስትያን  የክርስቶስ ተከታይ  የሚሆነዉ ክርሰቶስን በተከተለ ጊዜ ነዉ ፡፡
   እኛ ክርስትያኖች ክርስቶስ በስጋ
@@ -542,24 +1070,284 @@ const AboutSectionTwos = () => {
                 <p className="text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed">
                  <br></br> 
                  
-                ክርስቶስ ማነው ለሚለው ጥያቄ መልሱ ኢየሱስ ክርስቶስ አምላክ ነው፡፡ሮሜ 8፤5 አባቶች ለእነርሱ ናቸውና ከነርሱም 
-                ክርስቶስ በስጋ መጣ እርሱም ከሁሉ በላይ ሆኖ የተባረከ አምላክ ነው ይላል፡፡ ይሄ ብቻ አይደለም፤ በ1ኛ ዮሃንስ 5፤20 የእግዚአብሄር ልጅ 
+                ክርስቶስ ማነው ለሚለው ጥያቄ መልሱ ኢየሱስ ክርስቶስ አምላክ ነው፡፡<br></br>
+                
+                ሮሜ 8፤5 አባቶች ለእነርሱ ናቸውና ከነርሱም 
+                ክርስቶስ በስጋ መጣ እርሱም ከሁሉ በላይ ሆኖ የተባረከ አምላክ ነው ይላል፡፡
+               
+                <Image 
+          src="/images/about/kinfoo.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+             <Image 
+          src="/images/about/jg4.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+            <Image 
+          src="/images/about/jg5.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+     ከሁሉ በላይ ሆኖ ቡሩክ ኣምላክ ኢየሱስ መሆኑን ከነገረን ፤ ቡሃላ ፤ ይሄ ስም ከተያዘ ከ ፸0ኣመት ቡሃላ ኣላህ እንዲነው ቢለን ፤ይህ ስም ኣስቀድሞ በክርስቶስ ተይዙዋል ብለን እንመልስለታለን
+          <Image 
+          src="/images/about/fingokilo.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+
+
+        
+
+        <br></br>
+       
+
+                
+
+
+                 ይሄ ብቻ አይደለም፤ በ1ኛ ዮሃንስ 5፤20 የእግዚአብሄር ልጅ 
                 እንደመጣ፤ እውነተኛም የሆነውን እናውቅ ዘንድ፤ልቡናን እንደሰጠን እናውቃለን፤ እውነተኛውም በሆነው፤ በርሱ አለን፤ እርሱም ልጁ ኢየሱስ ክርስቶስ ነው፤ 
-                እርሱ እውነተኛ አምላክና ፤ የዘላለም ህይወት ነው፡፡ቲቶ 2፤13 የታላቁን የአምላካችንና የመድሃኒታችንን የኢየሱስ ክርስቶስን ክብር መገለጠ እየጠበቅን፤ 
+                እርሱ እውነተኛ አምላክና ፤ የዘላለም ህይወት ነው፡፡
+               
+               
+                      <Image 
+          src="/images/about/ck12.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+
+            <Image 
+          src="/images/about/cric2.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+           <Image 
+          src="/images/about/cd1.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+
+<Image 
+          src="/images/about/ck2.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+<Image 
+          src="/images/about/ck3.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+        
+
+
+
+                
+                
+                
+                
+                
+                ቲቶ 2፤13 የታላቁን የአምላካችንና የመድሃኒታችንን የኢየሱስ ክርስቶስን ክብር መገለጠ እየጠበቅን፤ 
+
+
+<Image 
+          src="/images/about/tioto.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+        <Image 
+          src="/images/about/titus.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+        <Image 
+          src="/images/about/titus1.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+         <Image 
+          src="/images/about/titus.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+         <Image 
+          src="/images/about/biloskog.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+        <Image 
+          src="/images/about/filosssing.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+         <Image 
+          src="/images/about/bingosfis.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+          <Image 
+          src="/images/about/tit.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+
+        
+
+        
+        
+
+
+
+
+      
+
                 ቆላሲስ 2፤9 የአምላክነት ሙላት ሁሉ በእርሱ ላይ ይኖራል፡፡ዮሃንስ 20፤29 ቶማስም ኢየሱስን እንዲህ አለው፤ ጌታየ አምላኬም;
-                ዮሃንስ 1፤3 ሁሉ በርሱ ሆነ፤ ቆላስይስ፤ 1፤16 እርሱ ከጨለማ አገዛዝ አዳነን፤ ቤዛነቱንም፤ እርሱንም የሃጥያት ስርየት፤ ወዳገኘንበት፤
+               
+                <Image 
+          src="/images/about/qola.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+
+           <Image 
+          src="/images/about/jio.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+
+           <Image 
+          src="/images/about/kilosin.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+        
+
+        
+               
+                
+                ዮሃንስ 1፤3 ሁሉ በርሱ ሆነ፤
+                
+ <Image 
+          src="/images/about/all.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+        
+                
+                
+<br></br>
+
+                 ቆላስይስ፤ 1፤16 እርሱ ከጨለማ አገዛዝ አዳነን፤ ቤዛነቱንም፤ እርሱንም የሃጥያት ስርየት፤ ወዳገኘንበት፤
+              
                 ወሰ ፍቅሩ ልጅ መንግስት አፈለሰን፤ እርሱም የማይታይ አምላክ ምሳሌ ነው፤ የሚታዩና የማይታዩትም ፤ ዙፋናት ቢሆኑ ወይም ጌትነት፤
                 ወይም አለቅነት ወይም ስልጥጣናት፤ በሰማይና ምድር ያሉት ሁሉ፤ በርሱ ተፈጥረዋልና፤ ከፍጥረት ሁሉ በፊት በኩር ነው
-                ሁሉ በርሱና ለርሱ ተፈጥሩዋል ቆላሲስ 1፤17 ኤፌሶን 2 ፤10 ፤እኛ ፍጥረቱ ነንና ፤ እንመላለስበት ዘንድ እግዚአብሄር አስቀድሞ ያዘጋጀውን፤ መልካሙን ስራ ለማድረግ በክርስቶስ ኢየሱስ ተፈጠርን፡፡
+                ሁሉ በርሱና ለርሱ ተፈጥሩዋል
+                 ቆላሲስ 1፤17
+                     <Image 
+          src="/images/about/qols.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+
+                 
+ <br></br> <br></br>
+                  ኤፌሶን 2 ፤10 ፤እኛ ፍጥረቱ ነንና ፤ እንመላለስበት ዘንድ እግዚአብሄር አስቀድሞ ያዘጋጀውን፤ መልካሙን ስራ ለማድረግ በክርስቶስ ኢየሱስ ተፈጠርን፡፡
+                           <Image 
+          src="/images/about/ce.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+
+
+Revelation 1:17
+ <Image 
+          src="/images/about/jg1.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+          <Image 
+          src="/images/about/jg2.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        /> 
+
+     
+               
+               <br></br>
                 እብራውያን 1፤2 ከጥንት ጀምሮ እግዚአብሄር በብዙ አይነትና ጎዳና፤ ለአባቶቻችን፤ ለነቢያት ተናግሮ፤ 
                 ሁሉን ወራሽ ባደረገው፤ ደግሞም አለማትን በፈጠረበት፤ በልጁ ፤ በዚህ ዘመን መጨረሻ ለእኛ ተናገረን፤
-                 ሶ አምላክ እንደመሆኑ ባህረ ኤልትራን ከፍሎ እስራኤላውያንን ከግብጽ ያወጣቸው 
-                እርሱ ነው፡፡
- 
+              
+                  <Image 
+          src="/images/about/heb.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
 
-                 ኢየሱስ ክርስቶስ የብሉይ ኪዳንን ቤተክርስትያን  ወይም እስራኤልን የመሰረተና 
-                ከግብጽ ባርነት  ያወጣቸው  ነው፡፡ይሁዳ 1፡5 jesus who saved a people out of the land of egibt and
-              distroyed them those who did not beliave  ከግብጽ ሃገር ያዳናቸውና የወጣቸው ኢየሱስ ክርስቶስ ነው ይላል፡፡
+         ስለዚህ ኣምላክ ስለሆነ ሃዋርያቶቹ እራሳቸውን የኢየሱስ ባርያ እያሉ ይጠሩ ነበረ
+
+
+         <br>
+         </br>     
+
+       <Image 
+          src="/images/about/slave.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+         <Image 
+          src="/images/about/slave1.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+          <Image 
+          src="/images/about/juding.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+           
+            <Image 
+          src="/images/about/kipos.png"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+      
+
+         
+               <br></br>   ሶ አምላክ እንደመሆኑ ባህረ ኤልትራን ከፍሎ እስራኤላውያንን ከግብጽ ያወጣቸው 
+                እርሱ ነው፡፡
+
+            ኢየሱስ ክርስቶስ የብሉይ ኪዳንን ቤተክርስትያን  ወይም እስራኤልን የመሰረተና 
+                ከግብጽ ባርነት  ያወጣቸው  ነው፡፡ይሁዳ 1፡5 Now I want to remind you, although you once fully knew it, that Jesus, who saved a people out of the land of Egypt, afterward destroyed those who did not believe. ከግብጽ ሃገር ያዳናቸውና የወጣቸው ኢየሱስ ክርስቶስ ነው ይላል፡፡
                 
 
 <Image 
@@ -579,16 +1367,212 @@ const AboutSectionTwos = () => {
 
 
 
-   ሲቀጥል ከርስቶስ አብላክ ነው የምንለው የአብ በሃሪ ስላለው ነው፤ ከአብ ስለወጣ ነው፤  ይህንን ሙሃመድ ስለገባው አላህ ልጅ ቢኖረው ኖሮ እኔ 
-   ለልጁ  ሰጋጁ ነኝ ብሉዋል፡፡ ለዚህም ነዉ ክርስቶስ ለአምላክ ብቻ የሚደርግን ድርጊት የሚያደርገው    Jesus is god According to the old testament who is ; does the Sabbaths belong to ; yahawe According to the const name = new type(arguments); testament who is the lord of the sabbet; 
-      the prophate malackie says; that the messanger; will come preparing the way of the lord;and the lord will visit his temple; Jesus is god According to the old testament who is ; does the Sabbaths belong to ; yahawe According to the old testament who is the lord of the sabbet; jesus;;; so who is jesus God In the old testament
-      <br></br><br></br>
-       the prophate malackie says; that the messanger; will come preparing the way of the lord;and the lord will visit his temple;
-Who is the messenger will come preparing the way of the lord And the lord will visit his temple;/who is the messanger that preparing the way lord; ; john the babtist If the john the babtist is the messanger preparing ; the way of yahawey;; who is jesus; 
+   ሲቀጥል ከርስቶስ አምላክ ነው የምንለው የአብ በሃሪ ስላለው ነው፤ ከአብ ስለወጣ ነው፤
+   
+    <Image 
+        src="/images/about/bingos.jpg"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+   
+   
+   
+     ይህንን ሙሃመድ ስለገባው አላህ ልጅ ቢኖረው ኖሮ እኔ 
+   ለልጁ  ሰጋጁ ነኝ ብሉዋል፡፡ ለዚህም ነዉ ክርስቶስ ለአምላክ ብቻ የሚደርግን ድርጊት የሚያደርገው  
+   
+   
+    <Image 
+        src="/images/about/areg.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+   
+  Why Jesus Is God According to the Old Testament and the New Testament
 
-.yahawe <br></br>According to the bible who carries the title I am; Yahawey exedos 3 According to the new testament; who carrey In the old testament who call him self the bigning and the end yahawe; And in the new testament jesus calls him self ; the bigning and the end;;;;
-ow does hashim believe that you should ouner; god? Hashim believes that the way yiou should houner; god is you should bow down and worship him; ; according to the bible; We houner god the father; we should bow down and worship correct But jesus said houner the son even as you hounour the father; so If we bow down and worship the father; what should we do to the son ;bow down and worship; so Jesus litrilly says; ;I am god bow down and worship me;
+
+  <br>
+  </br>
+
+
+  1. Who is the Lord of the Sabbath?
+  
+  <br>
+  </br>
+- Old Testament: The Sabbath belongs to Yahweh (Exodus 20:10–11).
+
+  <br>
+  </br>- New Testament: Jesus declares, “The Son of Man is Lord even of the Sabbath.” (Mark 2:28).
+
+  <br>
+  </br>Question: If the Sabbath belongs to Yahweh, and Jesus declares Himself Lord of the Sabbath, what does this reveal about Jesus' divine authority?
+
+  <br>
+  </br>2. Who prepares the way for Yahweh?
+
+  <br>
+  </br>Malachi 3:1
+“Behold, I send my messenger, and he shall prepare the way before me: and the Lord, whom ye seek, shall suddenly come to his temple.”
+
+<br></br>- The messenger prepares the way for Yahweh.
+-<br></br> John the Baptist is identified as the messenger preparing the way (Mark 1:2–4; Matthew 11:10).  <br></br>
+- Jesus is the Lord who comes to His temple.
 <br></br>
+Question: If John prepares the way for Yahweh, and Jesus is the one who comes, what does this reveal about Jesus' identity?
+<br></br>3. Who is the great I AM?
+<br></br>Old Testament — Exodus 3:14<br></br>
+“I AM THAT I AM.”<br></br>
+
+God reveals His divine name to Moses.<br></br>
+
+New Testament — John 8:58<br></br>
+“Before Abraham was, I am.”
+<br></br>
+Jesus uses the expression I AM and identifies Himself with an expression of divine identity.
+<br></br><br></br>4. Who is the Beginning and the End?
+<br></br>Old Testament — Isaiah 44:6
+<br></br>“I am the first, and I am the last; and beside me there is no God.”
+
+<br></br>This is Yahweh speaking.
+
+<br></br>New Testament — Revelation 22:13, 16
+<br></br>“I am Alpha and Omega, the beginning and the end, the first and the last.”
+
+<br></br>Jesus identifies Himself with these divine titles.
+<br></br><br></br>5. Who deserves worship and honor?
+<br></br>John 5:23
+<br></br>“That all men should honour the Son, even as they honour the Father.”
+
+<br></br>Jesus does not ask for an honor inferior to the Father's. He demands that the Son receive the same honor as the Father.
+
+<br></br>Hebrews 1:6
+<br></br>“Let all the angels of God worship him.”
+
+<br></br>The Father commands the angels to worship the Son.
+
+<br></br>Question: If the Father deserves worship, and the Son must be honored just as the Father is honored, should we worship the Son? The biblical answer is yes.
+<br></br><br></br>6. Who came from heaven?
+Old Testament — Micah 5:2
+<br></br>“Whose goings forth have been from of old, from everlasting.”
+
+<br></br>New Testament — John 6:38
+<br></br>“For I came down from heaven.”
+
+<br></br>John 16:28
+<br></br>“I came forth from the Father, and am come into the world.”
+
+<br></br>Jesus describes Himself as having heavenly origin, not merely as someone who began existing when He was born in Bethlehem.
+<br></br><br></br>7. Who is the Creator?
+<br></br>Old Testament — Isaiah 44:24
+<br></br>“I am the LORD, that maketh all things; that stretcheth forth the heavens alone.”
+
+<br></br>Yahweh declares Himself the Creator.
+<br></br>
+New Testament — John 1:3<br></br>
+“All things were made by him; and without him was not any thing made that was made.”
+<br></br>
+Colossians 1:16
+“For by him were all things created.”
+
+Jesus is identified as the Creator of all things.
+8. Who receives the worship of angels?
+Old Testament — Psalm 97:7
+“Worship him, all ye gods.”
+
+<br></br>New Testament — Hebrews 1:6
+“Let all the angels of God worship him.”
+
+Hebrews applies this divine worship to the Son.
+
+
+
+  <br>
+  </br>
+9. እስራኤልን የሚሰበስበው ማን ነው?
+በብሉይ ኪዳን — ሕዝቅኤል 34፥11–13
+<br>
+  </br>
+እግዚአብሔር በጎቹን ራሱ እንደሚፈልግና ከተበተኑበት ስፍራ እንደሚሰበስባቸው ይናገራል።
+<br>
+  </br>
+በአዲስ ኪዳን — ማቴዎስ 23፥37
+<br>
+  </br>
+ኢየሱስ እንዲህ ይላል፦
+ዶሮም ጫጩቶቿን ከክንፎቿ በታች እንደምትሰበስብ ልጆችሽን ልሰበስብ ስንት ጊዜ ወደድሁ!
+<br>
+  </br>
+ዮሐንስ 10፥11
+እኔ መልካሙ እረኛ ነኝ፤ መልካሙ እረኛ ነፍሱን ስለ በጎቹ ያኖራል።
+<br>
+  </br>
+ዮሐንስ 10፥16
+ከዚህ በረት ያልሆኑ ሌሎች በጎች አሉኝ፤ እነርሱንም ማምጣት ይገባኛል።
+<br>
+  </br>
+የክርክር ጥያቄ፦
+
+በሕዝቅኤል 34 እግዚአብሔር በጎቹን ራሱ እንደሚሰበስብ ተናግሯል። በዮሐንስ 10 ደግሞ ኢየሱስ በጎቹን ለመሰብሰብ እንደሚመጣ ይናገራል። ይህ ስለ ኢየሱስ ማንነት ምን ያሳያል?
+
+<br></br>
+10. እግዚአብሔርን ብቻ መውደድ ነው ያለብን?
+በብሉይ ኪዳን — ዘዳግም 6፥5
+አምላክህንም በፍጹም ልብህ፥ በፍጹም ነፍስህ፥ በፍጹም ኃይልህ ውደድ።
+<br>
+  </br>
+እግዚአብሔርን ከሁሉ በላይ መውደድ አለብን።
+<br>
+  </br>
+በአዲስ ኪዳን — ማቴዎስ 10፥37
+<br>
+  </br>
+ኢየሱስ እንዲህ ይላል፦
+አባቱን ወይም እናቱን ከእኔ ይልቅ የሚወድ ለእኔ የሚገባ አይደለም፤ ወንድ ልጁንም ወይም ሴት ልጁን ከእኔ ይልቅ የሚወድ ለእኔ የሚገባ አይደለም።
+<br>
+  </br>
+ዮሐንስ 14፥15
+ብትወዱኝ ትእዛዜን ጠብቁ።
+<br>
+  </br>
+የክርክር ጥያቄ፦
+
+እግዚአብሔርን ከሁሉ በላይ መውደድ ካለብን፣ ኢየሱስ ደግሞ ከአባትና ከእናት እንኳን በላይ እርሱን እንድንወድ ከጠየቀን ይህ ስለ እርሱ ማንነት ምን ያሳያል?
+
+
+
+
+<br></br><br></br>
+<h2> The History of the Christian Church </h2>
+
+
+
+ <Image 
+        src="/images/about/chur.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+       <Image 
+        src="/images/about/finsook.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+<br></br>
+Once historical evidence confirms that an event happened,
+ you don't ask random outsiders to define it—you go to the eyewitnesses who were actually there. In the same way, once history confirms that Christianity originated directly from Christ and his earliest followers, the most authoritative source on what Christianity is must be the Christians(Church)themselves, not later outsiders
+<br></br>
+
+ለምሳሌ በአካባቢህ የተኩስ ድምፅ ብትሰማ፣ አንድ ነገር መፈጠሩን እርግጠኛ ትሆናለህ። ከዚያ በኋላ 'ምን ተፈጠረ?' ብለህ የምትጠይቀው በቦታው የነበሩትን የዓይን እማኞች እንጂ፣ ከሩቅ ያለውን ወይም ድርጊቱ ካለፈ ከረጅም ጊዜ በኋላ የመጣውን ሰው አይደለም። ልክ እንደዚሁ፣ ክርስትና ከክርስቶስ መጀመሩን በታሪክ ካወቅን፣ ስለ ክርስትና እውነት መጠየቅ ያለብን በቦታው የነበሩትን የክርስቶስን ተከታዮች (የመጀመሪያዎቹን ክርስቲያኖች) ነው። እስልምና ግን ከሙሐመድ በፊት በታሪክ ምንም ዓይነት ድምፅ፣ ጽሑፍም ሆነ ገለልተኛ ማስረጃ የለውም። ታዲያ ከሙሐመድ በፊት አንድም ገለልተኛ ምስክር ሳንሰማ፣ እስልምና 
+ከሙሐመድ በፊት ነበር ብለን በታሪክ እንዴት ልናምን እንችላለን? 
+<br></br>
+
+
+   
+
+
 
 እስራኤላዉያን(የእግዚአብሄር ህዝቦች) ማህበር ካሃል/ ቤተክርስትያን ይባላል፡፡የሃዋ 7፡26 በማህበር መካከል የሚለው ግሪኩ ቤተክርስትያ ነው የሚለው፡፡
 ፡የሃዋ 7፡26 ይህ ሰው በሲና ተራራ ከተናገረው መላክና ከአባቶቻችን  ጋር በምድረ በዳ በማህበር ዉስጥ የነበረው ነው፡፡ይላል
@@ -626,33 +1610,126 @@ revelation 5:3 worthy is the lamp that was slain.
 ቅዱስ ጳዉሎስ በሃዲስ ኪዳን ቤተክርስትያን ዉስጥ ሆኖ ፋሲካችን ክርስቶስ ታርዱዋልና በማለት አዲስ ፋሲካ እንዳለ ይናገራል፡፡በብሉይ ኪዳን ማህበር /በብሉይ ኪዳን ቤተክርስትያን  የሚታወቅ በእስራኤላዉያን ፋንታ በግ እነሱን ተተክቶ በግ በመሞቱ ፤ 
 ፋሲካ እንዳለ፤ከእስራኤላዉያን ሞተ በማለፉ የሚታወቅ የፋሲካ (የመሽጋገር) በአል ይደረግ ነበረ፤ ታዲያ  ፋሲካችን ክርስቶስ ታርዱዋልና በማለት አዲስ ፋሲካ እንዳለ ከነገረን
  አዲስ ፋሲካ ካለ ደግሞ አዲስ ዘጽአት፤ አዲስ ሙሴ ፤ አዲስ ቃል ኪዳን፤ አዲስ ህግ ና አዲስ ፈረኦን፤ አዲስ ግብጽ ፤ አዲስ በረሃና አዲስ ከነአን ፤ አዲስ መና አለ፡
- ፡the new testament is the story of the new exedos ,
-of a new israel being taken of a new egipt , being set free from  their bondage ,their slavery to a new pheron,
-going through a new wildness ,as they make their way to a new canan heavenly jerusalem.
-ጌታችን ህግና ነቢያትን  ልሽር አለመጣሁም ልፈጽም እንጂ አለ፤ ይህም በዚያ ፓዝ  ዉስጥ አልፎ ህጉን ፍጹም ሊያደርጋቸው እንደመጣ የሚያሳይ ነው፡፡
+ <br></br>
+ 
+
+
+       <Image 
+        src="/images/about/finsook.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+The New Testament is the story of a new Exodus: a new Israel being led out of a new Egypt, set free from bondage and slavery under a new Pharaoh, and journeying through a new wilderness on their way to a new Canaan—the heavenly Jerusalem
+ <br></br>ጌታችን ህግና ነቢያትን  ልሽር አለመጣሁም ልፈጽም እንጂ አለ፤ ይህም በዚያ ፓዝ  ዉስጥ አልፎ ህጉን ፍጹም ሊያደርጋቸው እንደመጣ የሚያሳይ ነው፡፡
 ለምሳሌ በብሉይ ኪዳን ያለደም ስርየት የለም፤ ይህንን ስርአት ሊሽር ሳይሆን፤ የእንሣት ደም ፍጹም ስላልነበረ
 
-(ኢያሱ እንዳለው የስጋ የጊዜያዊ ሃጥያትን ይቅር የሚያስብል ብቻ በመሆኑና ማንም በዚህ ደም ገነት ገባ የተባለ ስለሌለ ፍጹም ስላልሆነ ) በራሱ ደም ፍጹም ሊያደርገው ነው፡፡
+( የስጋ የጊዜያዊ ሃጥያትን ይቅር የሚያስብል ብቻ በመሆኑና ማንም በዚህ ደም ገነት ገባ የተባለ ስለሌለ ፍጹም ስላልሆነ ) በራሱ ደም ፍጹም ሊያደርገው ነው፡፡
+
+<br></br>የብሉይኪዳን መስዋእቶች ስጋን ለማንጻት የሚጠቅሙና ለክርስቶስ ጥላ እንደሆኑ
+  <Image 
+        src="/images/about/why.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/binsi.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/ff.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+        <Image 
+        src="/images/about/bilockate.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+ <Image 
+        src="/images/about/sssssa.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
 <br></br>
 አዲሱ ፋሲካ ክርስቶስ ነው 
 <br></br>
 አዲሱፋሲካበርስቶስ ነው = በዚያች ቤተክርስትያን የነበረው የፋካው በግ ነውር የሌለበት ጠቦት ነበረ 1ኛ ጼጥሮስ 1፤19 በወርቅና በብር ሳይሆን ነውር እንደሌለበት ጠቦት በከበረ ብክርስቶስ ደም እንደተዋጃቹ ታውቃላቹ ይላል፡፡
 ክርስቶስ የተሰቀለው በፋሲካ በአል ነው፡፡
+ <Image 
+        src="/images/about/news.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+
 <br></br>
 
 አዲሱ በረሃ የኛ በዚህ ምድር ላይ ህይወት ነው፡፡
+ <Image 
+        src="/images/about/des.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
 <br></br>
+
+
+
  አዲሱ መና የጌታችን ስጋና ደም ነው፤when jewsh said to them always give us this bread he said to them.
  i am the bread of life .he who come to me will never hunger.who everthursty will nevery thursty again
+ <Image 
+        src="/images/about/binkobas.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/fok.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
  <br></br>
  አዲሱ ፈረኦንና ሰይጣን ነው፡ህዝቅኤል 29፤1᎒3 ፈረኦን ትልቁ ድራጎን ተብሉዋል፤ ራኢ 12፤9 ላይ ደግሞ ሰይጣን አዲሱ ድራጎን ተብሉዋል፤ 1ኛ ዮሃ 5፡19
+ <Image 
+        src="/images/about/set.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+
 <br></br>
  
 ዘጻታችን፤ ሞታችን ነው ፤ ሁለተኛ  ጼጥሮስ 1፤14፤ስለዚህ እስራኤላዉያን መናን በልተው ከነአን እንደገቡ እኛም የጌታን ስጋ ና ደም በልተን ከነአን መንግስተ ሰማያት እንገባለን
 
+<Image 
+        src="/images/about/binkin.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
 <br></br>አዲሲቱ እስራኢል ደግሞ እኛ እስራኤል ዘነብስ ተብለን የምንጠራዉ ክርስትያኖች(ቤተ ክርስትያን) ነች፡፡ቀደምቱዋ ቤተክርስትያን እስራኤል ነበረች፤ israel was the original church ዘጻትን ያደረገችው የብሉይኪዳን እስራኤል ፤ የብሉይ ኪዳን ቤተክርስትያን ስትሆን አዲሲቱዋ 
 ኢየሩሳሌም ደግሞ እኛ ቤተክርስትያን ነች
-
+<Image 
+        src="/images/about/fiso.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
 
 <br></br>
 
@@ -725,7 +1802,8 @@ going through a new wildness ,as they make their way to a new canan heavenly jer
 mathew 5:17 do not think that i came to abolish the law or the prophate ,i have not come to abolish him but to fullfill them.
 እነዚህ ህጎች በአንድ ቃል ይፈጽማሉ እርሱም ባለእንጀራህን እንደራስክ ዉደድ በሚለው
 <br></br>
-Delevery from Slavery: luke 4: the spirate of the low is with me , he sent me to proclaim freedom for the prisonors.he deliver as from sin 
+
+Delevery from Slavery: luke 4:The Spirit of the Lord is with me; He sent me to proclaim freedom for the prisoners and deliver us from sin
 <br></br>
 the read see crossing= ይህ መሻገር እስራኤልን ብቻ የፈቀደ ግ ን ግብጽን ያሰጠመ ያላሽገረ ነው፤ ጻዉሎስ ጥምቀትን ሮሜ 6 ላይ ከክርስቶስ ጋር መቀበርንና ለአዲስ ህይወት መነሳትን ይጠይቃል፡፡
 ሃጥያትን በመተው በጥምቀት ውስጥ ማለፍ፤ከዚያን ከክርስቶ ጋር መኖር
