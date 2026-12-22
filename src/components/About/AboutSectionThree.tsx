@@ -553,6 +553,157 @@ In Epistle to the Philadelphians (4:1), he said:
 
 <br></br><br></br>
 
+<br></br><br></br> <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl"> 🔹 1.2- The History of the Christian Church  የክርስቲያን ቤተ ክርስቲያን ታሪክ በብሉይ ኪዳን  </h3> <Image src="/images/about/chur.png" alt="My Photo" width={500} height={300} /> <Image src="/images/about/finsook.png" alt="My Photo" width={500} height={300} /> እስራኤላዉያን(የእግዚአብሄር ህዝቦች) ማህበር ካሃል/ ቤተክርስትያን ይባላል፡፡የሃዋ 7፡26 በማህበር መካከል የሚለው ግሪኩ ቤተክርስትያ ነው የሚለው፡፡ ፡የሃዋ 7፡26 ይህ ሰው በሲና ተራራ ከተናገረው መላክና ከአባቶቻችን  ጋር በምድረ በዳ በማህበር ዉስጥ የነበረው ነው፡፡ይላል ሄዳቹ ይህን ማህበር የሚለውን ስም በግሪክ ስታዩት ቀጥያ ጌታችን  እመሰርታለው ያለውን አቅሌስያ ወይም  ቤተክርስትያኔን የሚለውን ቃል ነው የምታገኙት፡፡ ሶ የእስራኤል ማህበር/ካሃል/ቤተክርስትያን አለ፤ የክርስትያኖች ማህበር/ ከሃል///ቤተክርስትያን አለች <Image  src="/images/about/c1.JPG" alt="My Photo" width={500} height={300} /> <Image src="/images/about/c22.JPG" alt="My Photo" width={500} height={300} /> <Image src="/images/about/c33.JPG" alt="My Photo" width={500} height={300} /> <br></br> የብሉይ ኪዳን ማህበር ዉስጥ ፋሲካ፤  ዘጽአት፤  ሙሴ ፤  ቃል ኪዳን፤ ህግ  ፈረኦን፤ ግብጽ ፤ በረሃና አዲስ ከነአን ፤ መና  ነቢያቶች አሉ፡፡ revelation 5:3 worthy is the lamp that was slain. <br></br> ቅዱስ ጳዉሎስ በሃዲስ ኪዳን ቤተክርስትያን ዉስጥ ሆኖ ፋሲካችን ክርስቶስ ታርዱዋልና በማለት አዲስ ፋሲካ እንዳለ ይናገራል፡፡በብሉይ ኪዳን ማህበር /በብሉይ ኪዳን ቤተክርስትያን  የሚታወቅ በእስራኤላዉያን ፋንታ በግ እነሱን ተተክቶ በግ በመሞቱ ፤ ፋሲካ እንዳለ፤ከእስራኤላዉያን ሞተ በማለፉ የሚታወቅ የፋሲካ (የመሽጋገር) በአል ይደረግ ነበረ፤ ታዲያ  ፋሲካችን ክርስቶስ ታርዱዋልና በማለት አዲስ ፋሲካ እንዳለ ከነገረን አዲስ ፋሲካ ካለ ደግሞ አዲስ ዘጽአት፤ አዲስ ሙሴ ፤ አዲስ ቃል ኪዳን፤ አዲስ ህግ ና አዲስ ፈረኦን፤ አዲስ ግብጽ ፤ አዲስ በረሃና አዲስ ከነአን ፤ አዲስ መና አለ፡ <br></br> <Image src="/images/about/finsook.png" alt="My Photo" width={500} height={300} /> The New Testament is the story of a new Exodus: a new Israel being led out of a new Egypt, set free from bondage and slavery under a new Pharaoh, and journeying through a new wilderness on their way to a new Canaan—the heavenly Jerusalem <br></br>ጌታችን ህግና ነቢያትን  ልሽር አለመጣሁም ልፈጽም እንጂ አለ፤ ይህም በዚያ ፓዝ  ዉስጥ አልፎ ህጉን ፍጹም ሊያደርጋቸው እንደመጣ የሚያሳይ ነው፡፡ ለምሳሌ በብሉይ ኪዳን ያለደም ስርየት የለም፤ ይህንን ስርአት ሊሽር ሳይሆን፤ የእንሣት ደም ፍጹም ስላልነበረ ( የስጋ የጊዜያዊ ሃጥያትን ይቅር የሚያስብል ብቻ በመሆኑና ማንም በዚህ ደም ገነት ገባ የተባለ ስለሌለ ፍጹም ስላልሆነ ) በራሱ ደም ፍጹም ሊያደርገው ነው፡፡ <br></br>የብሉይኪዳን መስዋእቶች ስጋን ለማንጻት የሚጠቅሙና ለክርስቶስ ጥላ እንደሆኑ <Image src="/images/about/why.png" alt="My Photo" width={500} height={300} /> <Image src="/images/about/binsi.png" alt="My Photo" width={500} height={300} /> <Image src="/images/about/ff.png" alt="My Photo" width={500} height={300} /> <Image src="/images/about/bilockate.png" alt="My Photo" width={500} height={300} /> <Image src="/images/about/sssssa.png" alt="My Photo" width={500} height={300} /> <br></br> አዲሱ ፋሲካ ክርስቶስ ነው! <br></br> አዲሱ ፋሲካ በክርስቶስ ውስጥ ተፈጽሟል። በብሉይ ኪዳን የፋሲካው በግ ነውር የሌለበት ጠቦት ነበር። ይህም ወደፊት የሚመጣውን እውነተኛውን የፋሲካ በግ ማለትም ክርስቶስን ያመለክት ነበር። 1ኛ ጴጥሮስ 1፥18-19 እንዲህ ይላል፦ እኛ በወርቅና በብር ሳይሆን፣ ነውርና እድፍ እንደሌለበት ጠቦት በሆነው በክርስቶስ ክቡር ደም እንደተዋጅን እናውቃለን። እዚህ ጴጥሮስ ክርስቶስን ከፋሲካው ነውር ከሌለበት ጠቦት ጋር ያገናኘዋል። ይህም ክርስቶስ የእውነተኛው ፋሲካ መሥዋዕት መሆኑን ያሳያል። <Image src="/images/about/news.png" alt="My Photo" width={500} height={300} /> <br></br> አዲሱ በረሃ የኛ በዚህ ምድር ላይ ህይወት ነው፡፡ <Image src="/images/about/des.png" alt="My Photo" width={500} height={300} /> <br></br> አዲሱ መና የጌታችን ስጋና ደም ነው፤when jewsh said to them always give us this bread he said to them. i am the bread of life .he who come to me will never hunger.who everthursty will nevery thursty again <Image src="/images/about/binkobas.png" alt="My Photo" width={500} height={300} /> <Image src="/images/about/fok.png" alt="My Photo" width={500} height={300} /> <br></br> አዲሱ ፈረኦንና ሰይጣን ነው፡ህዝቅኤል 29፤1᎒3 ፈረኦን ትልቁ ድራጎን ተብሉዋል፤ ራኢ 12፤9 ላይ ደግሞ ሰይጣን አዲሱ ድራጎን ተብሉዋል፤ 1ኛ ዮሃ 5፡19 <Image src="/images/about/set.png" alt="My Photo" width={500} height={300} /> <br></br> ዘጻታችን፤ ሞታችን ነው ፤ ሁለተኛ  ጼጥሮስ 1፤14፤ስለዚህ እስራኤላዉያን መናን በልተው ከነአን እንደገቡ እኛም የጌታን ስጋ ና ደም በልተን ከነአን መንግስተ ሰማያት እንገባለን <Image src="/images/about/binkin.png" alt="My Photo" width={500} height={300} /> <br></br>አዲሲቱ እስራኢል ደግሞ እኛ እስራኤል ዘነብስ ተብለን የምንጠራዉ ክርስትያኖች(ቤተ ክርስትያን) ነች፡፡ቀደምቱዋ ቤተክርስትያን እስራኤል ነበረች፤ israel was the original church ዘጻትን ያደረገችው የብሉይኪዳን እስራኤል ፤ የብሉይ ኪዳን ቤተክርስትያን ስትሆን አዲሲቱዋ ኢየሩሳሌም ደግሞ እኛ ቤተክርስትያን ነች <Image src="/images/about/fiso.png" alt="My Photo" width={500} height={300} /> <br></br> ጌታችን ኢየሱስ ክርስቶስ በመስቀል ላይ በሞተበት ቅጽበት፣ የቤተ መቅደሱ መጋረጃ ከላይ ወደ ታች ተቀደደ (ማቴዎስ 27፥50-51፤ ማርቆስ 15፥37-38)። ይህ ተራ የታሪክ ክስተት ብቻ ሳይሆን፣ በክርስቶስ ሞት የተፈጸመውን ታላቅ የድነት ሥራ የሚያመለክት ነው። በብሉይ ኪዳን እግዚአብሔር ለሙሴ የሰማያዊውን ነገር ምሳሌና ንድፍ ካሳየው በኋላ፣ ምድራዊውንቅደስ በዚያው কድፍ ஈሠረት எንዲሠራ ஠ዘዘው (ዘጸአት 25፥40)። ঋህ ఝድራዊቅደስ గንየሰማያዊው ఊነተኛቅደስ ഝሳሌና ഥላ ബቻ ഐበር (ዕብራውያን 8፥5፤ 9፥24)። በዚያ ሥርዓት መሠረት ወደ መጋረጃው በስተጀርባ ወደሚገኘው ወደ ቅድስተ ቅዱሳኑ ለመግባት የሚፈቀድለት ሊቀ ካህናቱ ብቻ ነበር፤ እርሱም በዓመት አንድ ጊዜ በስርየት ቀን ብቻ ይገባ ነበር (ዘሌዋውያን 16፥2፣ 29-34፤ ዕብራውያን 9፥7)። ይህም የኃጢአትን ከባድነትና የሰው ልጅ በራሱ ጽድቅ ወደ እግዚአብሔር ቅድስና መቅረብ እንደማይችል ያሳይ ነበር። ወደ ቅድስተ ቅዱሳኑ መግባት በጥብቅ ሕግና በመሥዋዕት ሥርዓት የተገደበ ነበር። ሊቀ ካህናቱ ያለ ተገቢው ዝግጅትና የእግዚአብሔርን ትእዛዝ ሳይጠብቅ ከገባ ሊሞት ይችል ነበር (ዘሌዋውያን 16፥2፣ 13)። ይህ ሁኔታ የእግዚአብሔርን ፍጹም ቅድስናና የሰውን ኃጢአተኛነት ያሳይ ነበር። ነገር ግን በጌታችን ሞት ወቅት መጋረጃው ከላይ ወደ ታች መቀደዱ በሰው ኃይል ሳይሆን በእግዚአብሔር የተከፈተ መንገድ መኖሩን ያመለክታል። ከዚያ በኋላ የምድራዊው መቅደስ ሥርዓት በክርስቶስ የተፈጸመውን ሙሉ የድነት ሥራ እንደሚጠቁም ተገለጠ። ዕብራውያን 9፥11-12 እንደሚናገረው፣ ክርስቶስ በፍጥረት ያልተሠራውን በታላቁና ፍጹም በሆነው ድንኳን በኩል ወደ ቅድስት ገባ፤ በፍየልና በጥጃ ደም ሳይሆን በራሱ ደም አንድ ጊዜ ገብቶ ዘላለማዊ ቤዛነትን አገኘ። ዕብራውያን 9፥24 ደግሞ ክርስቶስ በእጅ ወደተሠሩት ቅዱሳን ስፍራዎች ሳይሆን ሰማይ ራሱ ወደሚገኘው የገባው ለእኛ በእግዚአብሔር ፊት ለመታየት እንደሆነ ያብራራል። ከዚህም በላይ፣ ክርስቶስ የመሥዋዕት ሥራውን ከፈጸመ በኋላ በእግዚአብሔር ቀኝ ተቀመጠ (ዕብራውያን 10፥11-14)። ይህም የእርሱ መሥዋዕት ፍጹምና አንድ ጊዜ ለዘላለም በቂ መሆኑን ያሳያል። ስለዚህ፣ የመጋረጃው መቀደድ በክርስቶስ ሞት የሰው ልጅ ወደ እግዚአብሔር የሚቀርብበት አዲስና ሕያው መንገድ መከፈቱን ያመለክታል። ቀድሞ በመጋረጃ የተገደበው መግቢያ፣ አሁን በኢየሱስ ክርስቶስ ደም ለሚያምኑት ተከፍቷል። ዕብራውያን 10፥19-20፦ በኢየሱስ ደም ወደ ቅድስተ ቅዱሳኑ ለመግባት ድፍረት አለን፤ ይህንም መንገድ በመጋረጃው ማለትም በሥጋው በኩል አዘጋጀልን። <Image src="/images/about/c1.JPG" alt="My Photo" width={500} height={300} /> <Image src="/images/about/c22.JPG" alt="My Photo" width={500} height={300} />
+ እብራዊያን 2፡18 መዝሙር 22፤22 ን በመጥቀስ 
+ ያቺ የመጀመርያዋ ቤተክርስትያን እስራኤል (የእስራኤል ጉባኤ )
+  እንደሆነ ይነግረናል፡፡ <Image src="/images/about/c33.JPG" alt="My Photo" width={500} height={300} />
+
+
+      የብሉይ ኪዳኑዋ ቤተክርስትያን ሙሴና አሮን  ካህን ነበራት 
+ <Image 
+        src="/images/about/a44.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+<br></br>
+
+ከዲንጋይ የወጣዉ ዉሃ፤  አለቱ ተመቶ እስራኤላዉያን ከጥምዉሃ እንደረኩ ሁሉ ፤ ጌታችን ለሃጥያታችን ተመቶ፤የህይወት ዉሃን ሰጠን፤ ዮሃንስ 4፤14 
+እኔ የምሰጠዉን ዉሃ የሚጠጣ ለዘላለም አይጠማም፡፡
+1coronthien they drank from spritual water that እኔ የምሰጠው ዉሃ በእርሱ ዉስጥ ለዘላለም ህይወት የሚፈልቅ የዉሃ ምንጭ ይሆናል
+<br></br>
+መርዛማዉ ሃጥያተኛዉ በደለኛው እባብ ለበደለው ያልበደለው ንጹ እባብ በመሰቀሉ ከእስራኤላዉያን ከሞት እንደዳኑ ሁሉ፤ ስለበደላችን ስለሃጥያታችን እኛ መሞት ሲኖርብን አንዱ ስለሁሉ ሞተ
+<br></br>
+አዲሱ ቃል ኪዳን በኛና በክርስቶስ መካከል የተገባው ቃል ኪዳን ነው፤ የእግዚአብሄር ህዝብና እግዚአብሄር ያደረጉታ ቃል ኪዳን በሲና ተራራ በእንስ ሳ ደም እንደተደመደመ ሁሉ፤
+በኛ ና በክርስቶስ መካከል የተደረገው ቃል ኪዳን የተካሄደው በቀረአኞ በረሃ ሲሆን የተደመደመ ፤ በቀራንዮ ተራራ ላይ በፈሰሰው በክርስቶስ ደም ነው፡፡ሉቃስ 22፤20 
+<br></br>
+ታቦት ፤ በብሉይ ኪድን  እግዚአብሄር በጸጋ በታቦቱ ላይ ያድር ነበረ፤ በሃዲስ ኪዳን ከኛ ስጋን ተካፈለ እንዳለን፤የኛስ ስጋ ሁሉ ወክሎ የእመቤታአችን ስጋ ለማደርያነት ቀርቡዋልና
+ቀርቡዋልና፤ ቃልም ስጋ ሆነ ፤ ጸጋና ጽድቅን ተሞልቶ በኛ ላይ አደረ እያለ ይነግረናል፡፡
+<br></br>
+ሙሴ ከግብጽ እንደተመለሰው ጌታችንም ከግብጽ ይመለሳል፤፡ማትዮስ እንደዘገበልን በመጀመርያ ጌታችን የአብርሃም ዘር (የአብርሃም ቃል ኪዳን በርሱ እንደተፈጸመ ሲያሳየን) ከአብርሃም እስከ ክርስቶስ ያለውን የትውልድ ዘር በመዘገብ ይጀምራል
+<br></br> ሙሴ ባህረ ኤልትራን እንደተሻገረ፤ ጌታችን  በጆርዳን ባህር ይጠመቃል
+<br></br>ሙሴ በ40 አመት በበረሃ፤ ጌታችን ለ40 ቀን በበረሃ
+ህግ፤ here God provide the moral and ethical foundation for israel;summerize it with 10 commandmnt::
+<br></br>
+mathew 5:17 do not think that i came to abolish the law or the prophate ,i have not come to abolish him but to fullfill them.
+እነዚህ ህጎች በአንድ ቃል ይፈጽማሉ እርሱም ባለእንጀራህን እንደራስክ ዉደድ በሚለው
+<br></br>
+
+Delevery from Slavery: luke 4:The Spirit of the Lord is with me; He sent me to proclaim freedom for the prisoners and deliver us from sin
+<br></br>
+the read see crossing= ይህ መሻገር እስራኤልን ብቻ የፈቀደ ግ ን ግብጽን ያሰጠመ ያላሽገረ ነው፤ ጻዉሎስ ጥምቀትን ሮሜ 6 ላይ ከክርስቶስ ጋር መቀበርንና ለአዲስ ህይወት መነሳትን ይጠይቃል፡፡
+ሃጥያትን በመተው በጥምቀት ውስጥ ማለፍ፤ከዚያን ከክርስቶ ጋር መኖር
+
+
+
+
+
+      የብሉይ ኪዳኑዋ ቤተክርስትያን እረኛ ጠባቂ፤ተጣባቂ ፤  ቤዛ ፤ ህዝብ 
+      
+<Image 
+        src="/images/about/c55.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+የሃዲስ ኪዳኑዋም ቤተክርስትያን 
+      <Image 
+        src="/images/about/c66.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+
+ የብሉይዋ ቤተክርስትያን ክርስቶስ ሲመጣ በዘመኑ በአብዛኛው  ስላልተቀበለችው እራሱ የእግዚአብሄር መንግስት ከናንተ ትወሰድና ለሚያደርገው ትሰጣለች
+ ፤ ኢየሩሳሌም ሆይ ዲንጋይ በዲንጋይ ላይ ትሆኛለሽ የመጎብኘትሽን ወራት አላወቅሽምና ፤  ወደ ወገኖቹ መጣ፤ ወገኖቹም አልተቀበሉትም ፤ለተቀበሉት ግ ን ..
+      ቅዱስ ጻውሎስም የብሉይ ኪዳንን ህዝቤ ያልሆኑትን ህዝቤ እላቸዋለሁ የሚለውን ወስዶ ፤በክርስቶስ ለተመሰረተችው 
+       ለአዲሲቱዋ ቤተክርስትያን ይሰጣል፡፡
+
+        <Image 
+        src="/images/about/c77.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+        <Image 
+        src="/images/about/c88.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+        <Image 
+        src="/images/about/c99.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+         <Image 
+        src="/images/about/c11.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+         <Image 
+        src="/images/about/c12.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/c13.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/cc15.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/cc16.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/cc17.JPG"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+የብሉይ ኪዳኑዋ ቤተክርስትያን ዉስጥ ያሉት ነቢያት ለምን ተላኩ ስንል ከአንድ ሃገር ወደ ሌላ ሃገር እየሄዱ አላህ  አንድ ነው ሊሉ አይደለም፡፡
+በብሉይ ኪዳን አንድ ጌዝ ብቻ ነው በቁጥር ጥቀሶ እስራኤል ሆይ ስማ አምላክህ እግዚአብሄር አንድ(አካድ) ነው የሚለው፡፡
+አብዛኞቹ ከሃገራቸው አልወጡም፤ ወይም እስልምና እንደሚለው እየተነሱ ሙሃመድ እንዳደረገው ተሰምቶ የማይታወቅ የማይወልድ የማይወለድን  አዲስ አምላክ በየቦታው ሊያስተዋዉቅይ 
+ አይደለም፡፡ ይልቁንም ነቢይ እንደመሆናቸው ስለሚመጣው መሲህ የነቢይነትን ስራ ትንቢት ለመተንበይ ነበረ፡፡
+ ሲቀጥል  ለሙሴ የተገለጠለትን ባህረ ኤልትራን ከፍሎ ያሻገራቸውን ፤ ህግ ን የሰጣቸውን አስተምህሮ ማስቀጠል ነው፡፡
+ ለምሳሌ አንድ በዘመናችን የተነሳ መምህር የመጽሃፍቅዱስን አስተምህሮ  ኢንደሚያስቀጥል ሁሉ፤
+  በዚያ ዘመን የተነሱ ነቢያትም አንዴ ለሙሴ  የተገለጠውን አምላክ ያስቀጥላሉ፤ ለዚህ ነው ፤ ብብሉይ ኪዳን ዲቃላ(አባት የሌለው) ወይም ደግሞ ጋለሞታ የሚል ቃልን መጽሃፍቅዱሱ ለምንድነው የሚጠቀመው ቢሉ
+   የሚጠቀመው፤ ሙሽራና ሙሽሪት፤ ሁለቱን የሚያስማማ ጽሁፍ ቃል ኪዳን 
+  ከገቡ ቡሃላ፤ ያንን ቃል ኪዳን ያፈረሰ ጋለሞታ እንደሚባለው ነው እስራኤላውያን የሙሴን ቃል ኪዳት ትተው ጣኦትን ሲያመልኩ ጋለሞታ ይላቸው ነበረ፤ እንዲሁም ለእስራኤላውያን አባታቸው ስለሆነ፤ አባታቸውን ሲረሱ ዲቃላ ይላቸው ነበረ፤
+  
+  በዋነኝነት ግ ን ፤sin, warning, repentance, forgiveness,
+  restoration,
+
+
+ warning the people of israel to repent from sin , evil and injustis and most of them are make this calling for israel not, to go to from one nation to other nation and tellin g them come and worship one God , the old testament have no salvation througn infulence or preaching but salvation come through jesus
+prosperty, sin again...
+
+
+, warning the people of israel to repent from sin , evil and injustis ህዝቡ እንዲጽጽት ማድረግ ነው፤ እሺ ብትሉ የምድርን በረከት ትበላላቹ እንቢ ብትሉ ግ ን ሰይፍ ይበላቸዋል፡፡
+
+
+                 <br></br>
+
+
+
+        
+
 
 <br></br><br></br>
             
