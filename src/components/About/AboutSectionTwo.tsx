@@ -520,6 +520,33 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
 
 
 
+          <Image 
+         src="/images/about/m10.JPG"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       /> 
+
+   <Image 
+         src="/images/about/m7.JPG"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       /> 
+
+   <Image 
+         src="/images/about/m12.JPG"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       /> 
+        <Image 
+         src="/images/about/m13.JPG"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       /> 
+
 
      
       ሲቀጥል ሙሃመድ አደረኩ የሚለው ጨረቃን የመግመስ ታምር፤ አይደለም፡፡ ቁረሾች በራቸውን ከዘጉ ቡሃላ የተደረገ ታምር ነው፡፤
@@ -536,12 +563,6 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
  21 እውነትን የሚያደርግ ግን ሥራው በእግዚአብሔር ተደርጎ እንደ ሆነ ይገለጥ ዘንድ ወደ ብርሃን ይመጣል።
 
 
- <Image 
-        src="/images/about/fingosssss.png"
-        alt="My Photo" 
-        width={500} 
-        height={300} 
-      /> 
  <Image 
         src="/images/about/fin.JPG"
         alt="My Photo" 
@@ -639,7 +660,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
  Muhammed Dont care about Quran,even people like Ziad was arguing as quran is Bida(forbidden)
   <Image src="/images/about/writekkk.JPG" alt="My Photo" width={500} height={300} /> 
    
-   እስልምና የቆመው በቁራን ኣይደለም
+   እስልምና የቆመው በTewhid ኣይደለም
    Muhammed don't care About Tewhid , when people try to ask him worship for idol , he used to worship for idols. <Image src="/images/about/bilos.JPG" alt="My Photo" width={500} height={300} /> Muhammed don't care About Salat, when he go to mosque and saw his wife, he leaves prayer and have sex with his wife, muhammed used to forget salat and he used to make salat baring a little child on his back.this salat was alrady known by perisian. <Image src="/images/about/bilos.JPG" alt="My Photo" width={500} height={300} />
 
 
@@ -682,6 +703,13 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         width={500} 
         height={300} 
       />
+      
+ <Image 
+        src="/images/about/fingosssss.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
  <Image 
         src="/images/about/sasfe.PNG"
         alt="My Photo" 

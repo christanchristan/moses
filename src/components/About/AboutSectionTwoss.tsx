@@ -58,12 +58,351 @@ const AboutSectionTwos = () => {
         margin: '2rem 0',
       }}
     >
-       ክርስትና መግብያ
+     ሃይማኖትና ክርስትና መግብያ
     </h3>
 
-     <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
-                 🔹 1.2- ክርስትና ማለት ምን ማለት ነዉ?
+
+
+                
+  <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
+                 🔹   የክርስትያኖች  የሃይማኖት ትርጉም ላይ ከሙስሊም ወገኖች ጋር ኣንስማማም
                 </h3>
+
+
+እኛ ክርስትያኖች  የሃይማኖት ትርጉም ላይ ከሙስሊም ወገኖች ጋር አንስማማም፡፡
+ ሃይማኖት (በአማርኛ እምነት) ማለት  ተስፋ ስለምናደርገዉ ነገር የሚያስረግጥ  የማናየዉንም 
+ ነገር የሚያስረዳ ነዉ እብራዊያን 11
+
+ <Image 
+        src="/images/about/kinos.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+<Image 
+        src="/images/about/finoks.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+      https://www.blueletterbible.org/lexicon/g4102/csb/tr/0-1/
+      <Image 
+        src="/images/about/cinss.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/jjj.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+     
+
+
+
+
+ <br></br><br></br>
+ ሃይማኖት(እምነት) ማመን መታመን ሲሆን ፤
+  ማመን ማለት ይሆንልኛል ይደረግልኛል ብሎ ማመን ሲሆን መታመን ደግሞ ፤ 
+  ላመነዉ ነገር ተግባራዊ  ምላሽን መስጠት ነዉ፡፡ 
+   <Image 
+        src="/images/about/kob.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+
+  <br></br>
+  ያዕቆብ 2፥17–26
+  እንዲሁም እምነት በተግባር ሳይኖር ብቻውን ከሆነ የሞተ ነው።  
+  
+  <br></br><br></br>
+   ሀይማኖታችንም ክርስትያን ነዉ ስንል፤ ክርስቶስን የመከተል እርሱን የማመንና ለርሱ በመታመን ተግባራዊ ምላሽ
+ የምንሰጥበት ኣንዲቱዋና የተቀበልናት ብቸኛዋ መንገድ ነው
+
+ <Image 
+        src="/images/about/binok.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+      <Image 
+        src="/images/about/binosk.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+      
+ 
+ <br></br> <br></br>
+
+
+ 
+ ፤ እንደ እስልምና ግን  ሀይማኖት   
+ የሙሃመድ ምናባዊው ኣምላክ; ክርስትናን አይሁድንና ሌሎችን እምነቶች ጨምሮ  
+ አወዳድሮና መዝኖ  ለንጽጽር አቅርቦ ኢስላም መመረጡን ፤ በመዲና ያጸደቀ ነዉ፡፡ 
+ ለዚህም ነዉ በሱራ 5፤ 3 ላይ  ዛሬ ኢስላምን ወደድኩ/መረጥኩ/ የሚለን፡፡
+
+  <Image 
+        src="/images/about/goos.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+      https://quran-tafsir.net/hayyan/sura5-aya3.html?
+  <Image 
+        src="/images/about/chose.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+ 
+ <br></br><br></br>
+  ሙሃመድ ሃይማኖትን ቢመርጥ አይገርምም፤ 
+ አላህ ሃይማኖትን መምረጡ ያስገርማል
+
+<br></br><br></br>
+ 
+ክርስትና ከአንዲቱ እውነተኛ እምነት ውጭ ሌላ የሚቃረን የድነት መንገድ እንደሌለ ያስተምራል። ይህም በይሁዳ 3 ላይ አማኞች «ለቅዱሳን አንድ ጊዜ አሳልፎ ስለተሰጠው እምነት» እንዲጋደሉ በሚያቀርበው ጥሪ ይታያል።<br></br>
+
+
+
+
+በሌላ በኩል፣ እስልምና ቁርአን እንደሚያቀርበው፣ ሙሐመድ ከመምጣቱ በፊት አይሁዶችና ክርስቲያኖች በተገለጠላቸው መገለጥ መሠረት በእውነተኛ መመሪያ ላይ የነበሩበትን ሁኔታ ይጠቅሳል። ለምሳሌ፣ ቁርአን 5፥44 ቶራን፣ 5፥46 ወንጌልን እንደ መመሪያና ብርሃን ያቀርባል።
+
+
+
+<Image 
+        src="/images/about/zinok.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+      ክርስትና  ሃይማኖት አይደለም ለሚሉ
+        <Image 
+        src="/images/about/fonts.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+      ለምሳሌ ከእስልምና ሃይማኖት ዉጪ ሌላ ሃይማኖት ሆነው ከጸደቁ ሃይማኖት ውስጥ
+ <Image 
+        src="/images/about/ninsa.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+      
+ <Image 
+        src="/images/about/dinoss.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/kopio.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+
+
+
+
+     
+  <div>
+ 
+  
+
+    
+
+  <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
+                 🔹  የሃይማኖት አጠቃላይ ትርጉም (General Definition of Religion)
+                </h3>
+    
+    </div>
+<br></br>
+ሁሉንም በሚያስማማ ሁኔታ ሃይማኖት  ከሞት በፊትና ቡሃላ ብናምነዉ  አንጠፋም ያድነናል ብለን በእየምነት የምንቀበለዉ ነገር ነዉ፡፡
+ጌታችን እንድናምነዉ፤ መን አመነ ቢሂ ወለም ማት፤ፈሰያህያለ  ፤ የሚያምንብኝ ቢኖር ቢሞት እንኩዋ ይነሳል፡፡በማለት ራሱም ሞቶ በመነሳት አሳይቶናል
+
+
+
+<br></br><br></br>
+ዮሐንስ 11፥25–26
+
+ኢየሱስ አላት፦ “እኔ መነሳትና ሕይወት ነኝ፤
+በእኔ የሚያምን ቢሞትም ይኖራል፤
+ያለሞትም በእኔ የሚያምን ሁሉ ለዘላለም አይሞትም።
+
+<br></br><br></br>
+
+በክርስትና  እምነት ሃይማኖት/እምነት ማለት ተስፋ ስለምናደርገዉ የሚያስረዳ 
+የማናየዉንም ነገር የሚያስረግጥ ነዉ
+
+<br></br><br></br>
+
+    <br></br><br></br>
+     ብዙ ሙስሊም ወገኖቻችን፣ “ክርስትና ከክርስቶስ ጋር ግንኙነት የለውም” የሚል አሳሳችና ደካማ ሙግት ያቀርባሉ። ነገር ግን ይህ አባባል ከታሪካዊ እውነታዎችም ሆነ ከእስልምናዊና ከክርስቲያናዊ ምንጮች ጋር የሚጋጭ ነው። ስለዚህ ክርስትና ከክርስቶስ
+      ጋር ያለውን ታሪካዊና መሠረታዊ ግንኙነት በማስረጃ እንመርምር።
+  <br></br>
+   Islamic Evedence        
+        
+     
+    <Image 
+          src="/images/about/binssss.JPG"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+
+  
+  
+   <Image 
+          src="/images/about/ssiso.JPG"
+          alt="My Photo" 
+          width={500} 
+          height={300} 
+        />
+ 
+     
+     
+     <br></br>
+               <Image 
+                  src="/images/about/bingok.JPG"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+     
+                  <Image 
+                  src="/images/about/dingo.JPG"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+            <Image 
+                  src="/images/about/binssss.JPG"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+        
+          
+          
+           <Image 
+                  src="/images/about/ssiso.JPG"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+                <Image 
+                             src="/images/about/filoooos.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+                 <Image 
+                             src="/images/about/kinsos.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+                           
+<Image src="/images/about/filoking.png" alt="My Photo" width={500} height={300} />
+                https://surahquran.com/tafsir-english-aya-55-sora-3.html   ibnu ketsir ይህ የቁራን ክፍል የኛ እንደሆነ ይነግረናል           
+           <Image src="/images/about/bingossk.png" alt="My Photo" width={500} height={300} /> 
+                           
+           
+           ታሪካዊ ማስረጃ  :- 1 tacites (Tacitus (c. AD 56 – c. 120) was a Roman senator and is widely considered one of the greatest historians of ancient Rome. )
+        He wrote foundational texts on the early Roman Empire, including the Annals and the Histories
+            <Image 
+                  src="/images/about/sinos.JPG"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+            <Image 
+                  src="/images/about/bilosssing.JPG"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+
+
+              3.  Pliny the Younger
+               
+        
+         <Image 
+                  src="/images/about/pliny.png"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+                 <Image 
+                  src="/images/about/ningo.JPG"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+        
+          <Image 
+                  src="/images/about/ningo.JPG"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+                <Image 
+                  src="/images/about/miloss.JPG"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+        
+        
+     
+       
+        
+             2.Josiphes :-Josephus explicitly mentions Christians by name.
+
+In Antiquities of the Jews, Book 18, Chapter 3, Section 3 (§64), he writes  
+
+             <Image 
+                  src="/images/about/evid.png"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+        
+    <Image 
+                  src="/images/about/evid1.png"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+
+
+    <Image 
+                  src="/images/about/josif.png"
+                  alt="My Photo" 
+                  width={500} 
+                  height={300} 
+                />
+               
+
+                
+                
+  
+
+<br></br>
 
 
 ክርስትያን መሲሂየ የሚለው ቃል ቤተክርስትያን/አዲሲቱዋ እስራኤል/ ቃሃል ከተመሰረተች ቡሃላ፤ ለዚያ ህብረት የተሰጠው  ስም ነው፡፡ከስም ማንነት ይቀድማልና
@@ -73,24 +412,27 @@ const AboutSectionTwos = () => {
 ታድያ እግዚአብሄር ለአባታችን አብርሃም ዘፍጥረት 15 ላይ በዘርክ የምድር አህዛብ ሁሉ ይባረካሉ ብሎ ቃል ኪዳን ይገባለታ ወይም ደግሞ ወንጌልን ይሰብክለታል ፤ ይህን ቃል ኪዳን ለኛ ለክርስትያኖች ወንጌል /የምስራች ነው፤ ገላትያ 3፤8 በአንተ አህዛብ ይባረካሉ ብሎ ወንጌልን ለአብርሃም አስቀድሞ ሰበከ ይላል፡፡ ከዚህ ጀምሮ ነው እንግዶህ ክርስቶስና እርሱ የሚባርካቸው ክርስትያኖች በደንብ በነቢያት መጠበቅ የጀመሩት
 ከዚያን አብርሃም  ይሳቅን ከዚያን ይሳቅ  ያቆብን (እስራኤልን ) ያቆብ 12 ልጆችን እስራኤላዉያንን ይወልዳል፤ ይወልዳል ፡፡
 በመቀጥልም እስራኤላዉያን   በግብጽ ባርነት በሰይጣኑ ፈረኦን  ለ 400 አመታት ይያዛሉ፤ 
-
+<br></br>
 በመጨረሻም፤  መአት ግብጽ ላይ በመጣ ሰአት እስራኤላዉያን  በፋሲካው በግ ደም፤ የስጋ  ሞት ያልፋቸውና፤ በሲና ተራራ በእንስሳ ደም የተደመደመ ቃልኪዳድ እግዚአብሄር  ከነሱ ጋር ያደርግ ና 
 መናን እየተመገቡ ከግብጽ ባረኝነት ወደ ከነአን ኢየሩሳሌም ይገባሉ በኢየሩሳሌምም ብዙ አመታት ይኖራሉ  ከዚያም ክርስቶስ  
  ቡሃላ ከእስራኤል ዘስጋ ወስጥ ከይሁዳ ዘር ከእመቤታችን ቅድስት ድንግል ማርያም በትንቢቱ(ህጽን ተወልዶልና ስሙም ድንቅ መካር ሃያል አምላክ ይባላል) መሰረት፤  ያለ አባት  በስጋ ይወለዳል፤ ከዚህም ሰው ብቻ እንዳልሆነ ማንም ሰው ይረዳል፤
    ቅድመ አለም ያለናት የወልደው አባቱ በዮርዳኖስ የምወደው ልጄ እርሱ ነው በማለት ድምጹን ያሰማል ከዚያም 
-
+<br></br>
   
   መሲሁ  በመጀርመያ 12 መንፈሳዊ ልጆችን(ደቀ መዝሙርት ) ይወልዳል ከዚያን
     በዘርክ የምድር ወገኖች ሁሉ ይባረካሉ የሚለው ለአብርሃም የተሰጠው ትንቢት ይፈጸም ዘንድ አህዛብ ይባረኩ ዘንድ ፤ ቅድምያ የርሱ ደቀመዝሙር እንዲሆኑ
     መጠራት አለባቸዉና
    ሂዱና አህዛብን በአብ በወልድ በመንፈስቅዱስ እያጠመቃቹ ደቀመዛሙርቴ አድርጉዋቸው
    በማለት
- ይጠራናል፤ ወደሰማይ ሲያርግም እየባረከን ወደሰማይ ያርጋል፤ ስለዚህ 
+ ይጠራናል፤ ወደሰማይ ሲያርግም እየባረከን ወደሰማይ ያርጋል፤ 
+ 
+ <br></br>ስለዚህ 
  እኛ ደግሞ የርሱ የመሲው  ተከታዮች (ክርስትያኖች)
   አዲሲቱዋ እስራኤል ወይም እስረኤል ዘነብስ(ቤተክርስትያን) ወይም ደግሞ የአብርሃም የቃል ኪዳብ ልጆች ተብለን ተጠራን፡፡ 
   ::ለዚህ ነው ቅዱስ ጼጥሮስ  በ የሃዋርያት ስራ 3፤25
   እኛ የነቢያት ልጆችና ፤እግዚአብሄር ለአብርሃም በዘርክ የምድር ወገኖች ይባረካሉ የተባለላቹ የቃል ኪዳን ልጆች ናቹ
-   የሚለን፡፡ ታድያ መሲው ክርስቶስ እንደንከተለው የሚከተለኝ የህይወት ብርሃን ይሆንለታል እንጂ በጨለማ አይመላለስም በማለት ይጠራናል፡፡እኛም በክርስቶስ ደም የተደመደመውን አዲሱን ቃል ኪዳን  እያሰብን አዲሱን 
+   የሚለን፡፡ 
+   <br></br>ታድያ መሲው ክርስቶስ እንደንከተለው የሚከተለኝ የህይወት ብርሃን ይሆንለታል እንጂ በጨለማ አይመላለስም በማለት ይጠራናል፡፡እኛም በክርስቶስ ደም የተደመደመውን አዲሱን ቃል ኪዳን  እያሰብን አዲሱን 
    መና የጌታችንን ስጋ እየበላን አዲሱን ዘጽት የምድር ህይወት እንሽገረዋለን፡፡
       <br></br>
 
@@ -595,87 +937,9 @@ And what began in Eden finds its ultimate restoration in the presence of God.
  <br></br>
 
 That is why I am amazed by how God worked
- <br></br>
-
-   ቁራኑ ከክርስትያኖች ቃልኪዳንን ያዝንባቸው እያለ ባይገባዉም፤ቃል ኪዳን ተሰቶን እንደነበረ ያምናል፡፡ 
-
-እኛ ክርስትያኖች  የሃይማኖት ትርጉም ላይ ከሙስሊም ወገኖች ጋር አንስማማም፡፡
- ሃይማኖት ማለት  ተስፋ ስለምናደርገዉ ነገር የሚያስረግጥ  የማናየዉንም 
- ነገር የሚያስረዳ ነዉ እብራዊያን 11
- <br></br><br></br>
- ሃይማኖት(እምነት) ማመን መታመን ሲሆን ፤
-  ማመን ማለት ይሆንልኛል ይደረግልኛል ብሎ ማመን ሲሆን መታመን ደግሞ ፤ 
-  ላመነዉ ነገር ተግባራዊ  ምላሽን መስጠት ነዉ፡፡ 
-
-  <br></br><br></br>
-  ያዕቆብ 2፥17–26
-  እንዲሁም እምነት በተግባር ሳይኖር ብቻውን ከሆነ የሞተ ነው።  
-  
-  <br></br><br></br>
-   ሀይማኖታችንም ክርስትያን ነዉ ስንል፤ ክርስቶስን የመከተል እርሱን የማመንና ለርሱ በመታመን ተግባራዊ ምላሽ
- የምንሰጥበት ሲሆን፤ ፤ እንደ እስልምና ግን  ሀይማኖት   
- የሙሃመድ ምናባዊው ኣምላክ; ክርስትናን አይሁድንና ሌሎችን እምነቶች ጨምሮ  
- አወዳድሮና መዝኖ  ለንጽጽር አቅርቦ
- ኢስላም መመረጡን ፤ በመዲና ያሳወቀ ነዉ፡፡ 
- ለዚህም ነዉ በሱራ 5፤ 3 ላይ  ዛሬ ኢስላምን ወደድኩ/መረጥኩ የሚለን:
-  ሙሃመድ ሃይማኖትን ቢመርጥ አይገርምም፤ 
- አላህ ሃይማኖትን መምረጡ ያስገርማል
+ <br></br> <br></br>
 
 
- 
-  <div>
-      <h1></h1>
-      <Image 
-        src="/images/about/c.png"
-        alt="My Photo" 
-        width={500} 
-        height={300} 
-      />
-    </div>
-
-     
-  <div>
-      <h1></h1>
-      <Image 
-        src="/images/about/c1.PNG"
-        alt="My Photo" 
-        width={500} 
-        height={300} 
-      />
-       
-  <div>
-      <h1></h1>
-      <Image 
-        src="/images/about/c2.PNG"
-        alt="My Photo" 
-        width={500} 
-        height={300} 
-      />
-    </div>
-
-    
-
-    
-    </div>
-<br></br><br></br>
-ሁሉንም በሚያስማማ ሁኔታ ሃይማኖት  ከሞት በፊትና ቡሃላ ብናምነዉ  አንጠፋም ያድነናል ብለን በእየምነት የምንቀበለዉ ነገር ነዉ፡፡
-ጌታችን እንድናምነዉ፤ መን አመነ ቢሂ ወለም ማት፤ፈሰያህያለ  ፤ የሚያምንብኝ ቢኖር ቢሞት እንኩዋ ይነሳል፡፡በማለት ራሱም ሞቶ በመነሳት አሳይቶናል
-
-
-
-<br></br><br></br>
-ዮሐንስ 11፥25–26
-
-ኢየሱስ አላት፦ “እኔ መነሳትና ሕይወት ነኝ፤
-በእኔ የሚያምን ቢሞትም ይኖራል፤
-ያለሞትም በእኔ የሚያምን ሁሉ ለዘላለም አይሞትም።
-
-<br></br><br></br>
-
-በክርስትና  እምነት ሃይማኖት/እምነት ማለት ተስፋ ስለምናደርገዉ የሚያስረዳ 
-የማናየዉንም ነገር የሚያስረግጥ ነዉ
-
-<br></br><br></br>
 
                   
                   🔹  ክርስትና የሚለዉ ቃል የግሪክ ቃል ሲሆን፤ክርስቶስን 
@@ -756,6 +1020,7 @@ That is why I am amazed by how God worked
 ክርስትና ከመጀመርያ ጀመሮ የያዘ እምነት ጌታ ኢየሱስ መሲ ነው ጌታ ነው የእግዚአብሄር ልጅ ነው  ከሞት ተነስቱዋል ተከተሉት  የሚል ነው፤ ለዚህ
 ማትዮስ ዋሽቱዋል ብትል ማርቆስን አቀርባለው ፤ ማርቆስ ብትል ዮሃንስን አቀርባለው...ሙሃመድ ግ ን እስልምናን ከፈጣሪው እንደተቀበለ ማስረጃው ሙሃመድ ብቻ ነው፤ ከሙሃመድ ሌላ ሲባል ፤ እንዴ ነቢይ እኮ ነው አይዋሽም የሚል ነው መልሳቸው፡፡
 እኔ ሃብታም የግል ፕሌን በቤቴ አለ  ብል ፤ ማስረጃ ስባል ቤተሰቦቼ እንዴ ልጃችን እኮ ነው አይዋሽም ቢሉ ይሆናል
+<br></br>
 <br></br>    በሱራ 5 ላይ እኔ ሀይማኖትን መረጥኩላቹ የሚለዉን ቃል 
 አላህ ለመናገሩ ምንም አይነት ቁራናዊ ማስረጃ የለም፤ 
  <br></br><br></br>
@@ -824,159 +1089,7 @@ That is why I am amazed by how God worked
   ክርስትያን ተባሉ ነዉ የሚለዉ እንጂ ሆኑ አይለንም፡፡ 
    
   
-         <br></br><br></br>
      
-     ብዙ ሙስሊም ወገኖቻችን ፤ ክርስቶስን መከተል ክርስትና ከክርስቶስ ጋር ግኑኝነት
-      የለሁም የሚል ደካማ ሙግት ያቀርባሉ ፤ ነገር ግን ለዚ ኢስላማዊ ታሪካዊና ክርስትያናዊ ማስረጃ አሉን፤
-  
-  <br></br>
-   Islamic Evedence        
-        
-     
-    <Image 
-          src="/images/about/binssss.JPG"
-          alt="My Photo" 
-          width={500} 
-          height={300} 
-        />
-
-  
-  
-   <Image 
-          src="/images/about/ssiso.JPG"
-          alt="My Photo" 
-          width={500} 
-          height={300} 
-        />
- 
-     
-     
-     <br></br>
-               <Image 
-                  src="/images/about/bingok.JPG"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-     
-                  <Image 
-                  src="/images/about/dingo.JPG"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-            <Image 
-                  src="/images/about/binssss.JPG"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-        
-          
-          
-           <Image 
-                  src="/images/about/ssiso.JPG"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-                <Image 
-                             src="/images/about/filoooos.png"
-                             alt="My Photo" 
-                             width={500} 
-                             height={300} 
-                           />
-                 <Image 
-                             src="/images/about/kinsos.png"
-                             alt="My Photo" 
-                             width={500} 
-                             height={300} 
-                           />
-                           
-<Image src="/images/about/filoking.png" alt="My Photo" width={500} height={300} />
-                https://surahquran.com/tafsir-english-aya-55-sora-3.html   ibnu ketsir ይህ የቁራን ክፍል የኛ እንደሆነ ይነግረናል           
-           <Image src="/images/about/bingossk.png" alt="My Photo" width={500} height={300} /> 
-                           
-           
-           ታሪካዊ ማስረጃ  :- 1 tacites (Tacitus (c. AD 56 – c. 120) was a Roman senator and is widely considered one of the greatest historians of ancient Rome. )
-        He wrote foundational texts on the early Roman Empire, including the Annals and the Histories
-            <Image 
-                  src="/images/about/sinos.JPG"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-            <Image 
-                  src="/images/about/bilosssing.JPG"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-
-
-                Pliny the Younger
-               
-        
-         <Image 
-                  src="/images/about/pliny.png"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-                 <Image 
-                  src="/images/about/ningo.JPG"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-        
-          <Image 
-                  src="/images/about/ningo.JPG"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-                <Image 
-                  src="/images/about/miloss.JPG"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-        
-        
-     
-       
-        
-             2.Josiphes :-Josephus explicitly mentions Christians by name.
-
-In Antiquities of the Jews, Book 18, Chapter 3, Section 3 (§64), he writes  
-
-             <Image 
-                  src="/images/about/evid.png"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-        
-    <Image 
-                  src="/images/about/evid1.png"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-
-
-    <Image 
-                  src="/images/about/josif.png"
-                  alt="My Photo" 
-                  width={500} 
-                  height={300} 
-                />
-               
-
-                
-                
-  
   ሰዉ ክርስትያን  የክርስቶስ ተከታይ  የሚሆነዉ ክርሰቶስን በተከተለ ጊዜ ነዉ ፡፡
   እኛ ክርስትያኖች ክርስቶስ በስጋ
    ከመምጣቱ በፊት እስራኤል(እስራኤል ዘስጋ) በመባል እንታወቅ ነበረ፡፡ ለዚህ ነው መጽሃፋችን የነቢያት ልጆች ናቹ፤ በነቢያትና በሃዋርያት መሰረት ላይ ታንጻቹዋል የሚለን፡፡ ነቢያቶች ሃዋርያቶችም እስራኤላዉያን ነበሩ፤እስራኤል ማለት የእግዚአብሄር ህዝብ ማለት ነው፡፡
@@ -1538,12 +1651,21 @@ Hebrews applies this divine worship to the Son.
 የክርክር ጥያቄ፦
 
 እግዚአብሔርን ከሁሉ በላይ መውደድ ካለብን፣ ኢየሱስ ደግሞ ከአባትና ከእናት እንኳን በላይ እርሱን እንድንወድ ከጠየቀን ይህ ስለ እርሱ ማንነት ምን ያሳያል?
+<br></br>
+12.Who Forgive sin 
+<br></br>
+13. Who can say i and my father is One.
+<br></br>
+
 
 
 
 
 <br></br><br></br>
-<h2> The History of the Christian Church </h2>
+     <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
+                 🔹 1.2- The History of the Christian Church 
+                </h3>
+
 
 
 
@@ -1659,11 +1781,16 @@ The New Testament is the story of a new Exodus: a new Israel being led out of a 
         height={300} 
       />
 
+
 <br></br>
-አዲሱ ፋሲካ ክርስቶስ ነው 
+አዲሱ ፋሲካ ክርስቶስ ነው!
 <br></br>
-አዲሱፋሲካበርስቶስ ነው = በዚያች ቤተክርስትያን የነበረው የፋካው በግ ነውር የሌለበት ጠቦት ነበረ 1ኛ ጼጥሮስ 1፤19 በወርቅና በብር ሳይሆን ነውር እንደሌለበት ጠቦት በከበረ ብክርስቶስ ደም እንደተዋጃቹ ታውቃላቹ ይላል፡፡
-ክርስቶስ የተሰቀለው በፋሲካ በአል ነው፡፡
+
+አዲሱ ፋሲካ በክርስቶስ ውስጥ ተፈጽሟል። በብሉይ ኪዳን የፋሲካው በግ ነውር የሌለበት ጠቦት ነበር። ይህም ወደፊት የሚመጣውን እውነተኛውን የፋሲካ በግ ማለትም ክርስቶስን ያመለክት ነበር።
+
+1ኛ ጴጥሮስ 1፥18-19 እንዲህ ይላል፦ እኛ በወርቅና በብር ሳይሆን፣ ነውርና እድፍ እንደሌለበት ጠቦት በሆነው በክርስቶስ ክቡር ደም እንደተዋጅን እናውቃለን።
+
+እዚህ ጴጥሮስ ክርስቶስን ከፋሲካው ነውር ከሌለበት ጠቦት ጋር ያገናኘዋል። ይህም ክርስቶስ የእውነተኛው ፋሲካ መሥዋዕት መሆኑን ያሳያል።
  <Image 
         src="/images/about/news.png"
         alt="My Photo" 

@@ -2872,6 +2872,7 @@ https://sunnah.com/bukhari:3617
                  🔹 1.2- ክርስትና ማለት ምን ማለት ነዉ?
                 </h3>
 
+<br></br>
 
 ክርስትያን መሲሂየ የሚለው ቃል ቤተክርስትያን/አዲሲቱዋ እስራኤል/ ቃሃል ከተመሰረተች ቡሃላ፤ ለዚያ ህብረት የተሰጠው  ስም ነው፡፡ከስም ማንነት ይቀድማልና
 ቅድመ ተከተሉ፤ አዳም ይበድላል ፤ በቅዱሱ እግዚአብሄር ፊት መቆም ስለማይችል፤ ወደ ምድር ይወርዳል፤  ያኔ እግዚአብሄር ለአዳም ተስፋን ይሰጠዋል፤ ከዘላለም ዘመናት በፊት
@@ -3644,101 +3645,7 @@ That is why I am amazed by how God worked
    <br></br><br></br>
    
    
-            <br></br><br></br>
-        
-        ብዙ ሙስሊም ወገኖቻችን ፤ ክርስቶስን መከተል ክርስትና ከክርስቶስ ጋር ግኑኝነት
-         የለሁም የሚል ደካማ ሙግት ያቀርባሉ ፤ ነገር ግን ለዚ ኢስላማዊ ታሪካዊና ክርስትያናዊ ማስረጃ አሉን፤
-     
-
-          <Image 
-             src="/images/about/bingok.JPG"
-             alt="My Photo" 
-             width={500} 
-             height={300} 
-           />
-
-             <Image 
-             src="/images/about/dingo.JPG"
-             alt="My Photo" 
-             width={500} 
-             height={300} 
-           />
-       <Image 
-             src="/images/about/binssss.JPG"
-             alt="My Photo" 
-             width={500} 
-             height={300} 
-           />
-   
-     
-     
-      <Image 
-             src="/images/about/ssiso.JPG"
-             alt="My Photo" 
-             width={500} 
-             height={300} 
-           />
-
-             <Image 
-             src="/images/about/kinsos.png"
-             alt="My Photo" 
-             width={500} 
-             height={300} 
-           />
-      
-      ታሪካዊ ማስረጃ  :- 1 tacites (Tacitus (c. AD 56 – c. 120) was a Roman senator and is widely considered one of the greatest historians of ancient Rome. )
-   He wrote foundational texts on the early Roman Empire, including the Annals and the Histories
-       <Image 
-             src="/images/about/sinos.JPG"
-             alt="My Photo" 
-             width={500} 
-             height={300} 
-           />
-       <Image 
-             src="/images/about/bilosssing.JPG"
-             alt="My Photo" 
-             width={500} 
-             height={300} 
-           />
-   
-            <Image 
-             src="/images/about/ningo.JPG"
-             alt="My Photo" 
-             width={500} 
-             height={300} 
-           />
-   
-     <Image 
-             src="/images/about/ningo.JPG"
-             alt="My Photo" 
-             width={500} 
-             height={300} 
-           />
-           <Image 
-             src="/images/about/miloss.JPG"
-             alt="My Photo" 
-             width={500} 
-             height={300} 
-           />
-   
-
-  
-   
-           
-                   
-                        2.Josiphes :-Josephus explicitly mentions Christians by name.
-           
-           In Antiquities of the Jews, Book 18, Chapter 3, Section 3 (§64), he writes  
-           
-                        <Image 
-                             src="/images/about/evid.png"
-                             alt="My Photo" 
-                             width={500} 
-                             height={300} 
-                           />
-                   
-               
-             
+                
           
            
       
