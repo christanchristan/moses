@@ -9,19 +9,19 @@ const menuData: Menu[] = [
   },
   {
     id: 2,
-    title: "ስለ እኛ",
+    title: "ትምህርቶች",
     path: "/about",
     newTab: false,
   },
   {
     id: 33,
-    title: "ብሎግ",
+    title: "ስለ እኛ",
     path: "/blog",
     newTab: false,
   },
   {
     id: 4,
-    title: "ትምህርቶች",
+    title: "ብሎግ",
     path: "/blogs",
     newTab: false,
   },

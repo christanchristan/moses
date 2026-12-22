@@ -253,7 +253,7 @@ const AboutSectionTwos = () => {
         width={500} 
         height={300} 
       />
-በኣንጻሩ በእስልምና የሙሃመድ ኣላህ በዘመኑ የሞቱትን ማስነሳት ይቅርና የመጀመርያው መገለጥ ላይ ኣንብ ብሎት ኣዞት ማንበብ ያልቻለ ነው፤ አንዲሁም ታምር ሲጠየቅ እኔ ኣስፈራሪ ነቢይ ነኝ በማለት ይመልስ ነበረ
+በኣንጻሩ በእስልምና የሙሃመድ ኣላህ በዘመኑ የሞቱትን ማስነሳት ይቅርና የመጀመርያው መገለጥ ላይ ኣንብብ ብሎት ኣዞት ማንበብ ያልቻለ ነው፤ አንዲሁም ታምር ሲጠየቅ እኔ ኣስፈራሪ ነቢይ ነኝ በማለት ይመልስ ነበረ
 
 <br></br>
 <br></br>
@@ -318,7 +318,7 @@ const AboutSectionTwos = () => {
      <br></br>
        
         
-             3.Josiphes :-ጆሴፈስ ክርስቲያኖችን በስማቸው በግልጽ ይጠቅሳቸዋል። በ«የአይሁድ ታሪክ» (Antiquities of the Jews) በተሰኘው መጽሐፉ፣ በ18ኛው መጽሐፍ፣ በ3ኛው ምዕራፍ፣ በ3ኛው ክፍል (§64) እንዲህ ብሎ ጽፏል።
+             3.Josiphes :-ጆሴፈስ  ኣይሁዳዊ ጸሃፊ ሲሆን ክርስቲያኖችን በስማቸው በግልጽ ይጠቅሳቸዋል። በ«የአይሁድ ታሪክ» (Antiquities of the Jews) በተሰኘው መጽሐፉ፣ በ18ኛው መጽሐፍ፣ በ3ኛው ምዕራፍ፣ በ3ኛው ክፍል (§64) እንዲህ ብሎ ጽፏል።
 
 In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላል  
 
@@ -719,7 +719,9 @@ In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላ�
                              width={500} 
                              height={300} 
                            />
-   <br></br>ታድያ መሲው ክርስቶስ እንደንከተለው የሚከተለኝ የህይወት ብርሃን ይሆንለታል እንጂ በጨለማ አይመላለስም በማለት ይጠራናል፡፡እኛም በክርስቶስ ደም የተደመደመውን አዲሱን ቃል ኪዳን  እያሰብን አዲሱን 
+   <br></br>ታድያ መሲው ክርስቶስ  ከማረጉ በፊት እንደንከተለው የሚከተለኝ የህይወት ብርሃን ይሆንለታል እንጂ በጨለማ አይመላለስም በማለት ይጠራናል፡፡
+   
+   እኛም በክርስቶስ ደም የተደመደመውን አዲሱን ቃል ኪዳን  እያሰብን አዲሱን 
    መና የጌታችንን ስጋ እየበላን አዲሱን ዘጽት የምድር ህይወት እንሽገረዋለን፡፡
       <br></br>
 
@@ -1658,7 +1660,7 @@ Hebrews applies this divine worship to the Son.
 <br></br><p></p>
 
 
-  <div className="w-full px-4 lg:w-1/2">
+  <div>
             <div className="max-w-[470px]">
               <div className="mb-9">
                 <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
@@ -2050,7 +2052,7 @@ https://www.islamweb.net/ar/library/content/203/407/%D8%AA%D9%81%D8%B3%D9%8A%D8%
    እንከተለዉ ዘንድ  ያቀረበዉ ምክንያት ትክክለኛ ነዉ አይደለም፤ 
    ሶሊድ ነዉ አይደለም  የሚለዉ  ነዉ  መታየት ያለበት እንጂ፤
     በመጽሃፉ ቃል በቃል፤ የኔ ሃይማኖት ክርስትያን ይባላል ካላለ፤ 
-    ክርስቶስን አልከተልም የሚለዉ ቃል፤ ብዙመ ዉሃ የሚያነሳ አይደለም::
+    ክርስቶስን አልከተልም የሚለዉ ቃል፤ ብዙመ የጌታችን አምላክነትና በስጋ ዉሃ የሚያነሳ አይደለም::
 
                 </h3>
                 <p className="text-base fon      t-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed">

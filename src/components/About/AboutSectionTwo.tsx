@@ -425,13 +425,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
 
 
   ሙሃመድ በገነት እነዚህ አሉ እያለ ለጂሃድ ያነሳሳቸው ነበረ፡፡
-       <Image 
-        src="/images/about/bingobilos.JPG"
-        alt="My Photo" 
-        width={500} 
-        height={300} 
-      /> 
-
+     <br></br>
 ሙሃመድ በጦርነት ያመጣቸው ሃገራት (የራሱን ሃገር ሳይቀር ፈጣሪ ኣቃጥላት ዘንድ ኣዞኛል ያለ ነው)
 
       <Image 

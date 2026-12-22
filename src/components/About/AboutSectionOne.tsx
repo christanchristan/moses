@@ -74,7 +74,7 @@ const AboutSectionOne = () => {
                     onClick={() => setShowSectionTwoss(!showSectionTwoss)}
                     className="rounded bg-primary px-2 py-3 text-white hover:bg-primary-dark"
                   >
-                  <h5>  1. የክርስትና ትርጉም
+                  <h5>  1. የክርስትና ትርጉምና የክርስቶስ አምላክነት
                    
  </h5>
                   </button>
@@ -148,7 +148,7 @@ const AboutSectionOne = () => {
                     className="rounded bg-primary px-6 py-3 text-white hover:bg-primary-dark"
                   >
 
-                  9. የጌታችን  አምላክነትና በስጋ መገለጥ
+                  9. መጽሃፍቅዱስ ና ቁራን 
                   </button>
 
                   <button
