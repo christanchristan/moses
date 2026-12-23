@@ -2155,6 +2155,29 @@ So ይህን መጽሃፍ ሙሃመድ እንድትነኩበት እንድት ተ
                height={300} 
              />
 
+
+
+
+
+
+ሙሃመድ እንዳይተች ከፈለገበት ምክንያት ኣንዱ እኛ ክርስትያኖች ስለምንጠቀምበት ነው ብሎ ማስቀመጥ ይቻላል
+<Image 
+               src="/images/about/dddae.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+             <Image 
+               src="/images/about/dinkospis.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+ <br></br>
+ሙሐመድ መጽሐፍ ቅዱስ እንዲተች ወይም እንዲጠየቅ እንደማይፈልግ ከሚያሳዩ ሌሎች ማስረጃዎች አንዱ፤ ቁርአን ብዙ ጊዜ አድማጮቹ ከመጽሐፍ ቅዱስ ታሪኮችና ማጣቀሻዎች ጋር አስቀድመው የሚተዋወቁ መሆናቸውን ይገምታል። እነዚህን ታሪኮች ከመጀመሪያ እስከ መጨረሻ በዝርዝር ከመድገም ይልቅ፣ በአጭሩ በመጥቀስ ሥነ ምግባራዊ ወይም ሥነ መለኮታዊ መልእክትን ለማስተላለፍ ይጠቀምባቸዋል።
+ the Quran frequently assumes its audience is already familiar with biblical stories and references them briefly to make a moral or theological point, rather than retelling every narrative detail from scratch.
+
 Genesis 
    <Image 
                src="/images/about/gen.png"
