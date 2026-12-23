@@ -2235,7 +2235,20 @@ Think of it like handling a nuclear bomb: you cannot simply approach it, touch i
 <br></br>
 In a similar way, God's holiness is absolutely pure, and sinful humanity cannot approach Him on its own terms. That is why God established specific protocols for approaching His presence, including priesthood, sacrifices, purification, and the regulations governing the Tabernacle.
 <br></br><br></br>
+
+
+this is not like mosque  muhammed trying to
+ learn Sword, make mosque the sheep house moseque, the is the temple
+ most sacreed space , 
+ that makes unable to enter into the tample,that killes abron and datan.
+that the holy holys cannot entet to it 
+
+
+
+
         <br></br>
+
+
              since esrael came from slavery background they dont know how to worship God ,Ethics and so on.so God has to teach them the way they become holy but in his way
 The central argument is this:
 <br></br>
