@@ -658,6 +658,29 @@ In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላ�
                              width={500} 
                              height={300} 
                            />
+ <Image 
+                             src="/images/about/fda.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+
+ <Image 
+                             src="/images/about/ffsa.jpg"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+
+                           
+ <Image 
+                             src="/images/about/bbbn.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+
+                           
 
 
 
