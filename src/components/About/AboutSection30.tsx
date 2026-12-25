@@ -2271,6 +2271,64 @@ Key biblical reference: Exodus 40:34–35; Leviticus 10:1–3; Leviticus 16:1–
                height={300} 
              />
 
+
+
+
+
+ይህ ቤተ መቅደስ እንደ መስኪድ ሰዎች ሽንታቸውን የሚሸኑበት ቆሻቫ ኣይደለም 
+ <Image 
+               src="/images/about/kipossss.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+
+
+             ይህ ቤተ መቅደስ እንደ መስኪድ የጦር መለማመጃ ቦታ ኣይደለም
+
+Sahih al-Bukhari 454–455.
+
+
+ <Image 
+               src="/images/about/mo1.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+ይህ ቤተ መቅደስ እንደ መስኪድ ወንጀለኞች የሚቆዩበት  የእስር ቤት ቦታ ኣይደለም
+
+
+ <Image 
+               src="/images/about/mo2.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+ይህ ቤተ መቅደስ እንደ መስኪድ ገመል የምትታሰርበት ቤት ኣይደለም
+
+ <Image 
+               src="/images/about/dion.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+\
+
+<br></br>
+ <Image 
+               src="/images/about/mo3.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+
              When God declares, "I am holy," He is declaring that He belongs to a category entirely His own—unique and incomparable to everything in creation. This understanding of holiness extends to everything associated with Him: the space where His presence dwells is holy, the people He chooses are called to be holy, and the objects dedicated to His service are considered holy. Why? Because they are set apart from what is common or ordinary and dedicated to a unique divine purpose. In this sense, holiness means being separated from the ordinary and consecrated for God's sacred purpose
      
 
