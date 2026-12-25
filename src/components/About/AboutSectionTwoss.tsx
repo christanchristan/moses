@@ -165,7 +165,9 @@ const AboutSectionTwos = () => {
  
  <br></br><br></br>
   ሙሃመድ ሃይማኖትን ቢመርጥ አይገርምም፤ 
- አላህ ሃይማኖትን መምረጡ ያስገርማል
+ አላህ ሃይማኖትን መምረጡ ያስገርማል 
+ i God who ware with the Christian and Jewish ,
+  now choosign other Religion for them(an takulu innam unzilal kitabu ala taifatayni min qablina)
 
 <br></br><br></br>
  
@@ -174,7 +176,7 @@ const AboutSectionTwos = () => {
 
 
 
-በሌላ በኩል፣ እስልምና ቁርአን እንደሚያቀርበው፣ ሙሐመድ ከመምጣቱ በፊት አይሁዶችና ክርስቲያኖች በተገለጠላቸው መገለጥ መሠረት በእውነተኛ መመሪያ ላይ የነበሩበትን ሁኔታ ይጠቅሳል። ለምሳሌ፣ ቁርአን 5፥44 ቶራን፣ 5፥46 ወንጌልን እንደ መመሪያና ብርሃን ያቀርባል።
+በሌላ በኩል፣ እስልምና ቁርአን እንደሚያቀርበው፣  አይሁዶችና ክርስቲያኖች በተገለጠላቸው መገለጥ መሠረት በእውነተኛ መመሪያ ላይ የነበሩበትን ሁኔታ ይጠቅሳል። ለምሳሌ፣ ቁርአን 5፥44 ቶራን፣ 5፥46 ወንጌልን እንደ መመሪያና ብርሃን ያቀርባል።
 
      
 
@@ -660,7 +662,7 @@ In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላ�
 
 
  
- ከዚህም ሰው ብቻ እንዳልሆነ ማንም ሰው ይረዳል፤
+ ከዚህም ሰው ብቻ እንዳልሆነ ማንም ሰው ይረዳል፤ምክንያቱም ሰው ከናቱና ካባቱ የተገኘ ነው
    ቅድመ አለም ያለናት የወልደው አባቱ በዮርዳኖስ የምወደው ልጄ እርሱ ነው በማለት ድምጹን ያሰማል ከዚያም 
  <Image 
                              src="/images/about/nigooo.png"
@@ -712,6 +714,8 @@ In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላ�
   እኛ የነቢያት ልጆችና ፤እግዚአብሄር ለአብርሃም በዘርክ የምድር ወገኖች ይባረካሉ የተባለላቹ የቃል ኪዳን ልጆች ናቹ
    የሚለን፡፡ 
 
+
+
    
  <Image 
                              src="/images/about/sinopop.png"
@@ -719,6 +723,35 @@ In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላ�
                              width={500} 
                              height={300} 
                            />
+                            <Image 
+                             src="/images/about/dddddd.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+
+
+ታድያ ክርስቶስ የነቢያትና የትንቢት ሁሉ ፍጻሜ ነው ::ህግና ነቢያት ፍጻሜን ያገኙት በክርስቶስ ነው
+    <Image 
+                             src="/images/about/diko.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+
+                               <Image 
+                             src="/images/about/binsonnn.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+
+
+
+
+
+
+                          
    <br></br>ታድያ መሲው ክርስቶስ  ከማረጉ በፊት እንደንከተለው የሚከተለኝ የህይወት ብርሃን ይሆንለታል እንጂ በጨለማ አይመላለስም በማለት ይጠራናል፡፡
    
    እኛም በክርስቶስ ደም የተደመደመውን አዲሱን ቃል ኪዳን  እያሰብን አዲሱን 

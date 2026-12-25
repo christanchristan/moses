@@ -74,10 +74,51 @@ const AboutSectionOne = () => {
                     onClick={() => setShowSectionTwoss(!showSectionTwoss)}
                     className="rounded bg-primary px-2 py-3 text-white hover:bg-primary-dark"
                   >
-                  <h5>  1. የክርስትና ትርጉምና የክርስቶስ አምላክነት
+                  <h5>  2. የክርስትና ትርጉምና የክርስቶስ አምላክነት
                    
  </h5>
                   </button>
+
+                    <button
+                    onClick={() => setShowSectionThree(!showSectionThree)}
+                    className="rounded bg-primary px-6 py-3 text-white hover:bg-primary-dark"
+                  >
+
+                    3.  ቤተክርስትያን
+                  </button>
+
+                     <button
+                    onClick={() => setShowSectionTwelve(!showSectionTwelve)}
+                    className="rounded bg-primary px-5 py-3 text-white hover:bg-primary-dark"
+                  >
+                  4.  ሚስጢረ ሥላሴ
+
+
+                  </button>
+
+                  
+                  <button
+                    onClick={() => setShowSectionEight(!showSectionEight)}
+                    className="rounded bg-primary px-6 py-3 text-white hover:bg-primary-dark"
+                  >
+                  5. የጌታችን የጸጋ ልጅነት
+                  </button>
+
+                  <button
+                    onClick={() => setShowSectionNine(!showSectionNine)}
+                    className="rounded bg-primary px-6 py-3 text-white hover:bg-primary-dark"
+                  >
+
+                  6 መጽሃፍቅዱስ ና ቁራን 
+                  </button>
+
+                     <button
+                    onClick={() => setShowSectionTen(!showSectionTen)}
+                    className="rounded bg-primary px-5 py-3 text-white hover:bg-primary-dark"
+                  >
+                  7. ነገረ ድህነት
+                  </button>
+
 
   <button
                     onClick={() => setShowSectionTwos(!showSectionTwo)}
@@ -95,21 +136,14 @@ const AboutSectionOne = () => {
                    2. እስልምና  መግብያ እና የእስልምና ትርጉም?
                   </button>
 
-                  <button
-                    onClick={() => setShowSectionThree(!showSectionThree)}
-                    className="rounded bg-primary px-6 py-3 text-white hover:bg-primary-dark"
-                  >
-
-                    3.  ጌታችን ለትክክለኝነቱ ማስጃ ካቀረበ ቡሃላ
-          ለኛ ለአማኞቹ  ምን መሰረተ
-                  </button>
+                
 
                               
                   <button
                     onClick={() => setShowSectionFive(!showSectionFive)}
                     className="rounded bg-primary px-6 py-3 text-white hover:bg-primary-dark"
                   >
-                   4.  የሙሃመድ አላማ 610-632 ና ለተከተሉት ኡማዉ በስተመጨረሻ ምን ሰጠ
+                   3.  የሙሃመድ አላማ 610-632 ና ለተከተሉት ኡማዉ በስተመጨረሻ ምን ሰጠ
                   </button>
 
 
@@ -117,14 +151,14 @@ const AboutSectionOne = () => {
                     onClick={() => setShowSectionSix(!showSectionSix)}
                     className="rounded bg-primary px-6 py-3 text-white hover:bg-primary-dark"
                   >
-                 6. ሙሃመድ ማነዉ?
+                 4. ሙሃመድ ማነዉ?
                   </button>
 
                     <button
                     onClick={() => setShowSectionEleven(!showSectionEleven)}
                     className="rounded bg-primary px-5 py-3 text-white hover:bg-primary-dark"
                   >
-                  12. የአላህ ማንነት
+                  5. የአላህ ማንነት
 
                   </button>
 
@@ -132,43 +166,16 @@ const AboutSectionOne = () => {
                     onClick={() => setShowSectionSeven(!showSectionSeven)}
                     className="rounded bg-primary px-6 py-3 text-white hover:bg-primary-dark"
                   >
-                7.   ሙሃመድ እሳ እነደተሰቀለ ያምን ነበረ፡፡
+                6.   ሙሃመድ እሳ እነደተሰቀለ ያምን ነበረ፡፡
                   </button>
 
 
-                  <button
-                    onClick={() => setShowSectionEight(!showSectionEight)}
-                    className="rounded bg-primary px-6 py-3 text-white hover:bg-primary-dark"
-                  >
-                  8. የጌታችን የጸጋ ልጅነት
-                  </button>
 
-                  <button
-                    onClick={() => setShowSectionNine(!showSectionNine)}
-                    className="rounded bg-primary px-6 py-3 text-white hover:bg-primary-dark"
-                  >
-
-                  9. መጽሃፍቅዱስ ና ቁራን 
-                  </button>
-
-                  <button
-                    onClick={() => setShowSectionTen(!showSectionTen)}
-                    className="rounded bg-primary px-5 py-3 text-white hover:bg-primary-dark"
-                  >
-                  10. ነገረ ድህነት
-                  </button>
-
+               
         
         
                 
-                  <button
-                    onClick={() => setShowSectionTwelve(!showSectionTwelve)}
-                    className="rounded bg-primary px-5 py-3 text-white hover:bg-primary-dark"
-                  >
-                  13.  ሚስጢረ ሥላሴ
-
-
-                  </button>
+               
                   <button
                     onClick={() => setShowSectionThirtyn(!showSectionThirtyn)}
                     className="rounded bg-primary px-5 py-3 text-white hover:bg-primary-dark"
