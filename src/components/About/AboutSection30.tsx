@@ -2750,8 +2750,118 @@ Numbers (Bamidbar – ዘኍልቍ)
                height={300} 
              />
 
+ለምን እግዚኣብሄር  የኣሞራዉያንና የከነኣን  ህጻናት ና ሴቶች ጨምሮ እንዲገደሉ ኣደረገ ?
+Why Did God Command Israel to Destroy the Amalekites 
+<br></br>
+first put your self in the context of the time. 
+The Amalekites were a nomadic people who 
+lived in the desert and were known 
+for their hostility towards Israel. 
+They had attacked the Israelites when they were
+ vulnerable, shortly after leaving Egypt, and 
+ continued to be a threat to them. 
+ The command to destroy the Amalekites was not about
+  punishing innocent people,
+   but rather about eliminating a persistent 
+   threat to the survival of the Israelite nation.
+   <br></br>
+    <Image 
+               src="/images/about/am1.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+              <Image 
+               src="/images/about/am4.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             
              
 
+ለዚህ ያደረጋችቸው የኣውዱ መነሻ  ዘጻት 8:14  ከ300 ኣመት በፊት ነው ይህን እግዚኣብሄር ያለው
+ለምንድነው ሙሴን ጻፍ ያለው፤ እስራኤል ከበረሃ ሲወጣ በበረሃ ሳለ ስለተደበደበ ነው
+
+    <Image 
+               src="/images/about/am2.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+           
+
+   <Image 
+               src="/images/about/am3.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+እነዚን ህዝብ እግዚኣብሔ 300 አመት ጠብቁዋቸዋል
+በዚህ ውስጥ የእርሱን መኖር ኣሳይቶዋቸዋል
+  <Image 
+               src="/images/about/am5.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+ሶ ይህን  የእስራኤላውያንን  እግዚኣብሄር እያወቁ መጸጸት ከበደላቸው መመለስ ኣልታየባቸውም
+<br>በዚያ ላይ እነዚህ ኣሞራዉያን የከነኣን የዘር ልጆች ሲሆኑ (Genesis 10:15–16) ልጅን መስዋእት የሚያደርጉ ናቸው </br>
+<Image 
+               src="/images/about/am6.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+            
+<Image 
+               src="/images/about/am7.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+        <Image 
+               src="/images/about/dinkosoo.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />    
+2. Why God Commanded Israel to Destroy the Canaanites
+
+<br></br>Genesis 15:16 shows that God was not suddenly deciding to remove the inhabitants of Canaan because of one isolated incident. Rather, God was allowing generations to pass, giving time before bringing judgment, because the iniquity of the Amorites had not yet reached its full measure. This demonstrates God's patience and the delayed nature of His judgment.
+  <Image 
+               src="/images/about/abs.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />  
+              <Image 
+               src="/images/about/ca1.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />  
+
+               <Image 
+               src="/images/about/c3.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />  
+           
+
+
+
+            3. What Ham Did to Cause the Curse of Canaan in the Bible
+            <br></br>ሃም ከእናቱ ጋር ተኝቶ የተወለደ ልጅ ስለሆነና፤ እነሱም ያንን ልምድ ስለያዙ ትንቢት ነው...
+  <Image 
+               src="/images/about/did.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
 
   
     </div>
