@@ -2972,6 +2972,66 @@ Does this mean every human being on earth travelled to Egypt? No. It means peopl
 ይህ ከላይ ያየመው ሁሉም የሚለው ቃል እያንዳንዱን እንዳልሆነ ያስረዳናል
 
 <br></br>
+<br></br>
+
+<h3>  The Bible gives four main reasons for the conquest of Canaan.</h3>
+ <Image 
+               src="/images/about/a11.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+              <Image 
+               src="/images/about/sase.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+               <Image 
+               src="/images/about/akn.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+              <Image 
+               src="/images/about/ddkkk.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+<h3>  Amalekites is different from the conquest of Canaan.</h3>
+
+   <Image 
+               src="/images/about/finob.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+<Image 
+               src="/images/about/fikob.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+
+             <Image 
+               src="/images/about/finbo.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+
+
+
+
+
+
 
 
 
