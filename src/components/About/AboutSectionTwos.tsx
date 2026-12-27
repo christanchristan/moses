@@ -1099,6 +1099,9 @@ https://sunnah.com/urn/7494345
         height={300} 
       />
 
+
+
+
 የጂሃድን መከራ ለማስጠንቀቅ (ጀስቲፋይ ለማድረግ)የሳኦልን ታሪክ ይጠቅስ ነበር
   <Image 
         src="/images/about/dinso.png"
@@ -1106,6 +1109,14 @@ https://sunnah.com/urn/7494345
         width={500} 
         height={300} 
       />
+
+
+የጂሃድን መከራ ለማስጠንቀቅ (ጀስቲፋይ ለማድረግ) ተውራትን ይጠቅስ ነበረ 
+
+
+
+<Image src="/images/about/ddfo.png" alt="My Photo" width={500} height={300} />
+
 
 ኢያሱ ኢየሩሳሌምን እንደወረራት
       <Image 

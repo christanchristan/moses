@@ -949,6 +949,32 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         height={300} 
       />
  
+   <Image 
+        src="/images/about/sinkob.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+       <Image 
+        src="/images/about/dddko.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+ <br></br>
+
+    <Image 
+        src="/images/about/ddfo.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+ 
+ 
+
+
 
 
   <br></br>
