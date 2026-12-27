@@ -3026,7 +3026,30 @@ Does this mean every human being on earth travelled to Egypt? No. It means peopl
                height={300} 
              /> 
 
-
+  በሚዲያማውያን ላይ በቀል ነዉ
+    <Image 
+               src="/images/about/1m.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+               <Image 
+               src="/images/about/mids.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+           
+Sihon, king of the Amorites
+የሲሆን በሰላም ኣሳልፉን ሲባል ኣላሳልፍም በማለቱ ነው ::ሲቀጥል ኣሞራዉ የከነኣን ዘሮች ስለሆነ የነሱን ሃጥያት በመስራታቸው ነው::Genesis 15:16 
+connects the judgment of the Amorites with the accumulation of their iniquity.
+     <Image 
+               src="/images/about/sasa.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+           
 
 
 
