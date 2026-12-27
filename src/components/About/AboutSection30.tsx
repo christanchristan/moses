@@ -2819,14 +2819,34 @@ They had attacked the Israelites when they were
                height={300} 
              />
 
-           
 
+
+
+
+
+
+
+
+
+
+
+        
+           
+<br></br>
    <Image 
                src="/images/about/am3.png"
                alt="My Photo" 
                width={500} 
                height={300} 
              />
+
+
+
+
+
+
+
+
 
 እነዚን ህዝብ እግዚኣብሔ 300 አመት ጠብቁዋቸዋል
 በዚህ ውስጥ የእርሱን መኖር ኣሳይቶዋቸዋል
@@ -2836,8 +2856,18 @@ They had attacked the Israelites when they were
                width={500} 
                height={300} 
              />
+
+
+             
 ሶ ይህን  የእስራኤላውያንን  እግዚኣብሄር እያወቁ መጸጸት ከበደላቸው መመለስ ኣልታየባቸውም
-<br>በዚያ ላይ እነዚህ ኣሞራዉያን የከነኣን የዘር ልጆች ሲሆኑ (Genesis 10:15–16) ልጅን መስዋእት የሚያደርጉ ናቸው </br>
+  በዚያ ላይ እነዚህ ኣሞራዉያን የከነኣን የዘር ልጆች ሲሆኑ
+ (Genesis 10:15–16) ልጅን መስዋእት የሚያደርጉ ናቸው
+ 
+
+
+
+
+
 <Image 
                src="/images/about/am6.png"
                alt="My Photo" 
@@ -2851,6 +2881,11 @@ They had attacked the Israelites when they were
                width={500} 
                height={300} 
              />
+
+
+
+
+             
         <Image 
                src="/images/about/dinkosoo.png"
                alt="My Photo" 
@@ -2891,6 +2926,29 @@ They had attacked the Israelites when they were
                width={500} 
                height={300} 
              />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+             
 
               <Image 
                src="/images/about/did.png"

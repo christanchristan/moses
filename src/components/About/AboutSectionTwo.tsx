@@ -871,7 +871,8 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         height={300} 
       />
 
- <h1>Killing Vere From Quran those happened only during 23 years  </h1>
+ <h1>በቁርአን መሠረት በ23 ዓመታት ውስጥ የተፈጸሙ ከግድያ ጋር የተያያዙ ጥቅሶች </h1>
+
       <Image 
         src="/images/about/ke1.png"
         alt="My Photo" 
@@ -909,12 +910,13 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         width={500} 
         height={300} 
       />
-       <Image 
+     <Image 
         src="/images/about/ke7.png"
         alt="My Photo" 
         width={500} 
         height={300} 
       />
+
        <Image 
         src="/images/about/ke8.png"
         alt="My Photo" 
@@ -946,13 +948,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         width={500} 
         height={300} 
       />
-        <Image 
-        src="/images/about/ke12.png"
-        alt="My Photo" 
-        width={500} 
-        height={300} 
-      />
-
+ 
 
 
   <br></br>
@@ -1175,6 +1171,9 @@ https://sunnah.com/bukhari:3617
 
 
               </div>
+
+
+              
               <div className="h-px w-full bg-gradient-to-r from-transparent via-[#D2D8E183] to-transparent dark:via-[#959CB183]"></div>
 
             </div>
