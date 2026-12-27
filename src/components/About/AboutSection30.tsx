@@ -2934,8 +2934,45 @@ They had attacked the Israelites when they were
              /> 
              
 
+ሁሉ የሚለው የመጽሃፍ ቅዱሱ ቃል እያንዳንዱ የሚለውን ሁል ጊዜ የሚይዝ ኣይደለም ፤ ለምሳሌ
+Genesis 41:57 says:
+"And all the earth came to Egypt to Joseph to buy grain..."
 
-           
+Does this mean every human being on earth travelled to Egypt? No. It means people from the surrounding lands or regions.
+<br>
+</br>
+ሁሉም የሚለው ቃል እያንዳንዱን ማለት እንዳልሆነ
+
+    <Image 
+               src="/images/about/dimok.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+             
+ኢያሱ የተራራማ ሃገርን ሁሉንም እንዳላጠፋ:-
+             
+    <Image 
+               src="/images/about/dis1.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+             
+                
+    <Image 
+               src="/images/about/dinsoasa.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+          
+
+
+ይህ ከላይ ያየመው ሁሉም የሚለው ቃል እያንዳንዱን እንዳልሆነ ያስረዳናል
+
+<br></br>
+
 
 
 
