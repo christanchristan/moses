@@ -2914,6 +2914,27 @@ They had attacked the Israelites when they were
                width={500} 
                height={300} 
              />  
+
+
+
+                <Image 
+               src="/images/about/finkosbinf.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+             
+
+                <Image 
+               src="/images/about/finsobn.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+             
+
+
            
 
 
