@@ -2863,6 +2863,101 @@ They had attacked the Israelites when they were
                height={300} 
              />
 
+              <Image 
+               src="/images/about/did.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+             Amaliq in Islam
+             <br></br>
+          Evidence that this Amaliq was at the time of Moses
+
+https://www.islamweb.net/ar/library/content/203/623/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%82%D8%A7%D9%84%D9%88%D8%A7-%D9%8A%D8%A7-%D9%85%D9%88%D8%B3%D9%89-%D8%A5%D9%86-%D9%81%D9%8A%D9%87%D8%A7-%D9%82%D9%88%D9%85%D8%A7-%D8%AC%D8%A8%D8%A7%D8%B1%D9%8A%D9%86
+  <Image 
+               src="/images/about/amal1.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+             ኣላህ ኣማሌቅ ላይ  በሙሴ ጂሃድ እንዳወጀ
+
+              <Image 
+               src="/images/about/amal2.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+               ኣላህ  ላይ  በሙሴ  ጊዜ  ጂሃድ እንዳወጀ
+
+              <Image 
+               src="/images/about/amal2.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+ኣላህ ኣማሌቅ ላይ  በሳሙኤል ጂሃድ እንዳወጀ  
+             
+ <Image 
+               src="/images/about/amal3.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+                https://www.alim.org/quran/tafsir/maududi/surah/2/246/         
+ <Image 
+               src="/images/about/amal3.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+
+ይህ የቁራን ክፍል የወረደው ስል ጂሃድ ሙስሊሞች እንዲረዱና ፤
+ የሙሃመድን ጂሃድ ጀስቲፋት (ታማኝነት) ለማድረግ ነው::
+              <Image 
+               src="/images/about/dinso.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+             ነገር ግን እስራኤላውያን በኣማሌቅ ተጮቅነው እንደነበረና  እስራኤላውያን  በዚህ ምክንያት ንጉስ ሳኦል ኣላህ እንዳነገሰው
+
+ <Image 
+               src="/images/about/nu1.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+            
+ <Image 
+               src="/images/about/nu2.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+
+              <Image 
+               src="/images/about/nuh3.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+                <Image 
+               src="/images/about/dinksob.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             />
+             
+
+
+             
   
     </div>
 
