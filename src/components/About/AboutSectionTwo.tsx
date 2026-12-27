@@ -871,6 +871,89 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         height={300} 
       />
 
+ <h1>Killing Vere From Quran those happened only during 23 years  </h1>
+      <Image 
+        src="/images/about/ke1.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/ke2.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+ <Image 
+        src="/images/about/ke3.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+ <Image 
+        src="/images/about/ke4.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+ <Image 
+        src="/images/about/ke5.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/ke6.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/ke7.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/ke8.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+ <Image 
+        src="/images/about/ke9.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/ke10.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/ke11.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+       <Image 
+        src="/images/about/ke12.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+        <Image 
+        src="/images/about/ke12.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+
 
   <br></br>
                     Always bear in a mind(ሙስሊሞች እውነተኛዉን የአንድን ግለሰብ  ማንነት ግልጽ አድርገን ስንነግራቸው ወደ መጽሃፍቅዱስ መሮጥ ይወዳሉ )
