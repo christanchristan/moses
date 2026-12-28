@@ -629,7 +629,7 @@ In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላ�
                              width={500} 
                              height={300} 
                            />
-በመጨረሻም፤ እግዚኣብሄር ሙሴን ያስነሳዉና መአት ግብጽ ላይ  ይመጣል 10 ኛው መኣት  እስራኤላዉያን  በፋሲካው በግ ደም፤ የስጋ  ሞት ያልፋቸውና፤በግብጽ የበኩር 
+በመጨረሻም፤ከ400 year buhala እግዚኣብሄር ሙሴን ያስነሳዉና መአት ግብጽ ላይ  ይመጣል 10 ኛው መኣት  እስራኤላዉያን  በፋሲካው በግ ደም፤ የስጋ  ሞት ያልፋቸውና፤በግብጽ የበኩር 
 ሞት ፈረኦን እስራኤላውያንን ይለቃቸዋል
  <Image 
                              src="/images/about/kiposs.png"
@@ -669,7 +669,39 @@ In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላ�
 
 
 
- በኢየሩሳሌምም ብዙ አመታት ይኖራሉ  ከዚያም ክርስቶስ  
+ በኢየሩሳሌምም ብዙ አመታት ይኖራሉ
+ 
+ <br></br>bezu nebiyat tenestew sle mesihu  tnbit yenageruna ye yetnbitachew fetsame mesiw endehone yenageralu
+ <Image 
+                             src="/images/about/silop.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+                            <Image 
+                             src="/images/about/ffsa.jpg"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+                            <Image 
+                             src="/images/about/fda.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+                               <Image 
+                             src="/images/about/diko.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+                          
+                           
+                           
+<br></br>
+ 
+   ከዚያም ክርስቶስ  
  ቡሃላ ከእስራኤል ዘስጋ ወስጥ ከይሁዳ ዘር ከእመቤታችን ቅድስት ድንግል ማርያም በትንቢቱ(ህጽን ተወልዶልና ስሙም ድንቅ መካር ሃያል አምላክ ይባላል) መሰረት፤  ያለ አባት  በስጋ ይወለዳል፤ 
  
  

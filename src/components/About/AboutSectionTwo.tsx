@@ -370,6 +370,15 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
        />
        2. ወረራ<br></br>
        እንዲሁም፤ሴቶችን እናገኝ ዘንድ ሃገር እንውረር እያለ ያነሳሳ ነበረ፡፡
+       Volume 7, page 395
+  <Image 
+         src="/images/about/ddkooo.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+
+
        https://www.islamweb.net/ar/library/content/203/1043/%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%82%D9%88%D9%84%D9%87-%D8%AA%D8%B9%D8%A7%D9%84%D9%89-%D9%88%D9%85%D9%86%D9%87%D9%85-%D9%85%D9%86-%D9%8A%D9%82%D9%88%D9%84-%D8%A7%D8%A6%D8%B0%D9%86-%D9%84%D9%8A-%D9%88%D9%84%D8%A7-%D8%AA%D9%81%D8%AA%D9%86%D9%8A
  <Image 
          src="/images/about/filo.JPG"
@@ -416,6 +425,13 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
        Book Title: Shaqāʾiq al-Utrunj fī Raqāʾiq al-Ghunj (شقائق الأترنج في رقائق الغنج)
 
 Author: Jalāl al-Dīn al-Suyūṭī page 69
+ <Image 
+         src="/images/about/ddop.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+
        
                 </h3>
                 
@@ -429,7 +445,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
 ሙሃመድ በጦርነት ያመጣቸው ሃገራት (የራሱን ሃገር ሳይቀር ፈጣሪ ኣቃጥላት ዘንድ ኣዞኛል ያለ ነው)
 
       <Image 
-        src="/images/about/sasfe.PNG"
+        src="/images/about/sasfe.png"
         alt="My Photo" 
         width={500} 
         height={300} 
@@ -461,6 +477,12 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
 
       
 ሙሃመድ ጂሃድን የፈለገበት ምክንያት እነዚህን ጥቅሞች ሊያስጠብቅ ነው 
+   <Image 
+        src="/images/about/bok.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
 
        <Image 
         src="/images/about/bilosskkking.JPG"
@@ -482,7 +504,12 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         height={300} 
       /> 
 
-
+  <Image 
+        src="/images/about/ddfoo.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
     <Image 
         src="/images/about/mis.jpg"
         alt="My Photo" 
@@ -497,6 +524,15 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
 
 እስልምናን ሙሃመድ
 ያቆመው ሙሃመድ ባሳየው ታምር አይደለም (እስቲ ሙሃመድ በቁራን ላይ የማደርገውን ስራ ታምር አይታቹ እመኑ ያለበት አምጣ? ሙሃመድ ታምር ባለማድረጉ ይጨነቅ ነበረ
+ 
+ 
+ <Image 
+        src="/images/about/ddfoo.jpg"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
+
  <Image 
         src="/images/about/fr2.jpg"
         alt="My Photo" 
@@ -556,6 +592,12 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
  20 ክፉ የሚያደርግ ሁሉ ብርሃንን ይጠላልና፥ ሥራውም እንዳይገለጥ ወደ ብርሃን አይመጣም፤
  21 እውነትን የሚያደርግ ግን ሥራው በእግዚአብሔር ተደርጎ እንደ ሆነ ይገለጥ ዘንድ ወደ ብርሃን ይመጣል።
 
+ <Image 
+        src="/images/about/ddfoo.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
 
  <Image 
         src="/images/about/fin.JPG"
@@ -594,6 +636,13 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
  እስልምና የቆመው ሙሃመድ በነቢያት ተሰብኪያለሁ ብሎ ለማሳመን ባደረገው ጥረት አይደለም (ማንም በዚህ ጉዳይ የሚያምንክ የለም ብለውታል)፡፡
 
 <Image 
+        src="/images/about/ddfossa.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      /> 
+
+<Image 
         src="/images/about/gindo.png"
         alt="My Photo" 
         width={500} 
@@ -605,6 +654,14 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         width={500} 
         height={300} 
       />
+      <Image 
+        src="/images/about/ssoob.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+
+      
 
  <Image 
         src="/images/about/mu1.JPG"
@@ -665,7 +722,19 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
 
   
  <h1></h1> <Image src="/images/about/ki1.jpg" alt="My Photo" width={500} height={300} />  
+ <Image 
+        src="/images/about/ddfossa.png"
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+ 
+ 
+ 
   <Image src="/images/about/mifiloss.JPG" alt="My Photo" width={500} height={300} /> https://ablibrary.net/book_content/b/2110/3 <Image src="/images/about/nigoss.JPG" alt="My Photo" width={500} height={300} />
+  
+
+  <Image src="/images/about/doop.png" alt="My Photo" width={500} height={300} /> 
   
 - Collection: Sahih Muslim<br></br>
 - Book 33: The Book on Government (كتاب الإمارة)<br></br>
@@ -705,7 +774,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         height={300} 
       /> 
  <Image 
-        src="/images/about/sasfe.PNG"
+        src="/images/about/sasfe.png"
         alt="My Photo" 
         width={500} 
         height={300} 
