@@ -493,6 +493,9 @@ In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላ�
                              width={500} 
                              height={300} 
                            />
+
+እዚጋር ሞት የሚለው  ከእግዚኣብሄር መለየን ጨምር ነው፤ኣዳም በበደልክ ቀን ሞትን ትሞታለክ ሲለው(ከኔ ትለያለክ እያለው ነው)
+
                  <br></br>        
                            
   <Image 
@@ -525,7 +528,15 @@ In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላ�
 <br></br>
 
 
+\
 
+
+ <Image 
+                             src="/images/about/doni.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
 ድህነት የሚያስፈልገው ኣዳም ብቻ ሳይሆን የሰው ልጅ በሙሉ እንደሆነ
 
  <Image 
@@ -539,7 +550,38 @@ In Antiquities of the Jews, Book 18, Chapter 3, Section 3 እንዲህ  ይላ�
 
 
 <br></br>
-ይህን የወደቅነውን ማንነታችንን እግዚአብሄር ሊያነሳን አብርሃምን ያስነሳዋል(አብርሃም ሲወጣ ከናት ካባቱ ቤት )፤ከዚያን ቅድመ ተከተሉ
+ይህን የወደቅነውን ማንነታችንን እግዚአብሄር ሊያነሳን አብርሃምን ያስነሳዋል(አብርሃም ሲወጣ ከናት ካባቱ ቤት )
+
+<br></br>
+
+አብርሃም ማነው ለምትሉ
+
+<br></br>
+ <Image 
+                             src="/images/about/vifooo.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+                           
+ <Image 
+                             src="/images/about/dssa.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+
+                            <Image 
+                             src="/images/about/shela.png"
+                             alt="My Photo" 
+                             width={500} 
+                             height={300} 
+                           />
+
+                           
+
+
+፤ከዚያን ቅድመ ተከተሉ
 ታድያ እግዚአብሄር ለአባታችን አብርሃም ዘፍጥረት 22 ላይ በዘርክ የምድር አህዛብ ሁሉ ይባረካሉ ብሎ ቃል ኪዳን ይገባለታ ወይም ደግሞ ወንጌልን ይሰብክለታል
 
  <Image 
