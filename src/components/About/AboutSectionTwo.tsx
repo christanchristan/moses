@@ -306,7 +306,13 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
            />
                 
               1.እገታ:+መተዳደርያየ በሰይፍ ነው ብሎ ቆርጦ የተነሳ ይህ ግለሰብ፤   ፤ሰዎችን እያገተ እስከ 4000 ዲናር ይቀበል ነበረ፡፡
-                
+               
+                            <Image 
+         src="/images/about/finsobbbbb.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
                   <Image 
          src="/images/about/finokkking.png"
          alt="My Photo" 
@@ -370,7 +376,8 @@ Amharic(i) 17 ነገር ግን፥ ወንድሞች ሆይ፥ እናንተ የ�
        />
        2. ወረራ<br></br>
        እንዲሁም፤ሴቶችን እናገኝ ዘንድ ሃገር እንውረር እያለ ያነሳሳ ነበረ፡፡
-       Volume 7, page 395
+       Volume 7, page 395, Author: Imam Jalal al-Din al-Suyuti (d. 911 AH)
+       <br></br>The book is titled Ad-Durr al-Manthur fi at-Tafsir bil-Ma'thur (Arabic: الدر المنثور في التفسير بالمأثور)
   <Image 
          src="/images/about/ddkooo.png"
          alt="My Photo" 
@@ -503,7 +510,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         width={500} 
         height={300} 
       /> 
-
+<br></br>
   <Image 
         src="/images/about/ddfoo.png"
         alt="My Photo" 
@@ -527,7 +534,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
  
  
  <Image 
-        src="/images/about/ddfoo.jpg"
+        src="/images/about/ddfoo.png"
         alt="My Photo" 
         width={500} 
         height={300} 
@@ -582,7 +589,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
       ሲቀጥል ሙሃመድ አደረኩ የሚለው ጨረቃን የመግመስ ታምር፤ አይደለም፡፡ ቁረሾች በራቸውን ከዘጉ ቡሃላ የተደረገ ታምር ነው፡፤
 <br></br>
 <Image 
-        src="/images/about/moon.JPG"
+        src="/images/about/moon.jpg"
         alt="My Photo" 
         width={500} 
         height={300} 
@@ -593,7 +600,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
  21 እውነትን የሚያደርግ ግን ሥራው በእግዚአብሔር ተደርጎ እንደ ሆነ ይገለጥ ዘንድ ወደ ብርሃን ይመጣል።
 
  <Image 
-        src="/images/about/ddfoo.png"
+        src="/images/about/sadv.png"
         alt="My Photo" 
         width={500} 
         height={300} 
@@ -722,8 +729,11 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
 
   
  <h1></h1> <Image src="/images/about/ki1.jpg" alt="My Photo" width={500} height={300} />  
+ 
+ 
+ <br></br>
  <Image 
-        src="/images/about/ddfossa.png"
+        src="/images/about/dof.png"
         alt="My Photo" 
         width={500} 
         height={300} 
