@@ -1977,7 +1977,13 @@ message of Christ’s life, death, resurrection, and ongoing guidance for the Ch
      
 ሙስሊሞች የሙሴን መጽሃፍ የመተቸት ሞራል ኣላቸው?
 <br></br>
+
+ሙሃመድ ከኛ ክርስትያኖችና ኣይሁዶች ገለበጠና ቁራን ላይ ኣሰፈረው ፤  ከኛ በገለበጠውና ቁራን ላይ ባሰፈረው ነ ነገር ላይ ሙስሊሞች እኛን መቃረናቸው ያስገርማል::
+<br></br>
+
 በመጠራጠር ዉስጥ ብትሆኑ የመጽሃፉ ሰዎችን ጠይቁ
+<br></br>
+
 
 
         <Image 

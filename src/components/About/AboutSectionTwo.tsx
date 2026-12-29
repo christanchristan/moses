@@ -451,6 +451,14 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
      <br></br>
 ሙሃመድ በጦርነት ያመጣቸው ሃገራት (የራሱን ሃገር ሳይቀር ፈጣሪ ኣቃጥላት ዘንድ ኣዞኛል ያለ ነው)
 
+  <Image 
+        src="/images/about/noons.JPG" 
+        alt="My Photo" 
+        width={500} 
+        height={300} 
+      />
+  
+
       <Image 
         src="/images/about/sasfe.png"
         alt="My Photo" 
@@ -534,7 +542,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
  
  
  <Image 
-        src="/images/about/ddfoo.png"
+        src="/images/about/alm.png"
         alt="My Photo" 
         width={500} 
         height={300} 
@@ -1136,8 +1144,19 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
        />
 <br></br><br></br>
  ከዚያም አምላካቹም አምላካቹም አንድ ነዉ በማለት አምላካቸንን ኢየሱስን ሰረቀ ፡፡
+
+ ይህ በመካ የወረደ ጥቅስ ነው
+
+<br></br>
+
  <Image 
          src="/images/about/soing.png"
+         alt="My Photo" 
+         width={500} 
+         height={300} 
+       />
+        <Image 
+         src="/images/about/ssawqe.jpg"
          alt="My Photo" 
          width={500} 
          height={300} 
@@ -1158,12 +1177,7 @@ Author: Jalāl al-Dīn al-Suyūṭī page 69
         width={500} 
         height={300} 
       /> 
-       <Image 
-        src="/images/about/writes.jpg"
-        alt="My Photo" 
-        width={500} 
-        height={300} 
-      /> 
+     
 
 
 
