@@ -3264,8 +3264,113 @@ note
              
 
 ኣላህ ይደሰት ዘንድ የሙሃመድ ተከታዮች ኣላህ ለተባለው ወንድሞቻቸውንና ኣባቶቻቸውን እንደገደሉት
+<br></br>እንደነማን ናቸው እንነዚህ ህዝቦች ብትሉኝ እንደነ የሙሃመድ ተከታዮች ካሊድ ኢብኑ ወሊድ
 
 
+    <Image 
+               src="/images/about/googsee.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+             <br></br><br></br>
+Ibn Kathir, Al-Bidayah wa al-Nihayah, Volume 6, page 354.
+<br></br>
+Ibn Kathir https://hadithunlocked.com/history/3/1?
+ <Image 
+               src="/images/about/dobiy.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+
+          
+              <Image 
+               src="/images/about/eat1.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+               <Image 
+               src="/images/about/dinkofing.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+                ኢብኑ ዋሊድ በዚህ በመቀጠል የሮማውያን ደም እንደጠማው
+            <br></br>
+
+ <Image 
+               src="/images/about/wal.JPG"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+             
+              <Image 
+               src="/images/about/eat2.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+              <Image 
+               src="/images/about/eat3.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+               <Image 
+               src="/images/about/eat4.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+               <Image 
+               src="/images/about/eat5.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+
+               <Image 
+               src="/images/about/eat6.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+               <Image 
+               src="/images/about/eat7.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+               <Image 
+               src="/images/about/eat7.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+               <Image 
+               src="/images/about/eat8.png"
+               alt="My Photo" 
+               width={500} 
+               height={300} 
+             /> 
+             
+
+
+
+
+
+
+
+
+
+<br></br>
 <br></br>
 
 God forbids giving children to Molech.  , they ware a people who child sacrifile like muhammed solider ,ibnu walid, who test,,,the blood of ,,.

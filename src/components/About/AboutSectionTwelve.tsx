@@ -1045,15 +1045,16 @@ https://www.youtube.com/watch?v=A13MsKlcsxY
         width={500} 
         height={300} 
       />
-  
-እኛ መንፈስቅዱስ ፈጣሪ ነው ስንል ሺርክ፤ የእስልምና መጽሃፍት መንፍስ ለኣደም ህይወትን ሰጠው ሲሎ ሺርክ ኣይደለም
-      <h1></h1>
+     <h1></h1>
       <Image 
-        src="/images/about/spirate2.PNG"
+        src="/images/about/dinossa.png"
         alt="My Photo" 
         width={500} 
         height={300} 
       />
+
+        
+እኛ መንፈስቅዱስ ፍጥረትን በመፍጠር ተሳትፏል ስንል ሺርክ ይሉናል፤ የእስልምና መጽሃፍት መንፍስ ለኣደም ህይወትን ሰጠው ሲሉ  ሺርክ ኣይደለም ይሉናል(ዘይገርም)
         <h1></h1>
       <Image 
         src="/images/about/spi.jpg"
